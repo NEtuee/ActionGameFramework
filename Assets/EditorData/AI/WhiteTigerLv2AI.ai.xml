@@ -1,0 +1,18 @@
+<AIData Name="WhiteTigerLv2AI" DefaultState="Follow">
+    <GlobalEvent>
+        <Frame>
+            <Branch Condition="IsDead" Execute="Dead"/>
+        </Frame>
+    </GlobalEvent>
+    
+    <Follow UpdateInterval="0.2" AILogic="WhiteTigerLv2FollowLogic">
+        <Frame>
+        </Frame>
+    </Follow>
+
+    <Dead UpdateInterval="1.0">
+        <EnterState>
+            <GameEvent Type="ReleaseActor"/>
+        </EnterState>
+    </Dead>
+</AIData>

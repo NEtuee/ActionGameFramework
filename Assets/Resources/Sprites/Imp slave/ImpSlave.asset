@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e86ca835440c524c95143fbf9f57115, type: 3}
+  m_Name: ImpSlave
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.SpriteSheetPack
+  _spriteSheetAnimations:
+  - _name: Idle
+    _sprites:
+    - {fileID: -855298285791758126, guid: f20a3ce8d01cae345911b67844690afe, type: 3}
+    _durations:
+    - 1
+    _playCount: 1
+    _flip: 0
+  - _name: Move
+    _sprites:
+    - {fileID: -855298285791758126, guid: f20a3ce8d01cae345911b67844690afe, type: 3}
+    - {fileID: 6937817954938267909, guid: b03cf1340d33d3a41b28a9e30eab4db8, type: 3}
+    - {fileID: -6470460504253458178, guid: 3a694e9485f3ced41ba59eeca326bc80, type: 3}
+    _durations:
+    - 0.33
+    - 0.33
+    - 0.33
+    _playCount: 1
+    _flip: 0
+  - _name: AttackReady
+    _sprites:
+    - {fileID: 6710751432777236286, guid: 9606d5a1ba0eb734abd52649e06ff358, type: 3}
+    - {fileID: 7600101100829756002, guid: 9425b636093ecef49bb897ae4e9350db, type: 3}
+    _durations:
+    - 0.33
+    - 0.33
+    _playCount: 1
+    _flip: 0
+  - _name: Attack
+    _sprites:
+    - {fileID: -1325241277806580230, guid: 6020edd6d698c1e4785ea33ef0e9220c, type: 3}
+    _durations:
+    - 0.33
+    _playCount: 1
+    _flip: 0
+  - _name: HeadAttackReady
+    _sprites:
+    - {fileID: 6134686449319427948, guid: f61d662dac635cd46bcb9114a0341ad0, type: 3}
+    _durations:
+    - 0.33
+    _playCount: 1
+    _flip: 0
+  - _name: HeadAttack
+    _sprites:
+    - {fileID: 2684377283197440942, guid: 6566f89fe58610b498aef42048444a7e, type: 3}
+    - {fileID: -4333200374155689489, guid: c1f1bf5c30ca7e54297a81f5dfa9a82a, type: 3}
+    _durations:
+    - 0.33
+    - 0.33
+    _playCount: 1
+    _flip: 0

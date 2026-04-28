@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2d47db7ad5d79143b2f28cf51f673df, type: 3}
+  m_Name: NarrativeAsset
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.NarrativeAsset
+  _name: New Narrative
+  _entryNodeId: 
+  _ownerType: 1
+  _ownerWorldMapData: {fileID: 11400000, guid: 4541e53470a98f84dac31f89566dcf83, type: 2}
+  _ownerRoomId: 3
+  _ownerSequenceAsset: {fileID: 0}
+  _graphViewOffset: {x: 285, y: 344}
+  _graphZoomScale: 1
+  _nodes:
+  - rid: 2547822905805504610
+  - rid: 2547822905805504654
+  - rid: 2547822905805504655
+  - rid: 2547822912902005329
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 2547822905805504610
+      type: {class: NarrativeLineNode, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _nodeId: Line_554211ac844145cba6b9bafd4487880e
+        _nextNodeId: ExecuteGameEvent_96b7d93bafd44a1e9cb4603afab5a310
+        _graphPosition: {x: -67.333336, y: -35.333332}
+        _speakerSpawnId: Player
+        _speakerName: 
+        _text: "\uC548\uB155\uD558\uC138\uC694"
+        _channel: 0
+        _useTypewriter: 1
+        _typewriterCharactersPerSecond: 30
+        _autoAdvance: 0
+        _autoAdvanceDelay: 0
+    - rid: 2547822905805504654
+      type: {class: NarrativeLineNode, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _nodeId: Line_b4cdb34ac80f426da2176779c7fe044c
+        _nextNodeId: End_61984adc95f14b119377108ee268cfbc
+        _graphPosition: {x: 281.33334, y: -36.666664}
+        _speakerSpawnId: 585d9b9807de42ec901d40f3942cf25a
+        _speakerName: 
+        _text: "\uBC18\uAC11\uC2B5\uB2C8\uB2E4"
+        _channel: 0
+        _useTypewriter: 1
+        _typewriterCharactersPerSecond: 30
+        _autoAdvance: 0
+        _autoAdvanceDelay: 0
+    - rid: 2547822905805504655
+      type: {class: NarrativeEndNode, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _nodeId: End_61984adc95f14b119377108ee268cfbc
+        _nextNodeId: 
+        _graphPosition: {x: 626, y: -35.333332}
+    - rid: 2547822912902005329
+      type: {class: NarrativeExecuteGameEventNode, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _nodeId: ExecuteGameEvent_96b7d93bafd44a1e9cb4603afab5a310
+        _nextNodeId: Line_b4cdb34ac80f426da2176779c7fe044c
+        _graphPosition: {x: 86.666664, y: -36.666664}
+        _executorSpawnId: 585d9b9807de42ec901d40f3942cf25a
+        _targetSpawnId: 585d9b9807de42ec901d40f3942cf25a
+        _gameEventData:
+          rid: 2547822912902005364
+        _gameEventXml: <GameEvent Type="Jump" JumpHeight="0.7"/>
+        _gameEventParseError: 
+    - rid: 2547822912902005364
+      type: {class: GameEventData_Jump, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _jumpHeight:
+          _mode: 0
+          _value: 0.7
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0

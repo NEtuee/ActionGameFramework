@@ -1,0 +1,43 @@
+<AILogicData Name="SurfaceMoveAttackLogic" DefaultState="Idle">
+    <Move UpdateInterval="0.5" TargetSearchRange="(3, 1)" TargetSearchPivot="(0.5, 1)">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Move"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="HasTarget" Execute="AttackReady"/>
+        </Frame>
+    </Move>
+
+    <Idle UpdateInterval="0.5" LogicType="PathFollow" TargetSearchRange="(3, 1)" TargetSearchPivot="(0.5, 1)">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+        </EnterState>
+
+        <Update>
+            <Branch Condition="HasTarget" Execute="AttackReady"/>
+            <Branch Execute="Move"/>
+        </Update>
+    </Idle>
+
+    <AttackReady UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+            <GameEvent Type="SetAction" ActionName="AttackReady"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="ActionEnd" Execute="Attack"/>
+        </Frame>
+    </AttackReady>
+
+    <Attack UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Attack"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="ActionEnd" Execute="Idle"/>
+        </Frame>
+    </Attack>
+</AILogicData>

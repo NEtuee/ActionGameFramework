@@ -1,0 +1,36 @@
+<AILogicData Name="GrabObjectLogic" DefaultState="RequestPath">
+    <RequestPath UpdateInterval="0.5" TargetSearchMode="Never" IsInteraction="True">
+        <EnterState>
+            <GameEvent Type="FindPath" TargetPositionType="Target"/>
+
+            <Branch Condition="PathValid" Execute="PathFollow"/>
+            <Branch Execute="Terminate"/>
+        </EnterState>
+    </RequestPath>
+
+    <PathFollow LogicType="PathFollow" UpdateInterval="0.5" TargetSearchMode="Never" IsInteraction="True">
+        <LogicInput MoveAction="AIMove" JumpStartAction="AIJumpStart" MaxJumpHeight="3"/>
+        
+        <Frame>
+            <Branch Condition="OnGround && ArrivePath" Execute="GrabObject"/>
+            <Branch Condition="!PathValid" Execute="Terminate"/>
+        </Frame>
+    </PathFollow>
+
+    <GrabObject UpdateInterval="999" TargetSearchMode="Never" IsInteraction="True">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="GrabObject"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="ActionEnd" Execute="Terminate"/>
+        </Frame>
+    </GrabObject>
+
+    <Terminate TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+            <GameEvent Type="TerminateLogic"/>
+        </EnterState>
+    </Terminate>
+</AILogicData>

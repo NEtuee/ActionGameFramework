@@ -1,0 +1,50 @@
+<GimmickData Name="Item" Tag="Weapon" DefaultState="Item">
+    <GlobalEvent>
+        <Event Name="OnAttach">
+            <GameEvent Type="ChangeBodyMotionType" BodyType="Kinematic"/>
+        </Event>
+
+        <Event Name="OnDetach">
+            <GameEvent Type="ChangeBodyMotionType" BodyType="Dynamic"/>
+        </Event>
+
+        <Event Name="OnBoundEnd">
+            <Branch Execute="Item"/>
+        </Event>
+
+        <Event Name="Interaction">
+            <GameEvent Type="ValueSet" TargetType="Target" Name="HasWeapon" Source="Action" Value="1"/>
+            <Branch Execute="Destroy"/>
+        </Event>
+
+        <Event Name="OnShot">
+            <Branch Execute="GimmickOn"/>
+        </Event>
+    </GlobalEvent>
+
+    <GimmickOn DirectionType="MoveDirection">
+        <Event Name="OnEnter">
+            <GameEvent Type="ChangeBodyMotionType" BodyType="Kinematic"/>
+            <GameEvent Type="SetActiveTrigger" Active="True"/>
+        </Event>
+
+        <Event Name="OnBound">    
+            <GameEvent Type="AttackTarget" SkillName="Damage3Attack" TargetType="Target" Range="(0.1, 0.1)" PositionType="ContactPoint"/>
+        </Event>
+    </GimmickOn>
+
+    <Item>
+        <Event Name="OnEnter">
+            <GameEvent Type="ChangeBodyMotionType" BodyType="Dynamic"/>
+            <GameEvent Type="SetActiveTrigger" Active="False"/>
+        </Event>
+    </Item>
+
+    <Destroy>
+        <Event Name="OnEnter">
+            <GameEvent Type="ReleaseActor"/>
+        </Event>
+    </Destroy>
+</GimmickData>
+
+ 

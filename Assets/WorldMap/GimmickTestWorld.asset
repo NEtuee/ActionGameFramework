@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecf0aad5cd2cec249b94067c9e78c907, type: 3}
+  m_Name: GimmickTestWorld
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.WorldMapData
+  _worldName: GimmickTest
+  _tileSize: 1
+  _rooms:
+  - _roomName: GimmickTestRoom
+    _roomId: 1
+    _roomPrefab: {fileID: 4919435587042064496, guid: 865b6fcdf8d04a448a80760be35c3d0e, type: 3}
+    _pivot: {x: -15, y: -19, z: 0}
+    _bound:
+      Min:
+        x: -143
+        y: -19
+        z: 0
+      Max:
+        x: 2
+        y: 12
+        z: 0
+    _outlineVertices:
+    - {x: -128, y: 0}
+    - {x: -128, y: 31}
+    - {x: 17, y: 31}
+    - {x: 17, y: 0}
+    _neighbors: []
+    _navBakeData:
+      _groundSegments:
+      - _start: {x: -127, y: 1}
+        _end: {x: 16, y: 1}
+        _minX: -127
+        _maxX: 16
+        _y: 1
+      - _start: {x: -66, y: 5}
+        _end: {x: -63, y: 5}
+        _minX: -66
+        _maxX: -63
+        _y: 5
+      - _start: {x: -56, y: 5}
+        _end: {x: -53, y: 5}
+        _minX: -56
+        _maxX: -53
+        _y: 5
+      - _start: {x: -127, y: 16}
+        _end: {x: 8, y: 16}
+        _minX: -127
+        _maxX: 8
+        _y: 16
+      _jumpEdges:
+      - _fromGroundIndex: 0
+        _toGroundIndex: 1
+        _fromRate: 0.43706295
+        _toRate: 0.5
+      - _fromGroundIndex: 0
+        _toGroundIndex: 2
+        _fromRate: 0.506993
+        _toRate: 0.5
+      _nodes:
+      - _groundIndex: 0
+        _rate: 0.437
+        _pos: {x: -64.509, y: 1}
+        _edgeStartIndex: 0
+        _edgeCount: 2
+      - _groundIndex: 0
+        _rate: 0.507
+        _pos: {x: -54.498997, y: 1}
+        _edgeStartIndex: 2
+        _edgeCount: 2
+      - _groundIndex: 1
+        _rate: 0.5
+        _pos: {x: -64.5, y: 5}
+        _edgeStartIndex: 4
+        _edgeCount: 1
+      - _groundIndex: 2
+        _rate: 0.5
+        _pos: {x: -54.5, y: 5}
+        _edgeStartIndex: 5
+        _edgeCount: 1
+      _edges:
+      - _toNodeIndex: 1
+        _cost: 10.010006
+        _type: 0
+        _direction: 0
+      - _toNodeIndex: 2
+        _cost: 4.00001
+        _type: 1
+        _direction: 1
+      - _toNodeIndex: 0
+        _cost: 10.010006
+        _type: 0
+        _direction: 0
+      - _toNodeIndex: 3
+        _cost: 4
+        _type: 1
+        _direction: -1
+      - _toNodeIndex: 0
+        _cost: 4.00001
+        _type: 1
+        _direction: -1
+      - _toNodeIndex: 1
+        _cost: 4
+        _type: 1
+        _direction: 1
+      _nodeRanges:
+      - _startIndex: 0
+        _count: 2
+      - _startIndex: 2
+        _count: 1
+      - _startIndex: 3
+        _count: 1
+      - _startIndex: -1
+        _count: 0
+    _respawnPoints:
+    - {x: -64.5, y: 1, z: 0}
+    - {x: -55.5, y: 1, z: 0}
+  _editorVirtualGroundLines: []

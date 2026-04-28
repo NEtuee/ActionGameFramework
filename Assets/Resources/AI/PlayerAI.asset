@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db86ef8589bdac04888410560072d5c3, type: 3}
+  m_Name: PlayerAI
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.AIData
+  _name: PlayerAI
+  _globalSignalData:
+  - _signalType: 3
+    _branches:
+    - _branchName: Dead
+      _branchNameHash: 3305619476
+      _keepAnimationRate: 0
+      _blendTime: 0
+      _blendFrame: 0
+      _conditionGroups:
+      - _orConditions:
+        - _conditionType: 65
+          _conditionInput:
+            rid: -2
+    - _branchName: Hit
+      _branchNameHash: 3214864757
+      _keepAnimationRate: 0
+      _blendTime: 0
+      _blendFrame: 0
+      _conditionGroups:
+      - _orConditions:
+        - _conditionType: 12
+          _conditionInput:
+            rid: -2
+    _gameEvents: []
+  _aiStates:
+  - _name: Empty
+    _updateInterval: 1
+    _aiLogic: {fileID: 0}
+    _logicCustomValueOverrides: []
+    _aiSignalData: []
+    _aiCustomSignalData:
+    - _nameHash: 2727952604
+      _consume: 0
+      _branches:
+      - _branchName: GrabObjectLogic
+        _branchNameHash: 2862987949
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups: []
+      _gameEvents: []
+    - _nameHash: 1947955720
+      _consume: 0
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149796
+      - rid: 895908010578149797
+  - _name: GrabObjectLogic
+    _updateInterval: 0.5
+    _aiLogic: {fileID: 11400000, guid: c284016648b3b3a419dc67fc322930e8, type: 2}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 3
+      _branches:
+      - _branchName: Empty
+        _branchNameHash: 833513493
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: Hit
+    _updateInterval: 1
+    _aiLogic: {fileID: 0}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 0
+      _branches:
+      - _branchName: Empty
+        _branchNameHash: 833513493
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups: []
+      _gameEvents:
+      - rid: 895908010578149798
+    _aiCustomSignalData: []
+  - _name: Dead
+    _updateInterval: 1
+    _aiLogic: {fileID: 0}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 0
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149799
+    _aiCustomSignalData: []
+  _defaultStateIndex: 0
+  _aiValues: []
+  _sourceXmlFile: {fileID: 4900000, guid: 51f803f386bb4c44bb34ef926d7cc6b3, type: 3}
+  _lastXmlHash: 1379210812
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 895908010578149796
+      type: {class: GameEventData_SetDirection, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _directionGetType: 2
+    - rid: 895908010578149797
+      type: {class: GameEventData_SetAction, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _actionNameHash: 1583902767
+    - rid: 895908010578149798
+      type: {class: GameEventData_SetAction, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _actionNameHash: 3214864757
+    - rid: 895908010578149799
+      type: {class: GameEventData_ReleaseActor, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0

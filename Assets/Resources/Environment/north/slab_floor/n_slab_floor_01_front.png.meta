@@ -1,0 +1,446 @@
+fileFormatVersion: 2
+guid: 4e8ba97d0592e9d40b5b0980eb189b47
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9192504030855504912
+    second: n_slab_floor_01_front_0
+  - first:
+      213: 3705657243091171755
+    second: n_slab_floor_01_front_1
+  - first:
+      213: -3723375345518784082
+    second: n_slab_floor_01_front_2
+  - first:
+      213: -390687377296127636
+    second: n_slab_floor_01_front_3
+  - first:
+      213: -34871115171472475
+    second: n_slab_floor_01_front_4
+  - first:
+      213: -8392450005886768419
+    second: n_slab_floor_01_front_5
+  - first:
+      213: -4266307931814555326
+    second: n_slab_floor_01_front_6
+  - first:
+      213: 110050479641526040
+    second: n_slab_floor_01_front_7
+  - first:
+      213: 6093931152899608578
+    second: n_slab_floor_01_front_8
+  - first:
+      213: 4857452853212145938
+    second: n_slab_floor_01_front_9
+  - first:
+      213: -2552960378886404931
+    second: n_slab_floor_01_front_10
+  - first:
+      213: -6844092610296074794
+    second: n_slab_floor_01_front_11
+  - first:
+      213: 4889008234741751580
+    second: n_slab_floor_01_front_12
+  - first:
+      213: -6992513669012409054
+    second: n_slab_floor_01_front_13
+  - first:
+      213: -3916881799227471756
+    second: n_slab_floor_01_front_14
+  - first:
+      213: -8944690720868215760
+    second: n_slab_floor_01_front_15
+  - first:
+      213: 6820641910346606408
+    second: n_slab_floor_01_front_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 357.14
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: n_slab_floor_01_front_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 4703
+        height: 825
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbd284b94aad6080800000000000000
+      internalID: -9192504030855504912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_slab_floor_01_front_1
+      rect:
+        serializedVersion: 2
+        x: 2751
+        y: 777
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba97dc111a32d6330800000000000000
+      internalID: 3705657243091171755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_slab_floor_01_front_2
+      rect:
+        serializedVersion: 2
+        x: 2771
+        y: 774
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1d7ecb9d9e35cc0800000000000000
+      internalID: -3723375345518784082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_slab_floor_01_front_3
+      rect:
+        serializedVersion: 2
+        x: 2893
+        y: 781
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69090a76eff39af0800000000000000
+      internalID: -390687377296127636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_slab_floor_01_front_4
+      rect:
+        serializedVersion: 2
+        x: 2749
+        y: 770
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab584fc7ec148ff0800000000000000
+      internalID: -34871115171472475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_slab_floor_01_front_5
+      rect:
+        serializedVersion: 2
+        x: 2903
+        y: 770
+        width: 9
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddae4eb4f27088b80800000000000000
+      internalID: -8392450005886768419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_slab_floor_01_front_6
+      rect:
+        serializedVersion: 2
+        x: 4370
+        y: 701
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24113c53a870bc4c0800000000000000
+      internalID: -4266307931814555326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_slab_floor_01_front_7
+      rect:
+        serializedVersion: 2
+        x: 4304
+        y: 682
+        width: 59
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ff462045af68100800000000000000
+      internalID: 110050479641526040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_slab_floor_01_front_8
+      rect:
+        serializedVersion: 2
+        x: 4368
+        y: 692
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2009446b81ef19450800000000000000
+      internalID: 6093931152899608578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_slab_floor_01_front_9
+      rect:
+        serializedVersion: 2
+        x: 4248
+        y: 678
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219eae452a3296340800000000000000
+      internalID: 4857452853212145938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_slab_floor_01_front_10
+      rect:
+        serializedVersion: 2
+        x: 4322
+        y: 676
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db444d2cf00129cd0800000000000000
+      internalID: -2552960378886404931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_slab_floor_01_front_11
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 205
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd2d615806e401a0800000000000000
+      internalID: -6844092610296074794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c6ac1468ca0aa1140a3a43eb2e376851
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      n_slab_floor_01_front_0: -9192504030855504912
+      n_slab_floor_01_front_1: 3705657243091171755
+      n_slab_floor_01_front_10: -2552960378886404931
+      n_slab_floor_01_front_11: -6844092610296074794
+      n_slab_floor_01_front_2: -3723375345518784082
+      n_slab_floor_01_front_3: -390687377296127636
+      n_slab_floor_01_front_4: -34871115171472475
+      n_slab_floor_01_front_5: -8392450005886768419
+      n_slab_floor_01_front_6: -4266307931814555326
+      n_slab_floor_01_front_7: 110050479641526040
+      n_slab_floor_01_front_8: 6093931152899608578
+      n_slab_floor_01_front_9: 4857452853212145938
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

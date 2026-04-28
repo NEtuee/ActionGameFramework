@@ -1,0 +1,133 @@
+<CustomValue>
+    <Value Name="HasWeapon" Default="1"/>
+    <Value Name="ThrowFlag" Default="0"/>
+</CustomValue>
+
+<ActionData Name="MaskSword" DefaultState="Idle">
+    <Move IsActionSelection="True">
+        <Branch Condition="GetValue(HasWeapon) == 1" Execute="WeaponMove"/>
+        <Branch Execute="DefaultMove"/>
+    </Move>
+
+    <Idle IsActionSelection="True">
+        <Branch Condition="GetValue(HasWeapon) == 1" Execute="WeaponIdle"/>
+        <Branch Execute="DefaultIdle"/>
+    </Idle>
+    
+    <WeaponIdle MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </WeaponIdle>
+
+    <DefaultIdle MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle_Unarmed">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </DefaultIdle>
+
+    <SearchWeapon MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle_Unarmed">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="SearchWeapon"/>
+    </SearchWeapon>
+
+    <PickupWeapon MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+            <GameEvent Type="ForceInteraction" TargetType="Target" Name="ManualInteraction"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </PickupWeapon>
+    
+    <WeaponMove MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput AccEasingType="OutQuad" TargetSpeedRate="5" AccTime="0.2"/>
+        <Animation Name="Move">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Move"/>
+    </WeaponMove>
+
+    <DefaultMove MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput AccEasingType="OutQuad" TargetSpeedRate="5" AccTime="0.2"/>
+        <Animation Name="Move_Unarmed">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Move"/>
+    </DefaultMove>
+
+    <Turn MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+        </Animation>
+
+    </Turn>
+
+    <AttackReady ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="AttackReady">
+        </Animation>
+
+    </AttackReady>
+
+    <Attack ActionTime="1" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Attack">
+            <GameEvent Type="Attack" StartFrame="0" SkillName="Damage3Attack" Range="(3,2)" Offset="(1.0,1)"/>
+            <ValueSet Name="ThrowFlag" Value="1"/>
+        </Animation>
+    </Attack>
+
+    <RangeAttackReady ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="ThrowReady">
+        </Animation>
+
+    </RangeAttackReady>
+
+    <RangeAttack ActionTime="1" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Throw">
+            <GameEvent Type="StartShot" StartFrame="0" ShotTargetType="SpawnGimmick" GimmickKey="WeaponItem" Offset="(0,1.0)" ShotType="TargetSpeed" Speed="30" PositionType="Target" MaxBoundCount="1"/>
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/swing1"/>
+            <ValueSet Name="HasWeapon" Value="0"/>
+            <ValueSet Name="ThrowFlag" Value="0"/>
+        </Animation>
+    </RangeAttack>
+
+    <OnHit ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+            <GameEvent Type="Jump" StartFrame="0" JumpHeight="0.2"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="OnHit"/>
+    </OnHit>
+
+    <AIMove MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Mode="AIPath" TargetSpeedRate="7" AccTime="0.2"/>
+        <Animation Name="Move_Unarmed">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="AIMove"/>
+    </AIMove>
+
+    <AIJumpStart ActionTime="1.0" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" IgnoreCeil="True" IgnoreCollision="True">
+        <MovementInput Mode="AIPath" TargetSpeedRate="18"/>
+
+        <Animation Name="Move_Unarmed">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="AIJumpStart"/>
+    </AIJumpStart>
+
+</ActionData>
+
+ 

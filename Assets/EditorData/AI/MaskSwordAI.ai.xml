@@ -1,0 +1,84 @@
+<AIData Name="EnemyAI" DefaultState="Patrol">
+    <GlobalEvent>
+        <Frame>
+            <Branch Condition="IsDead" Execute="Dead"/>
+        </Frame>
+    </GlobalEvent>
+    
+    <Patrol UpdateInterval="1.0" AILogic="PatrolLogic" _SearchRange="10">
+        <Frame>
+            <Branch Condition="GetValue(HasWeapon, Action) == 0" Execute="PickWeapon"/>
+            
+            <!-- <Branch Condition="OnHit" Execute="Hit"/> -->
+            <Branch Condition="HasTarget && CheckGround(Forward) && WallDistance()>=1" Execute="ChaseAttack"/>
+        </Frame>
+    </Patrol>
+
+    <ChaseAttack UpdateInterval="0.5" AILogic="ChaseAttackLogic">
+        <Frame>
+            <Branch Condition="GetValue(HasWeapon, Action) == 0" Execute="PickWeapon"/>
+
+            <!-- <Branch Condition="OnHit" Execute="Hit"/> -->
+            <Branch Condition="LogicTerminated" Execute="Patrol"/>
+
+            <Branch Condition="GetValue(ThrowFlag, Action) == 1 && TargetDistanceHorizontal() > 5 && TargetDistanceHorizontal() <= 10" Execute="WeaponThrow"/>
+            <Branch Condition="OnAttackParried" Execute="Parried"/>
+        </Frame>
+    </ChaseAttack>
+
+    <WeaponThrow UpdateInterval="0.5" AILogic="KitingAttackLogic" _MinDistance="5" _MaxDistance="10" _AttackDistance="7" _AttackPercentage="100">
+        <Frame>
+            <Branch Condition="GetValue(HasWeapon, Action) == 0" Execute="PickWeapon"/>
+
+            <!-- <Branch Condition="OnHit" Execute="Hit"/> -->
+            <Branch Condition="LogicTerminated" Execute="Patrol"/>
+
+            <Branch Condition="TargetDistanceHorizontal() < 4" Execute="ChaseAttack"/>
+        </Frame>
+    </WeaponThrow>
+
+    <Search UpdateInterval="1.0" AILogic="PatrolLogic" _SearchRange="30" _SearchPivotX="0.5">
+        <Frame>
+            <!-- <Branch Condition="OnHit" Execute="Hit"/> -->
+            <Branch Condition="HasTarget && CheckGround(Forward) && WallDistance()>=1" Execute="ChaseAttack"/>
+        </Frame>
+
+        <Update>
+            <Branch Condition="!HasTarget" Execute="Patrol"/>
+        </Update>
+    </Search>
+
+    <PickWeapon UpdateInterval="0.5" AILogic="PickWeaponLogic" _SearchRange="50">
+        <Frame>
+            <Branch Condition="LogicTerminated && GetValue(HasWeapon, Action) == 1" Execute="Search"/>
+
+            <!-- <Branch Condition="OnHit" Execute="Hit"/> -->
+            <Branch Condition="LogicTerminated" Execute="PickWeapon"/>
+        </Frame>
+    </PickWeapon>
+
+    <Hit UpdateInterval="0.5" AILogic="HitLogic">
+        <Frame>
+            <Branch Condition="LogicTerminated && GetValue(HasWeapon, Action) == 0" Execute="PickWeapon"/>
+            <Branch Condition="LogicTerminated && HasTarget" Execute="ChaseAttack"/>
+            <Branch Condition="LogicTerminated" Execute="Patrol"/>
+        </Frame>
+    </Hit>
+
+    <Parried UpdateInterval="1.5">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+        </EnterState>
+
+        <Update>
+            <Branch Execute="Patrol"/>
+        </Update>
+    </Parried>
+
+    <Dead UpdateInterval="1.0">
+        <EnterState>
+            <GameEvent Type="ReleaseActor"/>
+        </EnterState>
+    </Dead>
+
+</AIData> 

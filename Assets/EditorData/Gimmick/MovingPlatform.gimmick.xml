@@ -1,0 +1,28 @@
+<GimmickData Name="OnOffSignalGimmick" DefaultState="GimmickOff">
+    <GlobalEvent>
+        <Event Name="GimmickOn" Key="MoveForward">
+            <Branch Execute="MoveForward"/>
+        </Event>
+
+        <Event Name="GimmickOn" Key="MoveBackward">
+            <Branch Execute="MoveBackward"/>
+        </Event>
+
+        <Event Name="GimmickOff">
+            <Branch Execute="GimmickOff"/>
+        </Event>
+    </GlobalEvent>
+
+    <MoveForward MovementType="Track">
+        <MovementInput Speed="5" StopOnPoint="True"/>
+    </MoveForward>
+
+    <MoveBackward MovementType="Track">
+        <MovementInput Speed="-5" StopOnPoint="True"/>
+    </MoveBackward>
+
+    <GimmickOff>
+    </GimmickOff>
+</GimmickData>
+
+ 

@@ -1,0 +1,47 @@
+<GimmickData Name="Elevator" DefaultState="WaitUp">
+
+    <MoveUp MovementType="Track">
+        <MovementInput Speed="5" StopOnPoint="True"/>
+
+        <Event Name="OnFrame">
+            <Branch Condition="TrackArrived" Execute="ArriveUp"/>
+        </Event>
+    </MoveUp>
+
+    <MoveDown MovementType="Track">
+        <MovementInput Speed="-5" StopOnPoint="True"/>
+
+        <Event Name="OnFrame">
+            <Branch Condition="TrackArrived" Execute="ArriveDown"/>
+        </Event>
+    </MoveDown>
+
+    <ArriveUp>
+        <Event Name="OnFrame">
+            <Branch Condition="!HasRider" Execute="WaitUp"/>
+        </Event>
+    </ArriveUp>
+
+    <WaitUp>
+        <Event Name="OnFrame">
+            <Branch Condition="HasRider" Execute="MoveDown"/>
+            <Branch Condition="PlayerDistanceVertical()<=-7" Execute="MoveDown"/>
+        </Event>
+    </WaitUp>
+
+    <ArriveDown>
+        <Event Name="OnFrame">
+            <Branch Condition="!HasRider" Execute="WaitDown"/>
+        </Event>
+    </ArriveDown>
+
+    <WaitDown>
+        <Event Name="OnFrame">
+            <Branch Condition="HasRider" Execute="MoveUp"/>
+            <Branch Condition="PlayerDistanceVertical()>=7" Execute="MoveUp"/>
+        </Event>
+    </WaitDown>
+
+</GimmickData>
+
+ 

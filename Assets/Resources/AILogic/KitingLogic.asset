@@ -1,0 +1,585 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32cc32097d9e3ff4b99f76929db411fc, type: 3}
+  m_Name: KitingLogic
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.AILogicData
+  _name: KitingLogic
+  _globalSignalData: []
+  _logicStates:
+  - _name: JudgeDistance
+    _updateInterval: 0
+    _isInteraction: 0
+    _logicType: 0
+    _logicInput:
+      rid: -2
+    _targetSearchMode: 1
+    _targetAcquireMode: 0
+    _targetType: 2
+    _targetTagHash: 0
+    _targetInteractionKeyHash: 0
+    _targetSearchRange:
+      _x:
+        _mode: 0
+        _value: 40
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 7
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _targetSearchPivot:
+      _x:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _offset:
+      _x:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 3.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _logicSignalData:
+    - _signalType: 3
+      _branches:
+      - _branchName: Terminate
+        _branchNameHash: 1431341057
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 17
+            _conditionInput:
+              rid: 895908010578149908
+      - _branchName: KeepDistance
+        _branchNameHash: 512460348
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 18
+            _conditionInput:
+              rid: 895908010578149909
+      - _branchName: Chase
+        _branchNameHash: 3985894552
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 18
+            _conditionInput:
+              rid: 895908010578149910
+      - _branchName: Wait
+        _branchNameHash: 3514039627
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups: []
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: Wait
+    _updateInterval: 0
+    _isInteraction: 0
+    _logicType: 0
+    _logicInput:
+      rid: -2
+    _targetSearchMode: 1
+    _targetAcquireMode: 0
+    _targetType: 2
+    _targetTagHash: 0
+    _targetInteractionKeyHash: 0
+    _targetSearchRange:
+      _x:
+        _mode: 0
+        _value: 40
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 7
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _targetSearchPivot:
+      _x:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _offset:
+      _x:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 3.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _logicSignalData:
+    - _signalType: 0
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149911
+    - _signalType: 3
+      _branches:
+      - _branchName: JudgeDistance
+        _branchNameHash: 48073346
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 1
+            _conditionInput:
+              rid: -2
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: KeepDistance
+    _updateInterval: 0.5
+    _isInteraction: 0
+    _logicType: 0
+    _logicInput:
+      rid: -2
+    _targetSearchMode: 1
+    _targetAcquireMode: 0
+    _targetType: 2
+    _targetTagHash: 0
+    _targetInteractionKeyHash: 0
+    _targetSearchRange:
+      _x:
+        _mode: 0
+        _value: 40
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 7
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _targetSearchPivot:
+      _x:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _offset:
+      _x:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 3.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _logicSignalData:
+    - _signalType: 0
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149912
+    - _signalType: 3
+      _branches:
+      - _branchName: Terminate
+        _branchNameHash: 1431341057
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 17
+            _conditionInput:
+              rid: 895908010578149913
+      - _branchName: Wait
+        _branchNameHash: 3514039627
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 21
+            _conditionInput:
+              rid: 895908010578149914
+          - _conditionType: 20
+            _conditionInput:
+              rid: 895908010578149915
+      - _branchName: Wait
+        _branchNameHash: 3514039627
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 18
+            _conditionInput:
+              rid: 895908010578149916
+      _gameEvents:
+      - rid: 895908010578149917
+    _aiCustomSignalData: []
+  - _name: Chase
+    _updateInterval: 0.5
+    _isInteraction: 0
+    _logicType: 0
+    _logicInput:
+      rid: -2
+    _targetSearchMode: 1
+    _targetAcquireMode: 0
+    _targetType: 2
+    _targetTagHash: 0
+    _targetInteractionKeyHash: 0
+    _targetSearchRange:
+      _x:
+        _mode: 0
+        _value: 40
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 7
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _targetSearchPivot:
+      _x:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _offset:
+      _x:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 3.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _logicSignalData:
+    - _signalType: 0
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149918
+    - _signalType: 3
+      _branches:
+      - _branchName: Terminate
+        _branchNameHash: 1431341057
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 17
+            _conditionInput:
+              rid: 895908010578149919
+      - _branchName: Wait
+        _branchNameHash: 3514039627
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 21
+            _conditionInput:
+              rid: 895908010578149920
+          - _conditionType: 20
+            _conditionInput:
+              rid: 895908010578149921
+      - _branchName: Wait
+        _branchNameHash: 3514039627
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 18
+            _conditionInput:
+              rid: 895908010578149922
+      _gameEvents:
+      - rid: 895908010578149923
+    _aiCustomSignalData: []
+  - _name: Terminate
+    _updateInterval: 1
+    _isInteraction: 0
+    _logicType: 0
+    _logicInput:
+      rid: -2
+    _targetSearchMode: 2
+    _targetAcquireMode: 0
+    _targetType: 2
+    _targetTagHash: 0
+    _targetInteractionKeyHash: 0
+    _targetSearchRange:
+      _x:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _targetSearchPivot:
+      _x:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _offset:
+      _x:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _logicSignalData:
+    - _signalType: 0
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149924
+    - _signalType: 2
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149925
+    _aiCustomSignalData: []
+  _defaultStateIndex: 0
+  _logicValues:
+  - _name: MinDistance
+    _nameHash: 3208555661
+    _value:
+      _mode: 0
+      _value: 7
+      _customValueNameHash: 0
+      _randomMin: 0
+      _randomMax: 0
+  - _name: MaxDistance
+    _nameHash: 2716585179
+    _value:
+      _mode: 0
+      _value: 9
+      _customValueNameHash: 0
+      _randomMin: 0
+      _randomMax: 0
+  - _name: WaitDistance
+    _nameHash: 227785004
+    _value:
+      _mode: 0
+      _value: 8
+      _customValueNameHash: 0
+      _randomMin: 0
+      _randomMax: 0
+  _sourceXmlFile: {fileID: 4900000, guid: 4fc30334d8ed2be4abb89fbcab81f144, type: 3}
+  _lastXmlHash: 3072391612
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 895908010578149908
+      type: {class: ActorConditionInputBase, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 1
+    - rid: 895908010578149909
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 5
+        _compareValue:
+          _mode: 1
+          _value: 0
+          _customValueNameHash: 3208555661
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149910
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 2
+        _compareValue:
+          _mode: 1
+          _value: 0
+          _customValueNameHash: 2716585179
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149911
+      type: {class: GameEventData_SetAction, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _actionNameHash: 435573780
+    - rid: 895908010578149912
+      type: {class: GameEventData_SetAction, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _actionNameHash: 583642729
+    - rid: 895908010578149913
+      type: {class: ActorConditionInputBase, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 1
+    - rid: 895908010578149914
+      type: {class: ActorConditionCheckGroundInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 1
+        _directionGetType: 0
+    - rid: 895908010578149915
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 3
+        _compareValue:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149916
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 2
+        _compareValue:
+          _mode: 1
+          _value: 0
+          _customValueNameHash: 227785004
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149917
+      type: {class: GameEventData_SetDirection, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _directionGetType: 3
+    - rid: 895908010578149918
+      type: {class: GameEventData_SetAction, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _actionNameHash: 583642729
+    - rid: 895908010578149919
+      type: {class: ActorConditionInputBase, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 1
+    - rid: 895908010578149920
+      type: {class: ActorConditionCheckGroundInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 1
+        _directionGetType: 0
+    - rid: 895908010578149921
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 3
+        _compareValue:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149922
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 3
+        _compareValue:
+          _mode: 1
+          _value: 0
+          _customValueNameHash: 227785004
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149923
+      type: {class: GameEventData_SetDirection, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _directionGetType: 2
+    - rid: 895908010578149924
+      type: {class: GameEventData_SetAction, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _actionNameHash: 435573780
+    - rid: 895908010578149925
+      type: {class: GameEventData_TerminateLogic, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0

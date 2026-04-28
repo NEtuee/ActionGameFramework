@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: eb053e1504e4c784298d28249d0ec189
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1909734358504118820
+    second: n_ice_floor_2_0
+  - first:
+      213: -3721446298765832095
+    second: n_ice_floor_2_1
+  - first:
+      213: -5399300137408905640
+    second: n_ice_floor_2_2
+  - first:
+      213: -752075398839780477
+    second: n_ice_floor_2_3
+  - first:
+      213: -1392716833383941873
+    second: n_ice_floor_2_4
+  - first:
+      213: -5404871302740203987
+    second: n_ice_floor_2_5
+  - first:
+      213: 7304552435875920838
+    second: n_ice_floor_2_6
+  - first:
+      213: -7912930253284155824
+    second: n_ice_floor_2_7
+  - first:
+      213: -4121237201303999078
+    second: n_ice_floor_2_8
+  - first:
+      213: -6311994146643349719
+    second: n_ice_floor_2_9
+  - first:
+      213: 3966220141432845943
+    second: n_ice_floor_2_10
+  - first:
+      213: 5203418643849497498
+    second: n_ice_floor_2_11
+  - first:
+      213: -5197460136887923882
+    second: n_ice_floor_2_12
+  - first:
+      213: -2259830734998032132
+    second: n_ice_floor_2_13
+  - first:
+      213: 6375286562877806843
+    second: n_ice_floor_2_14
+  - first:
+      213: 7515894134768653806
+    second: n_ice_floor_2_15
+  - first:
+      213: 2513449613764461210
+    second: n_ice_floor_2_16
+  - first:
+      213: -4124417218406772533
+    second: n_ice_floor_2_17
+  - first:
+      213: -3921660552481615900
+    second: n_ice_floor_2_18
+  - first:
+      213: 559203875583845413
+    second: n_ice_floor_2_19
+  - first:
+      213: 4961150515684911233
+    second: n_ice_floor_2_20
+  - first:
+      213: -6921955768568435944
+    second: n_ice_floor_2_21
+  - first:
+      213: -2958759236804307249
+    second: n_ice_floor_2_22
+  - first:
+      213: -7445308227515160260
+    second: n_ice_floor_2_23
+  - first:
+      213: -1415350484760321471
+    second: n_ice_floor_2_24
+  - first:
+      213: -4635123216765715405
+    second: n_ice_floor_2_25
+  - first:
+      213: 551767727784978326
+    second: n_ice_floor_2_26
+  - first:
+      213: 986339579498356448
+    second: n_ice_floor_2_27
+  - first:
+      213: -7134998863929156504
+    second: n_ice_floor_2_28
+  - first:
+      213: -9151985563793588118
+    second: n_ice_floor_2_29
+  - first:
+      213: -7940868961285551407
+    second: n_ice_floor_2_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 357.14
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: n_ice_floor_2_0
+      rect:
+        serializedVersion: 2
+        x: 2503
+        y: 411
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a1ff5e74db08a10800000000000000
+      internalID: 1909734358504118820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_1
+      rect:
+        serializedVersion: 2
+        x: 2523
+        y: 408
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160de5fee44ca5cc0800000000000000
+      internalID: -3721446298765832095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_2
+      rect:
+        serializedVersion: 2
+        x: 3170
+        y: 441
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e360ab125d115b0800000000000000
+      internalID: -5399300137408905640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_3
+      rect:
+        serializedVersion: 2
+        x: 3192
+        y: 461
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b38dfc8671095f0800000000000000
+      internalID: -752075398839780477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_4
+      rect:
+        serializedVersion: 2
+        x: 3210
+        y: 464
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0971714b631cace0800000000000000
+      internalID: -1392716833383941873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_5
+      rect:
+        serializedVersion: 2
+        x: 3266
+        y: 470
+        width: 63
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26a777bf2a0ef4b0800000000000000
+      internalID: -5404871302740203987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_6
+      rect:
+        serializedVersion: 2
+        x: 3348
+        y: 471
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb399f3dbbfe5560800000000000000
+      internalID: 7304552435875920838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_7
+      rect:
+        serializedVersion: 2
+        x: 3381
+        y: 483
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e5e80fbdf9f2290800000000000000
+      internalID: -7912930253284155824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_8
+      rect:
+        serializedVersion: 2
+        x: 3406
+        y: 503
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d6625c99c6ec6c0800000000000000
+      internalID: -4121237201303999078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_9
+      rect:
+        serializedVersion: 2
+        x: 3418
+        y: 498
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f6af814ca4768a0800000000000000
+      internalID: -6311994146643349719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_10
+      rect:
+        serializedVersion: 2
+        x: 3442
+        y: 417
+        width: 57
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776ba176438da0730800000000000000
+      internalID: 3966220141432845943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_11
+      rect:
+        serializedVersion: 2
+        x: 5193
+        y: 417
+        width: 57
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b4b4c00b1463840800000000000000
+      internalID: 5203418643849497498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_12
+      rect:
+        serializedVersion: 2
+        x: 5260
+        y: 498
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bca86fa89eed7b0800000000000000
+      internalID: -5197460136887923882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_13
+      rect:
+        serializedVersion: 2
+        x: 5277
+        y: 503
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0beeb6be773a0e0800000000000000
+      internalID: -2259830734998032132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_14
+      rect:
+        serializedVersion: 2
+        x: 5281
+        y: 483
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf817a9e951997850800000000000000
+      internalID: 6375286562877806843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_15
+      rect:
+        serializedVersion: 2
+        x: 5319
+        y: 471
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5d35805e1dd4860800000000000000
+      internalID: 7515894134768653806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_16
+      rect:
+        serializedVersion: 2
+        x: 5363
+        y: 470
+        width: 63
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92064d5b1191e220800000000000000
+      internalID: 2513449613764461210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_17
+      rect:
+        serializedVersion: 2
+        x: 5453
+        y: 464
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc01c57546023c6c0800000000000000
+      internalID: -4124417218406772533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_18
+      rect:
+        serializedVersion: 2
+        x: 5481
+        y: 463
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4efcbaf51867399c0800000000000000
+      internalID: -3921660552481615900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_19
+      rect:
+        serializedVersion: 2
+        x: 5491
+        y: 441
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524623946f0b2c700800000000000000
+      internalID: 559203875583845413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_20
+      rect:
+        serializedVersion: 2
+        x: 6158
+        y: 408
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18825a4db1c89d440800000000000000
+      internalID: 4961150515684911233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_21
+      rect:
+        serializedVersion: 2
+        x: 6171
+        y: 411
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b238f07e540ff90800000000000000
+      internalID: -6921955768568435944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 8692
+        height: 406
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc69f5a762060f6d0800000000000000
+      internalID: -2958759236804307249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_23
+      rect:
+        serializedVersion: 2
+        x: 2623
+        y: 383
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c396aaf2d93fca890800000000000000
+      internalID: -7445308227515160260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_24
+      rect:
+        serializedVersion: 2
+        x: 6062
+        y: 383
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1422f23ab3aab5ce0800000000000000
+      internalID: -1415350484760321471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_25
+      rect:
+        serializedVersion: 2
+        x: 2594
+        y: 53
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c73860efbbcafb0800000000000000
+      internalID: -4635123216765715405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_26
+      rect:
+        serializedVersion: 2
+        x: 2609
+        y: 67
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697e52533d548a700800000000000000
+      internalID: 551767727784978326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_27
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 70
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee58e72f9e20bd00800000000000000
+      internalID: 986339579498356448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_28
+      rect:
+        serializedVersion: 2
+        x: 6069
+        y: 67
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86cdfaa06546bfc90800000000000000
+      internalID: -7134998863929156504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_29
+      rect:
+        serializedVersion: 2
+        x: 6074
+        y: 70
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6084987e9d9df080800000000000000
+      internalID: -9151985563793588118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_ice_floor_2_30
+      rect:
+        serializedVersion: 2
+        x: 6074
+        y: 53
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da46a290cd5cc190800000000000000
+      internalID: -7940868961285551407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      n_ice_floor_2_0: 1909734358504118820
+      n_ice_floor_2_1: -3721446298765832095
+      n_ice_floor_2_10: 3966220141432845943
+      n_ice_floor_2_11: 5203418643849497498
+      n_ice_floor_2_12: -5197460136887923882
+      n_ice_floor_2_13: -2259830734998032132
+      n_ice_floor_2_14: 6375286562877806843
+      n_ice_floor_2_15: 7515894134768653806
+      n_ice_floor_2_16: 2513449613764461210
+      n_ice_floor_2_17: -4124417218406772533
+      n_ice_floor_2_18: -3921660552481615900
+      n_ice_floor_2_19: 559203875583845413
+      n_ice_floor_2_2: -5399300137408905640
+      n_ice_floor_2_20: 4961150515684911233
+      n_ice_floor_2_21: -6921955768568435944
+      n_ice_floor_2_22: -2958759236804307249
+      n_ice_floor_2_23: -7445308227515160260
+      n_ice_floor_2_24: -1415350484760321471
+      n_ice_floor_2_25: -4635123216765715405
+      n_ice_floor_2_26: 551767727784978326
+      n_ice_floor_2_27: 986339579498356448
+      n_ice_floor_2_28: -7134998863929156504
+      n_ice_floor_2_29: -9151985563793588118
+      n_ice_floor_2_3: -752075398839780477
+      n_ice_floor_2_30: -7940868961285551407
+      n_ice_floor_2_4: -1392716833383941873
+      n_ice_floor_2_5: -5404871302740203987
+      n_ice_floor_2_6: 7304552435875920838
+      n_ice_floor_2_7: -7912930253284155824
+      n_ice_floor_2_8: -4121237201303999078
+      n_ice_floor_2_9: -6311994146643349719
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

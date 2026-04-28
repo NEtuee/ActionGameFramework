@@ -1,0 +1,196 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32cc32097d9e3ff4b99f76929db411fc, type: 3}
+  m_Name: HitLogic
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.AILogicData
+  _name: HitLogic
+  _globalSignalData: []
+  _logicStates:
+  - _name: Hit
+    _updateInterval: 0.5
+    _isInteraction: 0
+    _logicType: 0
+    _logicInput:
+      rid: -2
+    _targetSearchMode: 2
+    _targetAcquireMode: 0
+    _targetType: 2
+    _targetTagHash: 0
+    _targetInteractionKeyHash: 0
+    _targetSearchRange:
+      _x:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _targetSearchPivot:
+      _x:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _offset:
+      _x:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _logicSignalData:
+    - _signalType: 0
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149876
+      - rid: 895908010578149877
+    - _signalType: 1
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149878
+    - _signalType: 3
+      _branches:
+      - _branchName: Hit
+        _branchNameHash: 3214864757
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 12
+            _conditionInput:
+              rid: -2
+      - _branchName: Terminate
+        _branchNameHash: 1431341057
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 1
+            _conditionInput:
+              rid: -2
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: Terminate
+    _updateInterval: 1
+    _isInteraction: 0
+    _logicType: 0
+    _logicInput:
+      rid: -2
+    _targetSearchMode: 2
+    _targetAcquireMode: 0
+    _targetType: 2
+    _targetTagHash: 0
+    _targetInteractionKeyHash: 0
+    _targetSearchRange:
+      _x:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _targetSearchPivot:
+      _x:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _offset:
+      _x:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _logicSignalData:
+    - _signalType: 0
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149879
+      - rid: 895908010578149880
+    _aiCustomSignalData: []
+  _defaultStateIndex: 0
+  _logicValues: []
+  _sourceXmlFile: {fileID: 4900000, guid: 6eeef824ce229fd49b98388523883059, type: 3}
+  _lastXmlHash: 2484641654
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 895908010578149876
+      type: {class: GameEventData_SetAction, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _actionNameHash: 235379424
+    - rid: 895908010578149877
+      type: {class: GameEventData_SetDirection, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _directionGetType: 2
+    - rid: 895908010578149878
+      type: {class: GameEventData_SetDirection, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _directionGetType: 2
+    - rid: 895908010578149879
+      type: {class: GameEventData_SetAction, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _actionNameHash: 435573780
+    - rid: 895908010578149880
+      type: {class: GameEventData_TerminateLogic, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0

@@ -1,0 +1,38 @@
+<GimmickData Name="Arrow" DefaultState="GimmickOn">
+    <GlobalEvent>
+        <Event Name="OnDetach">
+            <Branch Execute="Destroy"/>
+        </Event>
+    </GlobalEvent>
+
+    <GimmickOn DirectionType="MoveDirection" RotationType="MoveDirection">
+        <Event Name="OnFrame">
+            <Branch Condition="!IsInRoom" Execute="Destroy"/>
+        </Event>
+
+        <Event Name="OnBoundEnd">
+            <GameEvent Type="EndShot"/>
+            <GameEvent Type="Attach" AttachTargetType="ContactPoint"/>
+            <GameEvent Type="WorldImpulse" PositionType="ContactPoint" Radius="0.5" Force="5"/>
+    
+            <GameEvent Type="AttackTarget" SkillName="Damage3Attack" TargetType="Target" Range="(0.1, 0.1)" PositionType="ContactPoint"/>
+            <ValueAdd Name="Penetration" Value="-1"/>
+
+            <Branch Execute="DestroyWait"/>
+        </Event>
+    </GimmickOn>
+
+    <DestroyWait Timer="5" IgnoreCollision="True">
+        <Event Name="OnTimer">
+            <Branch Execute="Destroy"/>
+        </Event>
+    </DestroyWait>
+
+    <Destroy>
+        <Event Name="OnEnter">
+            <GameEvent Type="ReleaseActor"/>
+        </Event>
+    </Destroy>
+</GimmickData>
+
+ 

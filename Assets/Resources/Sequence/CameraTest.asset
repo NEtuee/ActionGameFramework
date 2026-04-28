@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed558c1b51b070d4f9a677c9009187c2, type: 3}
+  m_Name: CameraTest
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.SequenceAsset
+  _name: New Sequence
+  _sequenceType: 0
+  _worldMapData: {fileID: 11400000, guid: 4541e53470a98f84dac31f89566dcf83, type: 2}
+  _roomId: 3
+  _length: 4.6
+  _loop: 0
+  _ownedPrefab: {fileID: 8494374720115769953, guid: be266403cdbb8cb4797eac041b740c8e, type: 3}
+  _ownedPrefabLoadMode: 0
+  _characterSpawns: []
+  _tracks: []
+  references:
+    version: 2
+    RefIds: []

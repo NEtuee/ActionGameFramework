@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b92e3acf41721a42ae94fcc9d4d132b, type: 3}
+  m_Name: ItemSlotData
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.ItemSlotData
+  _slotInfos:
+  - _name: MainWeapon
+    _nameHash: 2576049805
+  - _name: SubWeapon
+    _nameHash: 3263135452
+  - _name: Head
+    _nameHash: 3305619872
+  - _name: Body
+    _nameHash: 2553011202
+  - _name: Foot
+    _nameHash: 2600065250

@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed558c1b51b070d4f9a677c9009187c2, type: 3}
+  m_Name: Test
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.SequenceAsset
+  _name: TestSeq
+  _sequenceType: 0
+  _worldMapData: {fileID: 11400000, guid: 4541e53470a98f84dac31f89566dcf83, type: 2}
+  _roomId: 2
+  _length: 3
+  _loop: 1
+  _ownedPrefab: {fileID: 6026717440893702446, guid: c602c11a09edcc346889443e392f2c66, type: 3}
+  _ownedPrefabLoadMode: 1
+  _characterSpawns: []
+  _tracks:
+  - rid: 6911807850284056677
+  - rid: 6911807872588841056
+  - rid: 6911807872588841059
+  references:
+    version: 2
+    RefIds:
+    - rid: 6911807850284056677
+      type: {class: GameObjectBindingTrack, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _name: 
+        _mute: 0
+        _bindingId: Triangle_2
+        _bindingKey: Triangle_2
+        _bindingTargetType: 1
+        _optional: 0
+        _childTracks:
+        - rid: 6911807850284056678
+        - rid: 6911807850284056686
+        _defaultState:
+          _isCaptured: 1
+          _position: {x: 38.862, y: -2.3579998, z: 0}
+          _rotation: {x: -0, y: -0, z: 0.8675972, w: 0.4972677}
+          _localScale: {x: 5.2014, y: 5.2014, z: 5.2014}
+          _active: 1
+    - rid: 6911807850284056678
+      type: {class: GameObjectRotationTrack, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _name: 
+        _mute: 0
+        _clips:
+        - _startTime: 0
+          _duration: 3
+          _defaultValue: 0
+          _keys:
+          - _id: 1
+            _time: 0
+            _value: 0
+            _interpolation: 1
+          - _id: 5
+            _time: 0.8
+            _value: 271.3266
+            _interpolation: 1
+          - _id: 3
+            _time: 1.4
+            _value: 44.87854
+            _interpolation: 1
+          - _id: 4
+            _time: 2
+            _value: 205.57805
+            _interpolation: 1
+          - _id: 6
+            _time: 3
+            _value: 0
+            _interpolation: 1
+    - rid: 6911807850284056686
+      type: {class: GameObjectTranslationTrack, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _name: 
+        _mute: 0
+        _clips:
+        - _startTime: 0
+          _duration: 3
+          _defaultX: 30.49
+          _defaultY: -3.9799995
+          _xKeys:
+          - _id: 1
+            _time: 0
+            _value: 30.49
+            _interpolation: 1
+          - _id: 10
+            _time: 0.6
+            _value: 41.32
+            _interpolation: 1
+          - _id: 8
+            _time: 1
+            _value: 39.97
+            _interpolation: 1
+          - _id: 9
+            _time: 2
+            _value: 34.43
+            _interpolation: 1
+          - _id: 7
+            _time: 3
+            _value: 30.49
+            _interpolation: 1
+          _yKeys:
+          - _id: 2
+            _time: 0
+            _value: -3.9799995
+            _interpolation: 1
+          - _id: 8
+            _time: 0.6
+            _value: -3.6999998
+            _interpolation: 1
+          - _id: 6
+            _time: 1
+            _value: -3.9799995
+            _interpolation: 1
+          - _id: 7
+            _time: 2
+            _value: 4.129999
+            _interpolation: 1
+          - _id: 5
+            _time: 3
+            _value: -3.9799995
+            _interpolation: 1
+    - rid: 6911807872588841056
+      type: {class: CameraControlTrack, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _name: Camera Control
+        _mute: 0
+        _clips:
+        - _startTime: 0
+          _duration: 1.8
+          _cameraSourceType: 2
+          _cameraBindingId: 
+          _externalBindingKey: 
+        - _startTime: 1.2
+          _duration: 1.8
+          _cameraSourceType: 0
+          _cameraBindingId: CinemachineCamera
+          _externalBindingKey: 
+    - rid: 6911807872588841059
+      type: {class: CameraBindingTrack, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _name: CinemachineCamera
+        _mute: 0
+        _bindingId: CinemachineCamera
+        _bindingKey: CinemachineCamera
+        _bindingTargetType: 1
+        _optional: 0
+        _childTracks: []

@@ -1,0 +1,20 @@
+<AILogicData Name="GotoWaypointLogic" DefaultState="Move">
+    <Move LogicType="PathFollow" UpdateInterval="0.2" TargetSearchRange="(10, 10)">
+        <LogicInput MoveAction="AIMove" MoveStopAction="AIMoveStop" AirDistance="3.5"/>
+
+        <EnterState>
+            <GameEvent Type="FindPath" TargetPositionType="Waypoint"/>
+        </EnterState>
+
+        <Update>
+            <Branch Condition="ArrivePath || !PathValid" Execute="Terminate"/>
+        </Update>
+    </Move>
+
+    <Terminate UpdateInterval="1" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+            <GameEvent Type="TerminateLogic"/>
+        </EnterState>
+    </Terminate>
+</AILogicData>

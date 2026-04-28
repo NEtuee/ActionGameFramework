@@ -1,0 +1,16 @@
+<GimmickData Name="Button" DefaultState="Wait">
+    <GlobalEvent>
+        <Event Name="OnTriggerEnter">
+            <GameEvent Type="SendGimmickEvent" Event="GimmickOn"/>
+        </Event>
+
+        <Event Name="OnTriggerExit">
+            <GameEvent Type="SendGimmickEvent" Event="GimmickOff"/>
+        </Event>
+    </GlobalEvent>
+
+    <Wait>
+    </Wait>
+</GimmickData>
+
+ 

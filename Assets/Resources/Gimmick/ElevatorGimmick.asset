@@ -1,0 +1,304 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa3a8c88c48c78d4d82541817ba8e4cd, type: 3}
+  m_Name: ElevatorGimmick
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.GimmickData
+  _name: Elevator
+  _tags: 
+  _states:
+  - _name: MoveUp
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 5
+    _directionType: 0
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 0
+    _branches: []
+    _gimmickEvents:
+    - _eventNameHash: 3163641900
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData: []
+      _branches:
+      - _branchName: ArriveUp
+        _branchNameHash: 2534280940
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 45
+            _conditionInput:
+              rid: 2547822639487123701
+    _movementInput:
+      rid: 895908010578149983
+  - _name: MoveDown
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 5
+    _directionType: 0
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 0
+    _branches: []
+    _gimmickEvents:
+    - _eventNameHash: 3163641900
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData: []
+      _branches:
+      - _branchName: ArriveDown
+        _branchNameHash: 2679001877
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 45
+            _conditionInput:
+              rid: 2547822639487123702
+    _movementInput:
+      rid: 895908010578149984
+  - _name: ArriveUp
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 0
+    _directionType: 0
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 0
+    _branches: []
+    _gimmickEvents:
+    - _eventNameHash: 3163641900
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData: []
+      _branches:
+      - _branchName: WaitUp
+        _branchNameHash: 3581697326
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 44
+            _conditionInput:
+              rid: 895908010578149985
+    _movementInput:
+      rid: -2
+  - _name: WaitUp
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 0
+    _directionType: 0
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 0
+    _branches: []
+    _gimmickEvents:
+    - _eventNameHash: 3163641900
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData: []
+      _branches:
+      - _branchName: MoveDown
+        _branchNameHash: 912484083
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 44
+            _conditionInput:
+              rid: 2547822639487123703
+      - _branchName: MoveDown
+        _branchNameHash: 912484083
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 47
+            _conditionInput:
+              rid: 895908010578149986
+    _movementInput:
+      rid: -2
+  - _name: ArriveDown
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 0
+    _directionType: 0
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 0
+    _branches: []
+    _gimmickEvents:
+    - _eventNameHash: 3163641900
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData: []
+      _branches:
+      - _branchName: WaitDown
+        _branchNameHash: 437705373
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 44
+            _conditionInput:
+              rid: 895908010578149987
+    _movementInput:
+      rid: -2
+  - _name: WaitDown
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 0
+    _directionType: 0
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 0
+    _branches: []
+    _gimmickEvents:
+    - _eventNameHash: 3163641900
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData: []
+      _branches:
+      - _branchName: MoveUp
+        _branchNameHash: 2792801510
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 44
+            _conditionInput:
+              rid: 2547822639487123704
+      - _branchName: MoveUp
+        _branchNameHash: 2792801510
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 47
+            _conditionInput:
+              rid: 895908010578149988
+    _movementInput:
+      rid: -2
+  _gimmickEvents: []
+  _branches: []
+  _defaultStateIndex: 3
+  _customValues: []
+  _sourceXmlFile: {fileID: 4900000, guid: 0e542a3a1dd605c4f8f77b3d53c83faf, type: 3}
+  _lastXmlHash: 4121281616
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 895908010578149983
+      type: {class: TrackMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _speed:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _stopOnPoint: 1
+    - rid: 895908010578149984
+      type: {class: TrackMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _speed:
+          _mode: 0
+          _value: -5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _stopOnPoint: 1
+    - rid: 895908010578149985
+      type: {class: ActorConditionInputBase, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 1
+    - rid: 895908010578149986
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 5
+        _compareValue:
+          _mode: 0
+          _value: -7
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149987
+      type: {class: ActorConditionInputBase, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 1
+    - rid: 895908010578149988
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 4
+        _compareValue:
+          _mode: 0
+          _value: 7
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 2547822639487123701
+      type: {class: ActorConditionInputBase, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _isNot: 1
+    - rid: 2547822639487123702
+      type: {class: ActorConditionFloatCompareInput, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 5
+        _compareValue:
+          _mode: 0
+          _value: -7
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 2547822639487123703
+      type: {class: ActorConditionInputBase, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _isNot: 1
+    - rid: 2547822639487123704
+      type: {class: ActorConditionFloatCompareInput, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 4
+        _compareValue:
+          _mode: 0
+          _value: 7
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0

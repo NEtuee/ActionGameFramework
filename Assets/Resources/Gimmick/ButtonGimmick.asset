@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa3a8c88c48c78d4d82541817ba8e4cd, type: 3}
+  m_Name: ButtonGimmick
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.GimmickData
+  _name: Button
+  _tags: 
+  _states:
+  - _name: Wait
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 0
+    _directionType: 0
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 0
+    _branches: []
+    _gimmickEvents: []
+    _movementInput:
+      rid: -2
+  _gimmickEvents:
+  - _eventNameHash: 734617889
+    _eventKeyHash: 0
+    _conditionalGroups: []
+    _gameEventData:
+    - rid: 895908010578149981
+    _branches: []
+  - _eventNameHash: 3204173857
+    _eventKeyHash: 0
+    _conditionalGroups: []
+    _gameEventData:
+    - rid: 895908010578149982
+    _branches: []
+  _branches: []
+  _defaultStateIndex: 0
+  _customValues: []
+  _sourceXmlFile: {fileID: 4900000, guid: 07669c68111c2334eb84fa19459323cd, type: 3}
+  _lastXmlHash: 4048798828
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 895908010578149981
+      type: {class: GameEventData_SendGimmickEvent, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _gimmickEventHash: 2328930084
+        _gimmickEventKeyHash: 0
+        _gimmickKeyHash: 0
+    - rid: 895908010578149982
+      type: {class: GameEventData_SendGimmickEvent, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _gimmickEventHash: 3984890850
+        _gimmickEventKeyHash: 0
+        _gimmickKeyHash: 0

@@ -1,0 +1,55 @@
+<CustomValue>
+    <Value Name="SearchRange" Default="18"/>
+    <Value Name="AttackDistance" Default="2"/>
+    <Value Name="TerminateOnce" Default="0"/>
+</CustomValue>
+
+<AILogicData Name="ChaseAttackLogic" DefaultState="Chase">
+    <Chase UpdateInterval="0.5" TargetSearchRange="(SearchRange, 7)" TargetSearchPivot="(0.5, 1)">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Move"/>
+        </EnterState>
+
+        <Frame>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+
+            <Branch Condition="!HasTarget || !CheckGround(Forward) || WallDistance()<1" Execute="Terminate"/>
+            <Branch Condition="TargetDistanceHorizontal()<=AttackDistance" Execute="AttackReady"/>
+        </Frame>
+    </Chase>
+
+    <AttackReady UpdateInterval="0" TargetSearchRange="(SearchRange, 7)" TargetSearchPivot="(0.5, 1)">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+            <GameEvent Type="SetAction" ActionName="AttackReady"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="!HasTarget" Execute="Terminate"/>
+            <Branch Condition="ActionEnd" Execute="Attack"/>
+        </Frame>
+    </AttackReady>
+
+    <Attack UpdateInterval="0" TargetSearchRange="(SearchRange, 7)" TargetSearchPivot="(0.5, 1)">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Attack"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="!HasTarget" Execute="Terminate"/>
+            <Branch Condition="ActionEnd && GetValue(TerminateOnce) == 1" Execute="Terminate"/>
+            <Branch Condition="ActionEnd" Execute="Chase"/>
+        </Frame>
+    </Attack>
+
+    <Terminate UpdateInterval="1" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+        </EnterState>
+        
+        <Update>
+            <GameEvent Type="TerminateLogic"/>
+        </Update>
+    </Terminate>
+
+</AILogicData> 

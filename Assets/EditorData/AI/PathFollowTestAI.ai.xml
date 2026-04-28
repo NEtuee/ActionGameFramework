@@ -1,0 +1,26 @@
+<AIData Name="EnemyAI" DefaultState="Empty">
+    <GlobalEvent>
+        <Frame>
+            <Branch Condition="IsDead" Execute="Dead"/>
+        </Frame>
+    </GlobalEvent>
+    
+    <Empty UpdateInterval="1.0">
+        <Frame>
+            <Branch Condition="PathValid" Execute="PathFollow"/>
+        </Frame>
+    </Empty>
+
+    <PathFollow UpdateInterval="1" AILogic="PathFollowLogic">
+        <Frame>
+            <Branch Condition="!PathValid || LogicTerminated" Execute="Empty"/>
+        </Frame>
+    </PathFollow>
+
+    <Dead UpdateInterval="1.0">
+        <EnterState>
+            <GameEvent Type="ReleaseActor"/>
+        </EnterState>
+    </Dead>
+
+</AIData> 

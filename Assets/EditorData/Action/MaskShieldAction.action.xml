@@ -1,0 +1,88 @@
+<CustomValue>
+    <Value Name="GuardRangeX" Default="2"/>
+    <Value Name="GuardRangeY" Default="2"/>
+
+    <Value Name="GuardRangeOffsetX" Default="0.8"/>
+    <Value Name="GuardRangeOffsetY" Default="1"/>
+</CustomValue>
+
+<ActionData Name="EnemyAction" DefaultState="Idle">
+    <Idle MovementType="FrameMove" DirectionType="Keep" FlipType="Keep">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+            <GameEvent Type="Guard" StartFrame="0" EndFrame="999" DefenceLevel="Light" Range="(GuardRangeX,GuardRangeY)" Offset="(GuardRangeOffsetX,GuardRangeOffsetY)"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </Idle>
+
+    <Move IsActionSelection="True">
+        <Branch Condition="HasTarget" Execute="TargetMove"/>
+        <Branch Execute="DefaultMove"/>
+    </Move>
+
+    <RangeAttackReady IsActionSelection="True">
+        <Branch Execute="AttackReady"/>
+    </RangeAttackReady>
+
+    <RangeAttack IsActionSelection="True">
+        <Branch Execute="Attack"/>
+    </RangeAttack>
+
+    <DefaultMove MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput AccEasingType="OutQuad" TargetSpeedRate="3" AccTime="0.2"/>
+        <Animation Name="Move">
+            <GameEvent Type="Guard" StartFrame="0" EndFrame="999" DefenceLevel="Light" Range="(GuardRangeX,GuardRangeY)" Offset="(GuardRangeOffsetX,GuardRangeOffsetY)"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Move"/>
+    </DefaultMove>
+
+    <TargetMove MovementType="FrameMove" DirectionType="Keep" FlipType="Target">
+        <MovementInput AccEasingType="OutQuad" TargetSpeedRate="3" AccTime="0.2"/>
+        <Animation Name="Move">
+            <GameEvent Type="Guard" StartFrame="0" EndFrame="999" DefenceLevel="Light" Range="(GuardRangeX,GuardRangeY)" Offset="(GuardRangeOffsetX,GuardRangeOffsetY)"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Move"/>
+    </TargetMove>
+
+    <Turn MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+            <GameEvent Type="Guard" StartFrame="0" EndFrame="999" DefenceLevel="Light" Range="(GuardRangeX,GuardRangeY)" Offset="(GuardRangeOffsetX,GuardRangeOffsetY)"/>
+        </Animation>
+
+    </Turn>
+
+    <AttackReady ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0.1" AccTime="0.1"/>
+        <Animation Name="AttackReady">
+            <GameEvent Type="Guard" StartFrame="0" EndFrame="999" DefenceLevel="Light" Range="(GuardRangeX,GuardRangeY)" Offset="(GuardRangeOffsetX,GuardRangeOffsetY)"/>
+        </Animation>
+
+    </AttackReady>
+
+    <Attack ActionTime="1" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="7" AccTime="0.1"/>
+        <Animation Name="Attack">
+            <GameEvent Type="Guard" StartFrame="0" EndFrame="999" DefenceLevel="Light" Range="(GuardRangeX,GuardRangeY)" Offset="(GuardRangeOffsetX,GuardRangeOffsetY)"/>
+            <GameEvent Type="Attack" StartFrame="0" EndFrame="999" SkillName="PushAttack" Range="(1,2)" Offset="(1.5,1)"/>
+        </Animation>
+
+        <Branch Condition="OnAttackSuccess || OnAttackBlocked" Execute="Idle"/>
+    </Attack>
+
+    <OnHit ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+            <GameEvent Type="Guard" StartFrame="0" EndFrame="999" DefenceLevel="Light" Range="(GuardRangeX,GuardRangeY)" Offset="(GuardRangeOffsetX,GuardRangeOffsetY)"/>
+            <GameEvent Type="Jump" StartFrame="0" JumpHeight="0.2"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="OnHit"/>
+    </OnHit>
+
+</ActionData>
+
+ 

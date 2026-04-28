@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: lightpost
+  m_Shader: {fileID: -6465566751694194690, guid: 48916f04f33f9e34fa128b1c65ac326f, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AlphaTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 88fa800013915ff408da5150c5884dd0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SDFTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _WorldPerSdfTexelCustomFunction_75781baaf5d2495ab6d513f44254f142_SDFTexture_0_Texture2D:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CameraOrthoSize: 5
+    - _CameraSize: 6
+    - _EnableExternalAlpha: 0
+    - _ZWrite: 0
+    - _blur_power: 1.2
+    - _blur_range: 9
+    - _blur_start: 0.05
+    - _camerasize: 6
+    - _light_distance_blur_strength: 0.018
+    - _line_noise_intensity: 0
+    - _line_noise_size: 300
+    - _max_light_intensity: 2
+    - _min_light_intensity: 0
+    - _noisesize: 250
+    - _noraml_range: 45
+    - _normal_intensity: 0.01
+    - _normal_size: 3
+    - _normal_size2: 1
+    - _normal_strength: 0.0006
+    - _radial_lines_area: 0.239
+    - _radial_lines_count: 30
+    - _radial_lines_thickness: 0.99923
+    - _sdf_edge_positon: 0.5
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SpriteShadowSourcePosition: {r: 21.51, g: -3, b: 0, a: 0}
+    - _Vector2: {r: 1.72, g: 2.08, b: 0, a: 0}
+    - _light_color: {r: 1, g: 1, b: 1, a: 1}
+    - _light_color_tint: {r: 1, g: 1, b: 1, a: 1}
+    - _lightposition: {r: 21.51, g: -3, b: 0, a: 0}
+    - _shadow_color_tint: {r: 0.495, g: 0.495, b: 0.48496622, a: 1}
+    - _shadowcolor: {r: 0.13549694, g: 0.17266661, b: 0.19496846, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

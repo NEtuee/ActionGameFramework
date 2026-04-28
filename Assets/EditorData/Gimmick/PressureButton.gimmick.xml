@@ -1,0 +1,40 @@
+<GimmickData Name="PressureButton" DefaultState="ButtonUp">
+    <ButtonUp>
+        <Event Name="OnFrame">
+            <Branch Condition="HasRider" Execute="ButtonDownMove"/>
+        </Event>
+    </ButtonUp>
+
+    <ButtonUpMove MovementType="Track">
+        <MovementInput Speed="1" StopOnPoint="True"/>
+
+        <Event Name="OnFrame">
+            <Branch Condition="TrackArrived" Execute="ButtonUp"/>
+        </Event>
+    </ButtonUpMove>
+
+    <ButtonDownMove MovementType="Track">
+        <MovementInput Speed="-1" StopOnPoint="True"/>
+
+        <Event Name="OnFrame">
+            <Branch Condition="!HasRider" Execute="ButtonUpMove"/>
+            <Branch Condition="TrackArrived" Execute="ButtonDown"/>
+        </Event>
+    </ButtonDownMove>
+
+    <ButtonDown>
+        <Event Name="OnEnter">
+            <GameEvent Type="SendGimmickEvent" Event="GimmickOn"/>
+        </Event>
+
+        <Event Name="OnExit">
+            <GameEvent Type="SendGimmickEvent" Event="GimmickOff"/>
+        </Event>
+
+        <Event Name="OnFrame">
+            <Branch Condition="!HasRider" Execute="ButtonUpMove"/>
+        </Event>
+
+    </ButtonDown>
+</GimmickData>
+

@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - GameCamera
+  - RopeAnchor
+  - Event
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - ForceLayer
+  - Water
+  - UI
+  - DecoObject
+  - Terrain
+  - Platform
+  - Object
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: BackgroundObject
+    uniqueID: 1157252617
+    locked: 0
+  - name: Terrain
+    uniqueID: 2308900659
+    locked: 0
+  - name: Object
+    uniqueID: 2834997379
+    locked: 0
+  - name: Effect
+    uniqueID: 1528624327
+    locked: 0
+  m_RenderingLayers:
+  - Default

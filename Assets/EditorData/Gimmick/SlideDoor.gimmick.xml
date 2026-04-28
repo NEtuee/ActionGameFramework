@@ -1,0 +1,39 @@
+<CustomValue>
+    <Value Name="UpSpeed" Default="5"/>
+    <Value Name="DownSpeed" Default="-5"/>
+</CustomValue>
+
+<GimmickData Name="Elevator" DefaultState="Wait">
+
+    <GlobalEvent>
+        <Event Name="GimmickOn">
+            <Branch Execute="MoveUp"/>
+        </Event>
+
+        <Event Name="GimmickOff">
+            <Branch Execute="MoveDown"/>
+        </Event>
+    </GlobalEvent>
+
+    <MoveUp MovementType="Track">
+        <MovementInput Speed="UpSpeed" StopOnPoint="True"/>
+
+        <Event Name="OnFrame">
+            <Branch Condition="TrackArrived" Execute="Wait"/>
+        </Event>
+    </MoveUp>
+
+    <MoveDown MovementType="Track">
+        <MovementInput Speed="DownSpeed" StopOnPoint="True"/>
+
+        <Event Name="OnFrame">
+            <Branch Condition="TrackArrived" Execute="Wait"/>
+        </Event>
+    </MoveDown>
+
+    <Wait>
+    </Wait>
+
+</GimmickData>
+
+ 

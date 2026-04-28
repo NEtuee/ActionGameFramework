@@ -1,0 +1,56 @@
+<AIData Name="EnemyAI" DefaultState="Patrol">
+    <GlobalEvent>
+        <Frame>
+            <Branch Condition="IsDead" Execute="Dead"/>
+        </Frame>
+    </GlobalEvent>
+    
+    <Patrol UpdateInterval="1.0" AILogic="PatrolLogic" _SearchRange="10">
+        <Frame>
+            <Branch Condition="!IsCatcher && HasTarget && CheckGround(Forward) && WallDistance()>=1" Execute="PickItem"/>
+            <Branch Condition="IsCatcher && HasTarget && CheckGround(Forward) && WallDistance()>=1" Execute="ObjectThrow"/>
+        </Frame>
+    </Patrol>
+
+    <ChaseAttack UpdateInterval="0.5" AILogic="ChaseAttackLogic" _TerminateOnce="1">
+        <Frame>
+            <Branch Condition="LogicTerminated && !IsCatcher" Execute="PickItem"/>
+
+            <Branch Condition="IsCatcher && TargetDistanceHorizontal() > 5 && TargetDistanceHorizontal() <= 10" Execute="ObjectThrow"/>
+        </Frame>
+    </ChaseAttack>
+
+    <ObjectThrow UpdateInterval="0.5" AILogic="KitingAttackLogic" _MinDistance="5" _MaxDistance="10" _AttackDistance="Random(6,8)" _AttackPercentage="100">
+        <Frame>
+            <Branch Condition="ActionEnd && !IsCatcher && TargetDistanceHorizontal() < 4" Execute="ChaseAttack"/>
+            <Branch Condition="ActionEnd && !IsCatcher" Execute="PickItem"/>
+
+            <Branch Condition="LogicTerminated" Execute="Patrol"/>
+        </Frame>
+    </ObjectThrow>
+
+    <Search UpdateInterval="1.0" AILogic="PatrolLogic" _SearchRange="30" _SearchPivotX="0.5">
+        <Frame>
+            <Branch Condition="!IsCatcher && HasTarget && CheckGround(Forward) && WallDistance()>=1" Execute="ChaseAttack"/>
+            <Branch Condition="IsCatcher && HasTarget && CheckGround(Forward) && WallDistance()>=1" Execute="ObjectThrow"/>
+        </Frame>
+
+        <Update>
+            <Branch Condition="!HasTarget" Execute="Patrol"/>
+        </Update>
+    </Search>
+
+    <PickItem UpdateInterval="0.5" AILogic="PickObjectLogic" _SearchRange="50">
+        <Frame>
+            <Branch Condition="LogicTerminated && IsCatcher" Execute="Search"/>
+            <Branch Condition="LogicTerminated" Execute="Search"/>
+        </Frame>
+    </PickItem>
+
+    <Dead UpdateInterval="1.0">
+        <EnterState>
+            <GameEvent Type="ReleaseActor"/>
+        </EnterState>
+    </Dead>
+
+</AIData> 

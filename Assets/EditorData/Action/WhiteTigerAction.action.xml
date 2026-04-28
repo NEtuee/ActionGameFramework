@@ -1,0 +1,11 @@
+<ActionData Name="WhiteTigerAction" DefaultState="Idle">
+    <Idle DirectionType="Summoner" FlipType="Direction" IgnoreCollision="True">
+        <Animation Name="Idle">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </Idle>
+
+</ActionData> 
+
+ 

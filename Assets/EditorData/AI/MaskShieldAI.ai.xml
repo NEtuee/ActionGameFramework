@@ -1,0 +1,55 @@
+<AIData Name="EnemyAI" DefaultState="Patrol">
+    <GlobalEvent>
+        <Frame>
+            <Branch Condition="IsDead" Execute="Dead"/>
+        </Frame>
+    </GlobalEvent>
+    
+    <Patrol UpdateInterval="1.0" AILogic="PatrolLogic">
+        <Frame>
+            <!-- <Branch Condition="OnHit" Execute="Hit"/> -->
+            <Branch Condition="HasTarget && CheckGround(Forward) && WallDistance()>=1" Execute="ChaseAttack"/>
+        </Frame>
+    </Patrol>
+
+    <ChaseAttack UpdateInterval="0.5" AILogic="ChaseAttackLogic" _AttackDistance="5" _TerminateOnce="1">
+        <Frame>
+            <!-- <Branch Condition="OnHit" Execute="Hit"/> -->
+            <Branch Condition="LogicTerminated && !HasTarget" Execute="Patrol"/>
+            <Branch Condition="LogicTerminated" Execute="KeepDistance"/>
+            <Branch Condition="OnAttackParried" Execute="Parried"/>
+        </Frame>
+    </ChaseAttack>
+
+    <KeepDistance UpdateInterval="0.5" AILogic="KitingAttackLogic" _MinDistance="3" _MaxDistance="5" _AttackDistance="4">
+        <Frame>
+            <!-- <Branch Condition="OnHit" Execute="Hit"/> -->
+            <Branch Condition="LogicTerminated" Execute="Patrol"/> 
+            <Branch Condition="OnAttackParried" Execute="Parried"/>
+        </Frame>
+    </KeepDistance>
+
+    <Hit UpdateInterval="0.5" AILogic="HitLogic">
+        <Frame>
+            <Branch Condition="LogicTerminated && HasTarget" Execute="KeepDistance"/>
+            <Branch Condition="LogicTerminated" Execute="Patrol"/>
+        </Frame>
+    </Hit>
+
+    <Parried UpdateInterval="1.5">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+        </EnterState>
+
+        <Update>
+            <Branch Execute="Patrol"/>
+        </Update>
+    </Parried>
+
+    <Dead UpdateInterval="1.0">
+        <EnterState>
+            <GameEvent Type="ReleaseActor"/>
+        </EnterState>
+    </Dead>
+
+</AIData> 

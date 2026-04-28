@@ -1,0 +1,56 @@
+<CustomValue>
+    <Value Name="SearchRange" Default="40"/>
+</CustomValue>
+
+<AILogicData Name="PickObjectLogic" DefaultState="Search">
+    <Search UpdateInterval="0.5" TargetSearchRange="(SearchRange, 7)" TargetSearchPivot="(0.5, 1)"  TargetSearchMode="Always" 
+            TargetAcquireMode="Reserve" TargetType="Gimmick" TargetTag="GrabObject" TargetInteraction="GrabObject">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="SearchObject"/>
+        </EnterState>
+
+        <Update>
+            <Branch Condition="HasTarget" Execute="RequestPath"/>
+            <Branch Execute="Terminate"/>
+        </Update>
+    </Search>
+
+    <RequestPath UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="FindPath" TargetPositionType="Target"/>
+
+            <Branch Condition="PathValid" Execute="PathFollow"/>
+            <Branch Execute="Terminate"/>
+        </EnterState>
+    </RequestPath>
+
+    <PathFollow LogicType="PathFollow" UpdateInterval="0.5" TargetSearchMode="Never">
+        <LogicInput MoveAction="AIMove" JumpStartAction="AIJumpStart" MaxJumpHeight="3"/>
+        
+        <Frame>
+            <Branch Condition="OnGround && ArrivePath" Execute="PickupObject"/>
+            <Branch Condition="!PathValid" Execute="Terminate"/>
+        </Frame>
+    </PathFollow>
+
+    <PickupObject UpdateInterval="1" TargetSearchMode="Never" IsInteraction="True">
+        <EnterState>
+            <GameEvent Type="ExecuteReserveInteraction"/>
+        </EnterState>
+
+        <CustomSignal Name="GrabInteraction">
+            <GameEvent Type="SetAction" ActionName="PickupObject"/>
+        </CustomSignal>
+
+        <Frame>
+            <Branch Condition="ActionEnd && !LastInteractionResult(Pending)" Execute="Terminate"/>
+        </Frame>
+    </PickupObject>
+
+    <Terminate UpdateInterval="1" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+            <GameEvent Type="TerminateLogic"/>
+        </EnterState>
+    </Terminate>
+</AILogicData>

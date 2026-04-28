@@ -1,0 +1,683 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12c9b64d1be7b7c43898dae018f6ff33, type: 3}
+  m_Name: CharacterInfoData
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.CharacterInfoData
+  _characterInfos:
+  - _name: TestDummy
+    _actionData: {fileID: 11400000, guid: d129d515475af964da01a8197ee3e54e, type: 2}
+    _aiData: {fileID: 11400000, guid: a1f1ae61bdf851046a155bc735b2822f, type: 2}
+    _navigationType: 0
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 99999900000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 99999900000
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Enemy
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 1}
+    _renderPrefab: {fileID: 0}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames: []
+    _contactAttackSkillName: 
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: TestAirDummy
+    _actionData: {fileID: 11400000, guid: 2ed951b3df3aa00439748e475bae1038, type: 2}
+    _aiData: {fileID: 11400000, guid: a1f1ae61bdf851046a155bc735b2822f, type: 2}
+    _navigationType: 0
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 9999900000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 9999900000
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Enemy
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 1}
+    _renderPrefab: {fileID: 0}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames: []
+    _contactAttackSkillName: 
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: PathFollowDummy
+    _actionData: {fileID: 11400000, guid: ad241c08ca0393f449f7b5eb16cf2d94, type: 2}
+    _aiData: {fileID: 11400000, guid: 71a8ba4890fb1ec45a6429ba2466ff28, type: 2}
+    _navigationType: 0
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 99999900000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 99999900000
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Player
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 2}
+    _renderPrefab: {fileID: 0}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames: []
+    _contactAttackSkillName: 
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: ImpSlave
+    _actionData: {fileID: 11400000, guid: d129d515475af964da01a8197ee3e54e, type: 2}
+    _aiData: {fileID: 11400000, guid: a46976c829aa04c4bb171dafd9a1f0e6, type: 2}
+    _navigationType: 0
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 300000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 300000
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Enemy
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 1}
+    _renderPrefab: {fileID: 0}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames: []
+    _contactAttackSkillName: DefaultAttack
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: Horan
+    _actionData: {fileID: 11400000, guid: ad241c08ca0393f449f7b5eb16cf2d94, type: 2}
+    _aiData: {fileID: 11400000, guid: 4b250dfb7e7ed91499a650c8445eb604, type: 2}
+    _navigationType: 0
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 1200000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 1200000
+    - _statusType: 1
+      _statusData:
+        _maxValue:
+          _value: 1000000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 0
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    - _statusType: 3
+      _statusData:
+        _maxValue:
+          _value: 1000000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 1000000
+    - _statusType: 4
+      _statusData:
+        _maxValue:
+          _value: 1000000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    - _statusType: 5
+      _statusData:
+        _maxValue:
+          _value: 10000000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 1000000
+    _allyInfoDataName: Player
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 1.6}
+    _renderPrefab: {fileID: 1941041816763034785, guid: 575dc6193aa55874484d037357ecd3ed, type: 3}
+    _equipmentSlotProfileKey: PlayerEquip
+    _equipmentSlotProfileKeyHash: 1534659283
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames:
+    - PlayerHit
+    _contactAttackSkillName: 
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: WhiteTiger
+    _actionData: {fileID: 11400000, guid: 65215f046f26f5e40bb68edc6e9076f7, type: 2}
+    _aiData: {fileID: 0}
+    _navigationType: 0
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Companion
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 1}
+    _renderPrefab: {fileID: 0}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames: []
+    _contactAttackSkillName: 
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: WhiteTigerLv2
+    _actionData: {fileID: 11400000, guid: 67cc1ae314f9e484c96d7f6a3541fdff, type: 2}
+    _aiData: {fileID: 11400000, guid: 0967917a9fa7cf142806f1a582c3e7b7, type: 2}
+    _navigationType: 0
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Companion
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 2}
+    _renderPrefab: {fileID: 0}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames: []
+    _contactAttackSkillName: 
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: MaskArrow
+    _actionData: {fileID: 11400000, guid: 3600d731d44634641b9633e4d331687e, type: 2}
+    _aiData: {fileID: 11400000, guid: a61a3e5237c1d714aba970e193bb5864, type: 2}
+    _navigationType: 0
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 500000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 500000
+    - _statusType: 1
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Enemy
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 2}
+    _renderPrefab: {fileID: 6901561434979569860, guid: 0e4df91bc6a3e4f4ca944de50ca1810b, type: 3}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames: []
+    _contactAttackSkillName: DefaultAttack
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: MaskSword
+    _actionData: {fileID: 11400000, guid: 1474fb2a1de32a349b65a0a5a04f9d04, type: 2}
+    _aiData: {fileID: 11400000, guid: 4ea2638d6a7d3434a892ad6e94ffdf27, type: 2}
+    _navigationType: 0
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 500000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 500000
+    - _statusType: 1
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Enemy
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 2}
+    _renderPrefab: {fileID: 6901561434979569860, guid: 0e4df91bc6a3e4f4ca944de50ca1810b, type: 3}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames: []
+    _contactAttackSkillName: DefaultAttack
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: MaskShield
+    _actionData: {fileID: 11400000, guid: 7850168654e13e845b5fc2cd839c212e, type: 2}
+    _aiData: {fileID: 11400000, guid: 11cc7d93112cfec438d00c9aa669e236, type: 2}
+    _navigationType: 0
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 700000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 700000
+    - _statusType: 1
+      _statusData:
+        _maxValue:
+          _value: 0
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 0
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Enemy
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 2}
+    _renderPrefab: {fileID: 6901561434979569860, guid: 0e4df91bc6a3e4f4ca944de50ca1810b, type: 3}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames: []
+    _contactAttackSkillName: DefaultAttack
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: MaskFood
+    _actionData: {fileID: 11400000, guid: 80f9acabd49c5da47955e595dd7856a0, type: 2}
+    _aiData: {fileID: 11400000, guid: b748def7f0bada14c8de234d7b0cb47d, type: 2}
+    _navigationType: 0
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 300000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 300000
+    - _statusType: 1
+      _statusData:
+        _maxValue:
+          _value: 0
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 0
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Enemy
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 2}
+    _renderPrefab: {fileID: 6901561434979569860, guid: 0e4df91bc6a3e4f4ca944de50ca1810b, type: 3}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames: []
+    _contactAttackSkillName: DefaultAttack
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: Almas
+    _actionData: {fileID: 11400000, guid: 13c9c11900885454988f7152eba0d2a2, type: 2}
+    _aiData: {fileID: 11400000, guid: e741caf92ed89fa498b4457cf6ff7729, type: 2}
+    _navigationType: 0
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 700000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 700000
+    - _statusType: 1
+      _statusData:
+        _maxValue:
+          _value: 0
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 0
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Enemy
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 2}
+    _renderPrefab: {fileID: 6901561434979569860, guid: 0e4df91bc6a3e4f4ca944de50ca1810b, type: 3}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: TestDropTable
+    _dropTableKeyHash: 1358440033
+    _spawnSkillNames: []
+    _contactAttackSkillName: DefaultAttack
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: JamTubSlave
+    _actionData: {fileID: 11400000, guid: ad84bc59fb4c55b4389959c24da8c3f5, type: 2}
+    _aiData: {fileID: 11400000, guid: 9319deda26e19034ab1c1786e699ac55, type: 2}
+    _navigationType: 0
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 400000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 400000
+    - _statusType: 1
+      _statusData:
+        _maxValue:
+          _value: 0
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 0
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Enemy
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 1}
+    _renderPrefab: {fileID: 0}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames: []
+    _contactAttackSkillName: DefaultAttack
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: PathFollowDummyAir
+    _actionData: {fileID: 11400000, guid: 2ed951b3df3aa00439748e475bae1038, type: 2}
+    _aiData: {fileID: 11400000, guid: 71a8ba4890fb1ec45a6429ba2466ff28, type: 2}
+    _navigationType: 1
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 999900000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 999900000
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Player
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 1}
+    _renderPrefab: {fileID: 0}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames: []
+    _contactAttackSkillName: 
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: Mosquito
+    _actionData: {fileID: 11400000, guid: 2ed951b3df3aa00439748e475bae1038, type: 2}
+    _aiData: {fileID: 11400000, guid: 6cf4b241bad45474ba3a0a1bb5856223, type: 2}
+    _navigationType: 1
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 300000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 300000
+    - _statusType: 1
+      _statusData:
+        _maxValue:
+          _value: 0
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 0
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Enemy
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 2}
+    _renderPrefab: {fileID: 6901561434979569860, guid: 0e4df91bc6a3e4f4ca944de50ca1810b, type: 3}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames: []
+    _contactAttackSkillName: DefaultAttack
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: Shoro
+    _actionData: {fileID: 11400000, guid: e1c2a3f1e4b5fdc418c90d7744ecee39, type: 2}
+    _aiData: {fileID: 11400000, guid: 9dadcd8e65b9aae4993219cf1ae5d967, type: 2}
+    _navigationType: 0
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 300000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 300000
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Enemy
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 1}
+    _renderPrefab: {fileID: 6901561434979569860, guid: 0e4df91bc6a3e4f4ca944de50ca1810b, type: 3}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames: []
+    _contactAttackSkillName: DefaultAttack
+    _summonCharacterNames: []
+    _interactionKeyStrings: []
+    _interactionKeyHashes: 
+  - _name: RaonDummy
+    _actionData: {fileID: 11400000, guid: 9c6ae428a6ff4fe4cbe8f6080b804d98, type: 2}
+    _aiData: {fileID: 11400000, guid: 0df3d0b6da32ef14789b2112b4a9cf74, type: 2}
+    _navigationType: 0
+    _statusDatas:
+    - _statusType: 0
+      _statusData:
+        _maxValue:
+          _value: 10000000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 10000000
+    - _statusType: 2
+      _statusData:
+        _maxValue:
+          _value: 100000
+        _minValue:
+          _value: 0
+        _baseValue:
+          _value: 100000
+    _allyInfoDataName: Player
+    _physicsMaterialKey: Default
+    _capsuleSize: {x: 0.5, y: 2}
+    _renderPrefab: {fileID: 6901561434979569860, guid: 0e4df91bc6a3e4f4ca944de50ca1810b, type: 3}
+    _equipmentSlotProfileKey: 
+    _equipmentSlotProfileKeyHash: 0
+    _dropTableKey: 
+    _dropTableKeyHash: 0
+    _spawnSkillNames: []
+    _contactAttackSkillName: 
+    _summonCharacterNames: []
+    _interactionKeyStrings:
+    - TalkInteraction
+    _interactionKeyHashes: eca5b7aa

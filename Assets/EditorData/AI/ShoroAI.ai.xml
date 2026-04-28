@@ -1,0 +1,19 @@
+<AIData Name="ShoroAI" DefaultState="Idle">
+    <GlobalEvent>
+        <Frame>
+            <Branch Condition="IsDead && !AIState(Dead)" Execute="Dead"/>
+        </Frame>
+    </GlobalEvent>
+    
+    <Idle UpdateInterval="0.5" AILogic="SurfaceMoveAttackLogic">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+        </EnterState>
+    </Idle>
+
+    <Dead UpdateInterval="1.0">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Dead"/>
+        </EnterState>
+    </Dead>
+</AIData>

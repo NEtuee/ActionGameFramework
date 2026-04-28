@@ -1,0 +1,448 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b50ef9467dea07c428f28187b08343e4, type: 3}
+  m_Name: WhiteTigerLv2Action
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.ActionData
+  _name: WhiteTigerLv2Action
+  _spriteSheetPack: {fileID: 11400000, guid: 75e97d4213a3e154a816b985ef8c4a6d, type: 2}
+  _actionStates:
+  - _name: Idle
+    _nameHash: 435573780
+    _animationNames:
+    - Idle
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 00000000
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149725
+  - _name: AIMove
+    _nameHash: 2919250589
+    _animationNames:
+    - Move
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 1
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 01000000
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149726
+  - _name: AIMoveStop
+    _nameHash: 2952068845
+    _animationNames:
+    - Idle
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0.2
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 02000000
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149727
+  - _name: AIJumpStart
+    _nameHash: 1962235952
+    _animationNames:
+    - Jump
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0.6
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 1
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 1
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 03000000
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149728
+  _defaultStateIndex: 0
+  _branches:
+  - _branchName: Idle
+    _branchNameHash: 435573780
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: -2
+  - _branchName: AIMove
+    _branchNameHash: 2919250589
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: -2
+  - _branchName: AIMoveStop
+    _branchNameHash: 2952068845
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: -2
+  - _branchName: AIJumpStart
+    _branchNameHash: 1962235952
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: -2
+  _actionValues: []
+  _actionEventRegistries: []
+  _sourceXmlFile: {fileID: 4900000, guid: e8a2717d15c89b6488d6dbb436a43f50, type: 3}
+  _lastXmlHash: 1434337338
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 895908010578149725
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149726
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 2
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 8
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149727
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 2
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149728
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 2
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 10
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0

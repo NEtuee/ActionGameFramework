@@ -1,0 +1,171 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa3a8c88c48c78d4d82541817ba8e4cd, type: 3}
+  m_Name: SlideDoorGimmick
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.GimmickData
+  _name: Elevator
+  _tags: 
+  _states:
+  - _name: MoveUp
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 5
+    _directionType: 0
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 0
+    _branches: []
+    _gimmickEvents:
+    - _eventNameHash: 3163641900
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData: []
+      _branches:
+      - _branchName: Wait
+        _branchNameHash: 3514039627
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 45
+            _conditionInput:
+              rid: -2
+    _movementInput:
+      rid: 895908010578150034
+  - _name: MoveDown
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 5
+    _directionType: 0
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 0
+    _branches: []
+    _gimmickEvents:
+    - _eventNameHash: 3163641900
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData: []
+      _branches:
+      - _branchName: Wait
+        _branchNameHash: 3514039627
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 45
+            _conditionInput:
+              rid: -2
+    _movementInput:
+      rid: 895908010578150035
+  - _name: Wait
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 0
+    _directionType: 0
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 0
+    _branches: []
+    _gimmickEvents: []
+    _movementInput:
+      rid: 2547822639487123750
+  _gimmickEvents:
+  - _eventNameHash: 2328930084
+    _eventKeyHash: 0
+    _conditionalGroups: []
+    _gameEventData: []
+    _branches:
+    - _branchName: MoveUp
+      _branchNameHash: 2792801510
+      _keepAnimationRate: 0
+      _blendTime: 0
+      _blendFrame: 0
+      _conditionGroups: []
+  - _eventNameHash: 3984890850
+    _eventKeyHash: 0
+    _conditionalGroups: []
+    _gameEventData: []
+    _branches:
+    - _branchName: MoveDown
+      _branchNameHash: 912484083
+      _keepAnimationRate: 0
+      _blendTime: 0
+      _blendFrame: 0
+      _conditionGroups: []
+  _branches: []
+  _defaultStateIndex: 2
+  _customValues:
+  - _name: UpSpeed
+    _nameHash: 269136130
+    _value:
+      _mode: 0
+      _value: 5
+      _customValueNameHash: 0
+      _randomMin: 0
+      _randomMax: 0
+  - _name: DownSpeed
+    _nameHash: 3595995033
+    _value:
+      _mode: 0
+      _value: -5
+      _customValueNameHash: 0
+      _randomMin: 0
+      _randomMax: 0
+  _sourceXmlFile: {fileID: 4900000, guid: 71c613ae639d764479c9326926a51f93, type: 3}
+  _lastXmlHash: 3491163492
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 895908010578150034
+      type: {class: TrackMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _speed:
+          _mode: 1
+          _value: 0
+          _customValueNameHash: 269136130
+          _randomMin: 0
+          _randomMax: 0
+        _stopOnPoint: 1
+    - rid: 895908010578150035
+      type: {class: TrackMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _speed:
+          _mode: 1
+          _value: 0
+          _customValueNameHash: 3595995033
+          _randomMin: 0
+          _randomMax: 0
+        _stopOnPoint: 1
+    - rid: 2547822639487123750
+      type: {class: TrackMovementInput, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _speed:
+          _mode: 1
+          _value: 0
+          _customValueNameHash: 269136130
+          _randomMin: 0
+          _randomMax: 0
+        _stopOnPoint: 1

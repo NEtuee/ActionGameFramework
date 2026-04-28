@@ -1,0 +1,46 @@
+<GimmickData Name="TestGimmick" DefaultState="GimmickOff">
+    
+    <GimmickOff>
+        <Event Name="OnTriggerEnter" Key="FallArea">
+            <GameEvent Type="CreateEffect" EffectKey="FallingDust" Offset="(0,1,0)"/>
+            <GameEvent Type="SetActiveTrigger" Active="False"/>
+
+            <Branch Execute="FallReady"/>
+        </Event>
+    </GimmickOff>
+
+    <FallReady Timer="1">
+        <Event Name="OnTimer">
+            <Branch Execute="Fall"/>
+            <GameEvent Type="SetActiveTrigger" Key="HitArea" Active="True"/>
+        </Event>
+    </FallReady>
+
+    <Fall MovementType="FrameMove" DirectionType="Down">
+        <MovementInput TargetSpeedRate="25" StartSpeed="0" AccSpeed="100" MoveInputType="Direction"/>
+
+        <Event Name="OnTriggerEnter" Key="HitArea">
+            <GameEvent Type="CreateEffect" EffectKey="FallingImpact" Offset="(0,-2,0)"/>
+
+            <If TargetCondition="IsActor">
+                <GameEvent Type="AttackTarget" SkillName="Damage3Attack" TargetType="Target"/>
+                <GameEvent Type="TimeStop" TimeScale="0.3" Duration="0.1" ResumeDuration="0.5"/>
+                <GameEvent Type="SetActive" Active="False"/>
+            </If>
+            <Else>
+                <GameEvent Type="CameraShake" ImpulseName="DefaultSlash" DirectionGetType="Target"/>
+                <GameEvent Type="CameraZoomPunch" InDuration="0.01" OutDuration="0.2" Strength="0.01"/>
+            </Else>
+
+            <Branch Execute="Destroy"/>
+        </Event>
+    </Fall>
+
+    <Destroy MovementType="None" Timer="1">
+        <Event Name="OnTimer">
+            
+        </Event>
+    </Destroy>
+</GimmickData>
+
+ 

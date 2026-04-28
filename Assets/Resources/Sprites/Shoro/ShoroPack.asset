@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e86ca835440c524c95143fbf9f57115, type: 3}
+  m_Name: ShoroPack
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.SpriteSheetPack
+  _spriteSheetAnimations:
+  - _name: Idle
+    _sprites:
+    - {fileID: 21300000, guid: a5548be84c355c74d947a94f3773632d, type: 3}
+    - {fileID: 21300000, guid: 21c79bde319923244a30dc78ce1655d9, type: 3}
+    _durations:
+    - 0.2
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: Move
+    _sprites:
+    - {fileID: 21300000, guid: e44b2a606917ed640b9d58ba614b845b, type: 3}
+    - {fileID: 21300000, guid: 6434660ff52e1934f85a6600377f769a, type: 3}
+    _durations:
+    - 0.2
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: RangeAttackReady
+    _sprites:
+    - {fileID: 21300000, guid: 0822b8068d0295a4db73c56541792cd6, type: 3}
+    _durations:
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: RangeAttack
+    _sprites:
+    - {fileID: 21300000, guid: f4d7d6d6301a09a4794a8e300ff32e87, type: 3}
+    _durations:
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: Dead
+    _sprites:
+    - {fileID: 21300000, guid: a13e566989a4890468dcdaec0395a79e, type: 3}
+    - {fileID: 21300000, guid: 435576d5d2e817341b96270f32f5fab6, type: 3}
+    - {fileID: 21300000, guid: e02cec4a617370549833e696505aa7b6, type: 3}
+    - {fileID: 21300000, guid: bc26f3ca33e34cf48a2d56fc6fc1b46e, type: 3}
+    _durations:
+    - 0.2
+    - 0.2
+    - 0.2
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: AttackReady
+    _sprites:
+    - {fileID: 21300000, guid: d5cdbb671c4370745a7c529bc059645d, type: 3}
+    _durations:
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: Attack
+    _sprites:
+    - {fileID: 21300000, guid: 64c25f2ae88b3e84da19b6d3b63e20fc, type: 3}
+    _durations:
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0

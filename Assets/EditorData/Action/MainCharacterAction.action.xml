@@ -1,0 +1,658 @@
+
+<CustomValue>
+    <Value Name="AirJumpCount" Default="1"/>
+    <Value Name="AirDash" Default="1"/>
+
+    <Value Name="MoveSpeed" Default="5.5"/>
+    <Value Name="JumpHeight" Default="2.5"/>
+</CustomValue>
+
+<GlobalEventSubscription>
+    <EventRegistry Name="OnGround">
+        <ValueStatSync Name="AirJumpCount" Status="AirJumpCount"/>
+        <ValueSet Name="AirDash" Value="1"/>
+    </EventRegistry>
+</GlobalEventSubscription>
+
+<BranchSet Name="GroundDefault">
+    <Branch Condition="!OnGround" Execute="Jumping"/>
+    <Branch Condition="Button(Jump)" Execute="JumpStart"/>
+    <Branch Condition="Button(TopAttack)" Execute="TopAttack"/>
+    <Branch Condition="Button(Attack) && CheckCooltime(Attack,Action)" Execute="Attack"/>
+    <Branch Condition="Button(Dash) && CheckCooltime(GroundDash,Action) && CheckCooltime(AirDash,Action)" Execute="GroundDash"/>
+    <Branch Condition="Button(JumpDown) && OnPlatform" Execute="JumpDown"/>
+    <Branch Condition="WorldLevelEnd" KeepAnimationRate="True" Execute="AutoMoveForwardRepeat"/>
+    <Branch Condition="WorldLevelStart" Execute="AutoMoveForward"/>
+</BranchSet>
+
+<BranchSet Name="AirDefault">
+    <Branch Condition="Button(Jump) && CanCoyoteJump" Execute="JumpStart"/>
+    <Branch Condition="Button(Jump,Down) && GetValue(AirJumpCount)>0" Execute="AirJumpStart"/>
+
+    <Branch Condition="Button(DownAttack) && GroundDistance()>=1 && CheckCooltime(JumpDownAttack,Action)" Execute="JumpDownAttack"/>
+    <Branch Condition="Button(TopAttack)" Execute="JumpTopAttack"/>
+    <Branch Condition="Button(Attack) && CheckCooltime(JumpAttack,Action)" Execute="JumpAttack"/>
+    <Branch Condition="Button(Dash) && CheckCooltime(GroundDash,Action) && CheckCooltime(AirDash,Action) && GetValue(AirDash)>0" Execute="AirDash"/>
+    <Branch Condition="CanWallUp && HasWallVelocity" Execute="WallUpStart"/>
+    <Branch Condition="HasWallVelocity && GroundDistance()>1 && (!Button(Jump,Press) || VelocityY<=0) && WallDistance()<0.05" Execute="WallStickStart"/>
+
+    <Branch Condition="OnGround && HasMoveInput" Execute="Move"/>
+    <Branch Condition="OnGround" Execute="Idle"/>
+</BranchSet>
+
+<ActionData Name="PlayerAction" DefaultState="Idle">
+    <Idle MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0"/>
+        <Animation Name="sb_idle_dumy">
+        </Animation>
+
+        <Branch Condition="Button(Guard, Press) && HasMoveInput" Execute="GuardParryStart"/>
+        <Branch Condition="Button(Guard, Press)" Execute="GuardParryStart"/>
+
+        <UseBranchSet Name="GroundDefault"/>
+
+        <Branch Condition="MoveInputOtherSide" Execute="Turn" BlendTime="0.2"/>
+        <Branch Condition="HasMoveInput" Execute="Move"/>
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </Idle>
+
+    <GuardParryStart ActionTime="0.12" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0"/>
+        <Animation Name="guardidle_dumy">
+            <GameEvent Type="Guard" StartTime="0" EndTime="0.12" DefenceLevel="Light" Range="(1,1)" Offset="(0.5,1.3)" ParryDuration="0.12"/>
+        </Animation>
+
+        <UseBranchSet Name="GroundDefault"/>
+
+        <Branch Condition="OnParry" Execute="GuardParrySuccess"/>
+        <Branch Condition="Button(Guard, Release)" Execute="Idle"/>
+        <!-- <Branch Condition="ActionEnd && InputD" Execute="GuardCrouch"/> -->
+        <Branch Condition="ActionEnd && InputU" Execute="GuardUp"/>
+        <Branch Condition="ActionEnd && HasMoveInput" Execute="GuardMove"/>
+        <Branch Condition="ActionEnd" Execute="GuardIdle"/>
+    </GuardParryStart>
+
+    <GuardParrySuccess ActionTime="0.18" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0"/>
+        <Animation Name="guardidle_dumy">
+            <GameEvent Type="PlayAudio" ResourcePath="Audio/parry"/>
+            <GameEvent Type="CameraShake" ImpulseName="DefaultSlash" DirectionGetType="Forward"/>
+            <GameEvent Type="CameraZoomPunch" Strength="0.02" InDuration="0.05" OutDuration="0.12" InEasing="OutQuad" OutEasing="OutQuad" UseUnscaledTime="true"/>
+        </Animation>
+
+        <UseBranchSet Name="GroundDefault"/>
+
+        <Branch Condition="Button(Guard, Release)" Execute="Idle"/>
+        <!-- <Branch Condition="ActionEnd && InputD" Execute="GuardCrouch"/> -->
+        <Branch Condition="ActionEnd && InputU" Execute="GuardUp"/>
+        <Branch Condition="ActionEnd && HasMoveInput" Execute="GuardMove"/>
+        <Branch Condition="ActionEnd" Execute="GuardIdle"/>
+    </GuardParrySuccess>
+
+    <GuardIdle MovementType="FrameMove" DirectionType="Keep" FlipType="Keep" DirectionUpdateOnce="True" FlipTypeUpdateOnce="True">
+        <MovementInput TargetSpeedRate="0" AccTime="0"/>
+        <Animation Name="guardidle_dumy">
+            <GameEvent Type="Guard" StartFrame="0" EndFrame="999" DefenceLevel="Light" Range="(1,1)" Offset="(0.5,1.3)"/>
+        </Animation>
+
+        <Branch Condition="InputD" Execute="GuardBackStep"/>
+
+        <UseBranchSet Name="GroundDefault"/>
+        <Branch Condition="OnDefence" Execute="GuardSuccess"/>
+
+        <Branch Condition="!Button(Guard, Press)" Execute="Idle"/>
+        <!-- <Branch Condition="InputD" Execute="GuardCrouch"/> -->
+        <Branch Condition="InputU" Execute="GuardUp"/>
+        
+        <Branch Condition="HasMoveInput" Execute="GuardMove"/>
+        <Branch Condition="ActionEnd" Execute="GuardIdle"/>
+    </GuardIdle>
+
+    <GuardSuccess MovementType="FrameMove" DirectionType="Keep" FlipType="Keep" DirectionUpdateOnce="True" FlipTypeUpdateOnce="True">
+        <MovementInput TargetSpeedRate="0" AccTime="0"/>
+        <Animation Name="sb_block_dumy">
+            <GameEvent Type="Guard" StartFrame="0" EndFrame="999" DefenceLevel="Light" Range="(1,1)" Offset="(0.5,1.3)"/>
+        </Animation>
+
+        <Branch Condition="OnDefence" Execute="GuardSuccess"/>
+        <Branch Condition="ActionEnd" Execute="GuardIdle"/>
+    </GuardSuccess>
+<!-- 
+    <GuardCrouch MovementType="FrameMove" DirectionType="Keep" FlipType="Keep" DirectionUpdateOnce="True" FlipTypeUpdateOnce="True">
+        <MovementInput TargetSpeedRate="0" AccTime="0"/>
+        <Animation Name="guardcrouch_dumy">
+            <GameEvent Type="Guard" StartFrame="0" EndFrame="999" DefenceLevel="Light" Range="(1,1)" Offset="(0.5,0.7)"/>
+        </Animation>
+
+        <UseBranchSet Name="GroundDefault"/>
+
+        <Branch Condition="OnDefence" Execute="GuardSuccess"/>
+
+        <Branch Condition="Button(Guard, Release)" Execute="Idle"/>
+        <Branch Condition="!InputD" Execute="GuardIdle"/>
+        
+        <Branch Condition="HasMoveInput" Execute="GuardMove"/>
+        <Branch Condition="ActionEnd" Execute="GuardCrouch"/>
+    </GuardCrouch> -->
+
+    <GuardUp MovementType="FrameMove" DirectionType="Keep" FlipType="Keep" DirectionUpdateOnce="True" FlipTypeUpdateOnce="True">
+        <MovementInput TargetSpeedRate="0" AccTime="0"/>
+        <Animation Name="guardup_dumy">
+            <GameEvent Type="Guard" StartFrame="0" EndFrame="999" DefenceLevel="Light" DefenceAngle="45" Range="(1,1)" Offset="(0.5,1.5)"/>
+        </Animation>
+
+        <Branch Condition="InputD" Execute="GuardBackStep"/>
+
+        <UseBranchSet Name="GroundDefault"/>
+        <Branch Condition="OnDefence" Execute="GuardSuccess"/>
+
+        <Branch Condition="Button(Guard, Release)" Execute="Idle"/>
+        <Branch Condition="!InputU" Execute="GuardIdle"/>
+        
+        <Branch Condition="HasMoveInput" Execute="GuardMove"/>
+        <Branch Condition="ActionEnd" Execute="GuardUp"/>
+    </GuardUp>
+
+    <GuardMove MovementType="FrameMove" DirectionType="Keep" FlipType="Keep" DirectionUpdateOnce="True" FlipTypeUpdateOnce="True">
+        <MovementInput AccEasingType="OutQuad" TargetSpeedRate="3" AccTime="0" MoveInputType="Input"/>
+        <Animation Name="guardmove_dumy">
+            <GameEvent Type="Guard" StartFrame="0" EndFrame="999" DefenceLevel="Light" Range="(1,1)" Offset="(0.5,1.3)"/>
+        </Animation>
+
+        <Branch Condition="InputD" Execute="GuardBackStep"/>
+
+        <UseBranchSet Name="GroundDefault"/>
+        <Branch Condition="OnDefence" Execute="GuardSuccess"/>
+
+        <Branch Condition="!HasMoveInput" Execute="GuardIdle"/>
+        <Branch Condition="Button(Guard, Release)" Execute="Move"/>
+        <Branch Condition="ActionEnd" Execute="GuardMove"/>
+    </GuardMove>
+
+    <GuardBackStep ActionTime="0.3" MovementType="FrameMove" DirectionOffsetAngle="180" DirectionType="Keep" FlipType="Keep" DirectionUpdateOnce="True" FlipTypeUpdateOnce="True">
+        <MovementInput AccEasingType="OutQuad" StartSpeed="15" TargetSpeedRate="0" AccTime="0.3"/>
+        <Animation Name="guardidle_dumy">
+            <GameEvent Type="Guard" StartFrame="0" EndFrame="999" DefenceLevel="Light" Range="(1,1)" Offset="(0.5,1.3)"/>
+            <MoveSpeed Rate="0.8" StartTime="0" EndTime="0.1"/>
+            <MoveSpeed Rate="0.5" StartTime="0.1" EndTime="0.3"/>
+        </Animation>
+
+        <Branch Condition="OnDefence" Execute="GuardSuccess"/>
+
+        <Branch Condition="ActionEnd && !HasMoveInput" Execute="GuardIdle"/>
+        <Branch Condition="ActionEnd && Button(Guard, Release)" Execute="Move"/>
+        <Branch Condition="ActionEnd" Execute="GuardIdle"/>
+    </GuardBackStep>
+
+    <Respawn MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0"/>
+        <Animation Name="idle1_dumy">
+        </Animation>
+        
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </Respawn>
+
+    <Move MovementType="FrameMove" DirectionType="StickInput" FlipType="Direction" DirectionUpdateOnce="True">
+        <MovementInput AccEasingType="OutQuad" TargetSpeedRate="MoveSpeed" AccTime="0"/>
+
+        <Animation Name="move_dumy">
+        </Animation>
+
+        <UseBranchSet Name="GroundDefault"/>
+
+        <Branch Condition="Button(Guard, Press) && HasMoveInput" Execute="GuardParryStart"/>
+        <Branch Condition="Button(Guard, Press)" Execute="GuardParryStart"/>
+
+        <Branch Condition="MoveInputOtherSide" Execute="Turn" BlendTime="0.2"/>
+        <!-- <Branch Condition="!HasMoveInput && ActionTime()>=0.3 && IsMaxSpeed" Execute="MoveStop"/> -->
+        <Branch Condition="!HasMoveInput" Execute="Idle"/>
+        <Branch Condition="ActionEnd" Execute="Move"/>
+    </Move>
+
+    <AutoMoveForward ActionTime="0.2" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" DirectionUpdateOnce="True">
+        <MovementInput AccEasingType="OutQuad" TargetSpeedRate="MoveSpeed" AccTime="0"/>
+        <Animation Name="move_dumy">
+        </Animation>
+
+        <Branch Condition="!OnGround" Execute="Jumping"/>
+        <Branch Condition="HasMoveInput && ActionEnd" KeepAnimationRate="True" Execute="Move"/>
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </AutoMoveForward>
+
+    <AutoMoveForwardRepeat ActionTime="0.2" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" DirectionUpdateOnce="True">
+        <MovementInput AccEasingType="OutQuad" TargetSpeedRate="MoveSpeed" AccTime="0"/>
+        <Animation Name="move_dumy">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="AutoMoveForwardRepeat"/>
+        <Branch Condition="WorldLevelStart" Execute="AutoMoveForward"/>
+    </AutoMoveForwardRepeat>
+
+    <AirDash ActionTime="0.2" Cooltime="0.3" MovementType="FrameMove" DirectionType="StickInput" FlipType="Direction" DirectionUpdateOnce="True">
+        <MovementInput AccEasingType="OutQuad" TargetSpeedRate="10" StartSpeed="20" AccTime="0.3" YStartSpeed="00" YSpeed="-15" YAccSpeed="30"/>
+        <Animation Name="jump_dumy">
+            <GameEvent Type="CreateEffect" EffectKey="FallingImpact" Rotation="90"/>
+            <ValueSet Name="AirDash" Value="0"/>
+        </Animation>
+        
+        <Branch Condition="CanWallUp && HasWallVelocity" Execute="WallUpStart"/>
+        <Branch Condition="HasWallVelocity && GroundDistance()>1 && (!Button(Jump,Press) || VelocityY<=0) && WallDistance()<0.05" Execute="WallStickStart"/>
+        <Branch Condition="ActionEnd && !OnGround" Execute="Jumping"/>
+        <Branch Condition="ActionEnd && HasMoveInput" Execute="Move"/>
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </AirDash>
+
+    <GroundDash ActionTime="0.25" Cooltime="0.3" MovementType="FrameMove" DirectionType="StickInput" FlipType="Direction" IgnoreCharacterCollision="True" DirectionUpdateOnce="True">
+        <MovementInput AccEasingType="OutQuad" TargetSpeedRate="10" StartSpeed="20" AccTime="0.3" YStartSpeed="0" YSpeed="-15" YAccSpeed="30"/>
+        <Animation Name="jump_dumy">
+            <GameEvent Type="CreateEffect" EffectKey="FallingImpact" Rotation="90"/>
+        </Animation>
+        
+        <Branch Condition="CanWallUp && HasWallVelocity" Execute="WallUpStart"/>
+        <Branch Condition="HasWallVelocity && GroundDistance()>1 && (!Button(Jump,Press) || VelocityY<=0) && WallDistance()<0.05" Execute="WallStickStart"/>
+        <Branch Condition="ActionEnd && !OnGround" Execute="Jumping"/>
+        <Branch Condition="ActionEnd && HasMoveInput" Execute="Move"/>
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </GroundDash>
+
+    <WallStickStart ActionTime="0.1" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Mode="WallStick" MoveInputType="Input"/>
+        <Animation Name="wallstick_dumy">
+        </Animation>
+
+        <Branch Condition="Button(Jump)" Execute="WallJumpStart"/>
+        <Branch Condition="OnGround && HasMoveInput" Execute="Move"/>
+        <Branch Condition="OnGround" Execute="Idle"/>
+
+        <Branch Condition="ActionEnd" Execute="WallStick"/>
+    </WallStickStart>
+
+    <WallStick ActionTime="1" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Mode="WallStick" MoveInputType="Input" YSpeed="-15" YAccSpeed="10"/>
+        <Animation Name="wallstick_dumy">
+        </Animation>
+
+        <Branch Condition="Button(Jump)" Execute="WallJumpStart"/>
+        <Branch Condition="OnGround && HasMoveInput" Execute="Move"/>
+        <Branch Condition="OnGround" Execute="Idle"/>
+        <Branch Condition="HasMoveInput(0.08) && !HasWallInput" Execute="Jumping"/>
+        <Branch Condition="WallDistance()>0.05" Execute="Jumping"/>
+
+        <Branch Condition="ActionEnd" Execute="WallStick"/>
+    </WallStick>
+
+    <WallJumpStart ActionTime="0.1333" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Mode="WallStick" MoveInputType="Input" YSpeed="0" YAccSpeed="0"/>
+        <Animation Name="walljump_dumy">
+            
+        </Animation>
+
+        <Branch Condition="!Button(Jump,Press) && ActionTime()>=0.1" Execute="WallJumping"/>
+        <Branch Condition="ActionEnd" Execute="WallJumping"/>
+    </WallJumpStart>
+
+    <WallJumping ActionTime="0.2" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="11" StartSpeed="11"/>
+        <Animation Name="jump_dumy">
+            <GameEvent Type="ReverseDirection" StartTime="0"/>
+            <GameEvent Type="ContinuousJump" StartTime="0" EndTime="0.2" JumpHeight="3.5" />
+        </Animation>
+
+        <Branch Condition="!Button(Jump,Press) && ActionTime()>=0.1" Execute="Jumping"/>
+        <Branch Condition="ActionEnd" Execute="Jumping"/>
+    </WallJumping>
+
+    <WallUpStart ActionTime="0.1" MovementType="WallUp" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Phase="Start" MoveInputType="Input"/>
+        <Animation Name="wallstick_dumy">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="WallUpEnd"/>
+    </WallUpStart>
+
+    <WallUpEnd ActionTime="0.1" MovementType="WallUp" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Phase="End" MoveInputType="Input"/>
+        <Animation Name="wallup_dumy">
+        </Animation>
+
+        <Branch Condition="ActionEnd && HasMoveInput" Execute="Move"/>
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </WallUpEnd>
+
+    <JumpStart ActionTime="1.0" MovementType="FrameMove" DirectionType="StickInput" FlipType="Direction">
+        <MovementInput TargetSpeedRate="MoveSpeed" AccTime="0" MoveInputType="Input"/>
+        <Animation Name="jump_dumy">
+            <!-- <GameEvent Type="ContinuousJump" StartTime="0" EndTime="0.2" JumpHeight="3" JumpEndHeight="0.5"/> -->
+            <GameEvent Type="ContinuousJump" StartTime="0" EndTime="0.2" JumpHeight="JumpHeight" />
+            <!-- <GameEvent Type="Jump" StartTime="0" JumpHeight="3.5"/> -->
+        </Animation>
+
+        <UseBranchSet Name="AirDefault"/>
+
+        <Branch Condition="!Button(Jump,Press)" Execute="Jumping"/>
+        <Branch Condition="ActionEnd" Execute="Jumping"/>
+        
+    </JumpStart>
+
+    <AirJumpStart ActionTime="1.0" MovementType="FrameMove" DirectionType="StickInput" FlipType="Direction">
+        <MovementInput TargetSpeedRate="MoveSpeed" AccTime="0" MoveInputType="Input"/>
+       <Animation Name="jump_dumy">
+            <GameEvent Type="Jump" StartTime="0" JumpHeight="JumpHeight"/>
+            <GameEvent Type="CreateEffect" EffectKey="FallingImpact" Rotation="180"/>
+            <ValueAdd Name="AirJumpCount" Value="-1"/>
+        </Animation>
+
+        <UseBranchSet Name="AirDefault"/>
+
+        <Branch Condition="Button(Jump) && GroundDistance()>2" Execute="GlideStart"/>
+
+        <Branch Condition="ActionEnd" Execute="Jumping"/>
+        
+    </AirJumpStart>
+ 
+    <Jumping MovementType="FrameMove" DirectionType="StickInput" FlipType="Direction">
+        <MovementInput TargetSpeedRate="MoveSpeed" AccTime="0" MoveInputType="Input"/>
+       <Animation Name="jump_dumy">
+        </Animation>
+
+        <UseBranchSet Name="AirDefault"/>
+
+        <Branch Condition="Button(Jump) && AnchorValid" Execute="RopeSwingTest"/>
+        <Branch Condition="Button(Jump) && GroundDistance()>2" Execute="GlideStart"/>
+
+        <Branch Condition="ActionEnd" Execute="Jumping"/>
+    </Jumping>
+
+    <GlideStart ActionTime="0.1" MovementType="FrameMove" DirectionType="StickInput" FlipType="Keep" FreezePosition="True">
+        <MovementInput TargetSpeedRate="MoveSpeed" AccSpeed="20" Friction="5" YStartSpeed="0" IgnoreGravity="true" MoveInputType="Input"/>
+       <Animation Name="jump_dumy">
+        </Animation>
+
+        <Branch Condition="OnGround && HasMoveInput" Execute="Move"/>
+        <Branch Condition="OnGround" Execute="Idle"/>
+        
+        <Branch Condition="ActionEnd" Execute="Glide"/>
+        
+    </GlideStart>
+
+    <Glide MovementType="FrameMove" DirectionType="StickInput" FlipType="Keep">
+        <MovementInput TargetSpeedRate="MoveSpeed" AccSpeed="20" Friction="5" YSpeed="-4" YAccSpeed="8" MoveInputType="Input"/>
+       <Animation Name="jump_dumy">
+        </Animation>
+
+        <UseBranchSet Name="AirDefault"/>
+
+        <Branch Condition="Button(Jump)" Execute="Jumping"/>
+        <Branch Condition="ActionEnd" Execute="Glide"/>
+    </Glide>
+
+    <RopeSwingTest MovementType="RopeSwing" DirectionType="StickInput" FlipType="Direction">
+        <MovementInput SwingForce="20" RopeLengthAdjustSpeed="25" MoveInputType="Input"/>
+       <Animation Name="jump_dumy">
+        </Animation>
+
+        <!-- <Branch Condition="HasMoveInput && Button(Jump)" Execute="RopeSwingDash"/> -->
+        <Branch Condition="Button(Jump)" Execute="RopeSwingJump"/>
+        <Branch Condition="ActionEnd" Execute="RopeSwingTest"/>
+        <Branch Condition="OnGround && HasMoveInput" Execute="Move"/>
+        <Branch Condition="OnGround" Execute="Idle"/>
+    </RopeSwingTest>
+
+    <RopeSwingJump MovementType="FrameMove" DirectionType="StickInput" FlipType="Direction">
+        <MovementInput TargetSpeedRate="MoveSpeed" AccSpeed="1" Friction="1" MoveInputType="Input"/>
+       <Animation Name="jump_dumy">
+        </Animation>
+
+        <UseBranchSet Name="AirDefault"/>
+
+        <Branch Condition="ActionEnd" Execute="RopeSwingJumping"/>
+    </RopeSwingJump>
+
+    <RopeSwingDash MovementType="FrameMove" DirectionType="StickInput" FlipType="Direction">
+        <MovementInput TargetSpeedRate="15" StartSpeed="15" AccSpeed="1" Friction="1" MoveInputType="Input"/>
+       <Animation Name="jump_dumy">
+        </Animation>
+
+        <UseBranchSet Name="AirDefault"/>
+
+        <Branch Condition="ActionEnd" Execute="RopeSwingJumping"/>
+    </RopeSwingDash>
+
+    <RopeSwingJumping MovementType="FrameMove" DirectionType="StickInput" FlipType="Direction">
+        <MovementInput TargetSpeedRate="MoveSpeed" AccSpeed="1" Friction="1" MoveInputType="Input"/>
+       <Animation Name="jump_dumy">
+        </Animation>
+
+        <UseBranchSet Name="AirDefault"/>
+
+        <Branch Condition="ActionEnd" Execute="RopeSwingJumping"/>
+    </RopeSwingJumping>
+
+    <JumpAttack Cooltime="0.3" MovementType="FrameMove" DirectionType="StickInput" FlipType="Keep">
+        <MovementInput TargetSpeedRate="MoveSpeed" AccTime="0" MoveInputType="Input"/>
+        <Animation Name="airattacksuccess_dumy">
+            <GameEvent Type="Attack" StartFrame="3" SkillName="DefaultAttack" Range="(3.3,1.7)" Offset="(1.5,1.2)"/>
+            <GameEvent Type="CreateEffect" StartFrame="3" EffectKey="Attack1" Flip="true" Offset="(1.1,1.2)"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Jumping"/>
+        <Branch Condition="OnGround && HasMoveInput" Execute="Move"/>
+        <Branch Condition="OnGround" Execute="Idle"/>
+    </JumpAttack>
+
+    <JumpTopAttack Cooltime="0.3" MovementType="FrameMove" DirectionType="StickInput" FlipType="Keep">
+        <MovementInput TargetSpeedRate="MoveSpeed" AccTime="0" MoveInputType="Input"/>
+        <Animation Name="airtopattack_dumy">
+            <GameEvent Type="Attack" StartFrame="4" SkillName="DefaultAttack" Range="(2,3)" Offset="(0,1.5)"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Jumping"/>
+        <Branch Condition="OnGround && HasMoveInput" Execute="Move"/>
+        <Branch Condition="OnGround" Execute="Idle"/>
+    </JumpTopAttack>
+
+    <JumpDownAttack MovementType="FrameMove" DirectionType="Keep" FlipType="Keep" DirectionOffsetAngle="-90">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="airattackready_dumy">
+            <GameEvent Type="Attack" StartFrame="0" EndFrame="999" SkillName="DefaultAttack" HitTerrain="True" Range="(1,1.5)" Offset="(0,0.4)" ApplyBounce="True"/>
+        </Animation>
+ 
+        <!-- <Branch Condition="ActionTime()>=1" Execute="Jumping"/> -->
+        <Branch Condition="OnAttackSuccess || OnAttackBlocked" Execute="JumpDownAttackSuccess"/>
+        <!-- <Branch Condition="GroundDistance()<1" Execute="JumpDownAttackSuccess"/> -->
+        <Branch Condition="OnGround && HasMoveInput" Execute="Move"/>
+        <Branch Condition="OnGround" Execute="Idle"/>
+        <Branch Condition="ActionEnd" Execute="JumpDownAttack"/>
+
+    </JumpDownAttack>
+
+    <JumpDownAttackSuccess MovementType="FrameMove" DirectionType="StickInput" FlipType="Keep">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="airattacksuccess_dumy">
+            <!-- <GameEvent Type="Jump" StartTime="0" JumpHeight="2"/> -->
+            <GameEvent Type="CreateEffect" StartFrame="0" EffectKey="Attack1" Flip="true" Offset="(0,0.7)" Rotation="-90"/>
+            
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="JumpDownAttackRelease"/>
+        <Branch Condition="OnGround && HasMoveInput" Execute="Move"/>
+        <Branch Condition="OnGround" Execute="Idle"/>
+    </JumpDownAttackSuccess>
+
+    <JumpDownAttackRelease MovementType="FrameMove" DirectionType="StickInput" FlipType="Direction">
+        <MovementInput TargetSpeedRate="MoveSpeed" AccTime="0" MoveInputType="Input"/>
+        <Animation Name="airattackready_dumy">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Jumping"/>
+        <Branch Condition="OnGround && HasMoveInput" Execute="Move"/>
+        <Branch Condition="OnGround" Execute="Idle"/>
+    </JumpDownAttackRelease>
+
+    <Attack ActionTime="1" Cooltime="0.3" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="sb_attack1_1">
+            <GameEvent Type="Attack" StartFrame="17" SkillName="DefaultAttack" Range="(3.3,1.7)" Offset="(1.5,1.2)"/>
+            <GameEvent Type="CreateEffect" StartFrame="17" EffectKey="Attack1" Flip="true" Offset="(1.1,1.2)"/>
+
+            <FrameTag Name="Cancel" StartFrame="18" EndFrame="999"/>
+
+            <AnimationSpeed Speed="3" StartFrame="0" EndFrame="15"/>
+        </Animation>
+
+        <Branch Condition="FrameTag(Cancel) && Button(Attack)" Execute="Attack_2"/>
+
+        <Branch Condition="AnimationEnd && Button(Guard, Press) && HasMoveInput" Execute="GuardParryStart"/>
+        <Branch Condition="AnimationEnd && Button(Guard, Press)" Execute="GuardParryStart"/>
+
+        <Branch Condition="AnimationEnd && HasMoveInput" Execute="Move"/>
+        <Branch Condition="AnimationEnd && Button(Jump)" Execute="JumpStart"/>
+        <Branch Condition="ActionEnd" Execute="Idle" BlendTime="0.3"/>
+    </Attack>
+
+    <Attack_2 ActionTime="0.733" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="sb_attack1_2">
+            <GameEvent Type="Attack" StartFrame="11" SkillName="DefaultAttack1" Range="(4,1.7)" Offset="(1.5,1.2)"/>
+            <GameEvent Type="CreateEffect" StartFrame="11" EffectKey="Attack2" Flip="true" Offset="(1.1,1.2)"/>
+
+            <FrameTag Name="Cancel" StartFrame="14" EndFrame="999"/>
+
+            <AnimationSpeed Speed="1.4" StartFrame="0" EndFrame="9"/>
+        </Animation>
+
+        <Branch Condition="FrameTag(Cancel) && Button(Attack)" Execute="Attack_3"/>
+
+        <Branch Condition="AnimationEnd && Button(Guard, Press) && HasMoveInput" Execute="GuardParryStart"/>
+        <Branch Condition="AnimationEnd && Button(Guard, Press)" Execute="GuardParryStart"/>
+
+        <Branch Condition="AnimationEnd && HasMoveInput" Execute="Move"/>
+        <Branch Condition="AnimationEnd && Button(Jump)" Execute="JumpStart"/>
+        <Branch Condition="ActionEnd" Execute="Idle" BlendTime="0.3"/>
+    </Attack_2>
+
+    <Attack_3 MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="sb_attack1_3">
+            <GameEvent Type="Attack" StartFrame="5" SkillName="DefaultAttack2" Range="(3,1.7)" Offset="(1.6,1.2)"/>
+            <GameEvent Type="CreateEffect" StartFrame="5" EffectKey="Attack3" Flip="true" Offset="(2,1.3)"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd && Button(Guard, Press) && HasMoveInput" Execute="GuardParryStart"/>
+        <Branch Condition="ActionEnd && Button(Guard, Press)" Execute="GuardParryStart"/>
+
+        <Branch Condition="ActionEnd && HasMoveInput" Execute="Move"/>
+        <Branch Condition="ActionEnd && Button(Jump)" Execute="JumpStart"/>
+        <Branch Condition="ActionEnd" Execute="Idle" BlendTime="0.3"/>
+    </Attack_3>
+
+    <TopAttack MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="topattack_dumy">
+            <GameEvent Type="Attack" StartFrame="0" SkillName="DefaultAttack" Range="(2,2)" Offset="(1,2)"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd && Button(Guard, Press) && HasMoveInput" Execute="GuardParryStart"/>
+        <Branch Condition="ActionEnd && Button(Guard, Press)" Execute="GuardParryStart"/>
+
+        <Branch Condition="ActionEnd && HasMoveInput" Execute="Move"/>
+        <Branch Condition="ActionEnd && Button(Jump)" Execute="JumpStart"/>
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </TopAttack>
+
+    <MoveStop ActionTime="0.3" MovementType="FrameMove" DirectionType="Keep" FlipType="Keep" DirectionUpdateOnce="True" FlipTypeUpdateOnce="True">
+        <MovementInput TargetSpeedRate="0" AccTime="0.2"/>
+        <Animation Name="stop_dumy">
+        </Animation>
+
+        <UseBranchSet Name="GroundDefault"/>
+
+        <Branch Condition="ActionEnd && MoveInputOtherSide" Execute="Move"/>
+        <Branch Condition="HasMoveInput && !MoveInputOtherSide" Execute="Move"/>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </MoveStop>
+
+    <Turn MovementType="FrameMove" DirectionType="StickInput" FlipType="CounterDirection" DirectionUpdateOnce="True" FlipTypeUpdateOnce="True">
+        <MovementInput TargetSpeedRate="MoveSpeed" AccSpeed="45" MoveInputType="Input"/>
+        <Animation Name="turn_dumy">
+        </Animation>
+
+        <UseBranchSet Name="GroundDefault"/>
+
+        <Branch Condition="Button(Guard, Press) && HasMoveInput" Execute="GuardParryStart"/>
+        <Branch Condition="Button(Guard, Press)" Execute="GuardParryStart"/>
+
+        <!-- <Branch Condition="ActionEnd && MoveInputOtherSide" Execute="Turn"/> -->
+        <Branch Condition="ActionEnd && HasMoveInput" Execute="Move" BlendTime="0.2"/>
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </Turn>
+
+    <Hit ActionTime="0.5" MovementType="FrameMove" DirectionType="TargetHorizontal" FlipType="CounterDirection" DirectionOffsetAngle="180" DirectionUpdateOnce="True" FlipTypeUpdateOnce="True">
+        <MovementInput TargetSpeedRate="3" AccTime="0"/>
+        <Animation Name="jump_dumy">
+            <GameEvent Type="Jump" StartTime="0" JumpHeight="1"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd && HasMoveInput" Execute="Move" BlendTime="0.2"/>
+        <Branch Condition="ActionEnd" Execute="Jumping"/>
+    </Hit>
+
+    <TalkBackStep ActionTime="0.5" MovementType="FrameMove" DirectionType="TargetHorizontal" FlipType="CounterDirection" DirectionOffsetAngle="180" DirectionUpdateOnce="True" FlipTypeUpdateOnce="True">
+        <MovementInput TargetSpeedRate="2.5" AccTime="0"/>
+        <Animation Name="jump_dumy">
+            <GameEvent Type="Jump" StartTime="0" JumpHeight="0.7"/>
+        </Animation>
+
+        <Branch Condition="OnGround" Execute="Idle"/>
+        <Branch Condition="ActionEnd" Execute="Jumping"/>
+    </TalkBackStep>
+
+
+    <JumpDown ActionTime="0.1" MovementType="FrameMove" DirectionType="StickInput" FlipType="Direction">
+        <MovementInput TargetSpeedRate="MoveSpeed" AccSpeed="15" Friction="1"/>
+        <Animation Name="jump_dumy">
+            <GameEvent Type="IgnorePlatform" StartFrame="0"/>
+        </Animation>
+
+        <Branch Condition="OnGround && HasMoveInput" Execute="Move"/>
+        <Branch Condition="OnGround" Execute="Idle"/>
+        <Branch Condition="ActionEnd" Execute="Jumping"/>
+    </JumpDown>
+
+    <GrabObject ActionTime="0.2" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0"/>
+        <Animation Name="Idle">
+            <GameEvent Type="CatchTarget" CatchOffset="(1.0, 1.5)"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </GrabObject>
+
+    <AIMove MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" IgnoreCeil="True" IgnoreCollision="True">
+        <MovementInput Mode="AIPath" TargetSpeedRate="MoveSpeed" AccTime="0.2"/>
+        <Animation Name="Move">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="AIMove"/>
+    </AIMove>
+
+    <AIMoveStop ActionTime="0.3" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" IgnoreCollision="True">
+        <MovementInput Mode="AIPath" TargetSpeedRate="0" AccTime="0.2"/>
+        <Animation Name="Stop">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </AIMoveStop>
+
+    <AIJumpStart ActionTime="1.0" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" IgnoreCeil="True" IgnoreCollision="True">
+        <MovementInput Mode="AIPath" TargetSpeedRate="18"/>
+
+       <Animation Name="jump_dumy">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="AIJumpStart"/>
+    </AIJumpStart>
+</ActionData>
+
+ 

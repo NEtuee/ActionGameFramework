@@ -1,0 +1,61 @@
+<GimmickData Name="Item" Tag="GrabObject" DefaultState="Item">
+    <GlobalEvent>
+        <Event Name="OnAttach">
+            <Branch Execute="Grab"/>
+        </Event>
+
+        <Event Name="PickUpItem">
+            <GameEvent Type="AddExecutorItemToInventory" TargetType="Target"/>
+            <Branch Execute="Destroy"/>
+        </Event>
+    </GlobalEvent>
+
+    <GimmickOn DirectionType="MoveDirection">
+        <Event Name="OnEnter">
+            <GameEvent Type="ChangeBodyMotionType" BodyType="Kinematic"/>
+            <GameEvent Type="SetActiveTrigger" Active="True"/>
+        </Event>
+
+        <Event Name="OnTriggerEnter">    
+            <GameEvent Type="AttackTarget" SkillName="Damage3Attack" TargetType="Target" Range="(0.1, 0.1)" PositionType="ContactPoint"/>
+        </Event>
+
+        <Event Name="OnBoundEnd">
+            <Branch Execute="Item"/>
+        </Event>
+    </GimmickOn>
+
+    <Item>
+        <Event Name="OnEnter">
+            <GameEvent Type="ChangeBodyMotionType" BodyType="Dynamic"/>
+            <GameEvent Type="SetActiveTrigger" Active="False"/>
+        </Event>
+
+        <Event Name="OnShot">
+            <Branch Execute="GimmickOn"/>
+        </Event>
+    </Item>
+
+    <Grab IgnoreCollision="True">
+        <Event Name="OnDetach">
+            <Branch Execute="Item"/>
+        </Event>
+
+        <Event Name="OnEnter">
+            <GameEvent Type="ChangeBodyMotionType" BodyType="Kinematic"/>
+            <GameEvent Type="SetActiveTrigger" Active="False"/>
+        </Event>
+
+        <Event Name="OnShot">
+            <Branch Execute="GimmickOn"/>
+        </Event>
+    </Grab>
+
+    <Destroy>
+        <Event Name="OnEnter">
+            <GameEvent Type="ReleaseActor"/>
+        </Event>
+    </Destroy>
+</GimmickData>
+
+ 

@@ -1,0 +1,35 @@
+<GimmickData Name="Lever" DefaultState="LeverOff">
+    <GlobalEvent>
+        <Event Name="GimmickOn">
+            <Branch Execute="LeverOn"/>
+        </Event>
+
+        <Event Name="GimmickOff">
+            <Branch Execute="LeverOff"/>
+        </Event>
+    </GlobalEvent>
+
+    <LeverOff>
+        <Event Name="OnEnter">
+            <GameEvent Type="ChangeGimmickAnimation" AnimationName="Off"/>
+        </Event>
+
+        <Event Name="OnHit">
+            <GameEvent Type="SendGimmickEvent" Event="GimmickOn"/>
+            <Branch Execute="LeverOn"/>
+        </Event>
+    </LeverOff>
+
+    <LeverOn>
+        <Event Name="OnEnter">
+            <GameEvent Type="ChangeGimmickAnimation" AnimationName="On"/>
+        </Event>
+
+        <Event Name="OnHit">
+            <GameEvent Type="SendGimmickEvent" Event="GimmickOff"/>
+            <Branch Execute="LeverOff"/>
+        </Event>
+    </LeverOn>
+</GimmickData>
+
+ 

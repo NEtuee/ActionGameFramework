@@ -1,0 +1,12 @@
+<GimmickData Name="TestGimmick" DefaultState="GimmickOff">
+    <GlobalEvent>
+        <Event Name="OnTriggerEnter" Key="Test">
+            <GameEvent Type="SpawnCharacter" CharacterKey="ImpSlave"/>
+        </Event>
+    </GlobalEvent>
+    
+    <GimmickOff>
+    </GimmickOff>
+</GimmickData>
+
+ 

@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e86ca835440c524c95143fbf9f57115, type: 3}
+  m_Name: AlmasPack
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.SpriteSheetPack
+  _spriteSheetAnimations:
+  - _name: Idle
+    _sprites:
+    - {fileID: 21300000, guid: 70e4535782f192549bfaa25bb11f73c2, type: 3}
+    - {fileID: 21300000, guid: d1ddf2a1bfb8d1d4aa7a198e80c144e6, type: 3}
+    _durations:
+    - 0.2
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: Move
+    _sprites:
+    - {fileID: 21300000, guid: adf381659df45f34a9c0f4e8c9e8f25f, type: 3}
+    - {fileID: 21300000, guid: 31c40f6337e8f1745b6758026b269d42, type: 3}
+    _durations:
+    - 0.2
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: AttackReady
+    _sprites:
+    - {fileID: 21300000, guid: 6d440a520d2f1144bad2faf04761c272, type: 3}
+    _durations:
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: Attack
+    _sprites:
+    - {fileID: 21300000, guid: a9992c22017531946a6ae537fe0b4e42, type: 3}
+    _durations:
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: Dodge
+    _sprites:
+    - {fileID: 21300000, guid: b7c9b6c1c1995f14fa398ed70d1dcc02, type: 3}
+    _durations:
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: DodgeAttack
+    _sprites:
+    - {fileID: 21300000, guid: 087b742575794114d9733284bd4be926, type: 3}
+    _durations:
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: JumpReady
+    _sprites:
+    - {fileID: 21300000, guid: d90e75e748cf6ff429ad285a98e3b067, type: 3}
+    _durations:
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: JumpAttackReady
+    _sprites:
+    - {fileID: 21300000, guid: 26cec9aa7291f1844bd498964dbfc0d5, type: 3}
+    _durations:
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: JumpAttack
+    _sprites:
+    - {fileID: 21300000, guid: 8838d4c88cf9ed243903ea8b4576dd9e, type: 3}
+    _durations:
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: JumpAttackHeavyReady
+    _sprites:
+    - {fileID: 21300000, guid: 485b0bb76ba475b468ddaa26e764ae82, type: 3}
+    _durations:
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: JumpAttackHeavy
+    _sprites:
+    - {fileID: 21300000, guid: 214b01bd534f10d4fb1b0240531609f5, type: 3}
+    _durations:
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: RangeAttackReady
+    _sprites:
+    - {fileID: 21300000, guid: 866e63d890f87224cb9cab3ece09765f, type: 3}
+    - {fileID: 21300000, guid: d487bd1797fdbdb4cb29fe3c2b40d4ac, type: 3}
+    - {fileID: 21300000, guid: 3051dd7d5a4dcb644a469c4aa57a48a8, type: 3}
+    _durations:
+    - 0.2
+    - 0.2
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: RangeAttack
+    _sprites:
+    - {fileID: 21300000, guid: eaebd8577fffa2a44ac27e3e1f95f165, type: 3}
+    _durations:
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: Dead
+    _sprites:
+    - {fileID: 21300000, guid: 1aa0392d40079d04ba16d2345c4b3965, type: 3}
+    - {fileID: 21300000, guid: f4753fe9dd5b2fe43b7b05512076e9a7, type: 3}
+    - {fileID: 21300000, guid: 4e40f6cbaa4844847a5802bb8fb1b494, type: 3}
+    - {fileID: 21300000, guid: 95b4c4724aac27a4d95abdc7ca1f3fac, type: 3}
+    - {fileID: 21300000, guid: 761e23ff58bf9894f9404844b955f9d0, type: 3}
+    _durations:
+    - 0.1
+    - 0.1
+    - 0.1
+    - 0.1
+    - 0.1
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: Dead_Ing
+    _sprites:
+    - {fileID: 21300000, guid: 761e23ff58bf9894f9404844b955f9d0, type: 3}
+    _durations:
+    - 0.2
+    _sockets: []
+    _playCount: 1
+    _flip: 0

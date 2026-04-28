@@ -1,0 +1,28 @@
+<GimmickData Name="InteractableButton" DefaultState="ButtonOn">
+    <GlobalEvent>
+        <Event Name="GimmickOn">
+            <Branch Execute="ButtonOn"/>
+        </Event>
+
+        <Event Name="GimmickOff">
+            <Branch Execute="ButtonOff"/>
+        </Event>
+    </GlobalEvent>
+    
+    <ButtonOff>
+    
+        <Event Name="Interaction">
+            <GameEvent Type="SendGimmickEvent" Event="GimmickOn"/>
+            <Branch Execute="ButtonOn"/>
+        </Event>
+    </ButtonOff>
+
+    <ButtonOn>
+        <Event Name="Interaction">
+            <GameEvent Type="SendGimmickEvent" Event="GimmickOff"/>
+            <Branch Execute="ButtonOff"/>
+        </Event>
+    </ButtonOn>
+</GimmickData>
+
+ 

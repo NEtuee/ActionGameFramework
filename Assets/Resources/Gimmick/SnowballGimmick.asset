@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa3a8c88c48c78d4d82541817ba8e4cd, type: 3}
+  m_Name: SnowballGimmick
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.GimmickData
+  _name: SnowballGimmick
+  _tags: 
+  _states:
+  - _name: GimmickOn
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 0
+    _directionType: 9
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 0
+    _branches: []
+    _gimmickEvents:
+    - _eventNameHash: 3163641900
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData: []
+      _branches:
+      - _branchName: Destroy
+        _branchNameHash: 4071922080
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 52
+            _conditionInput:
+              rid: 895908010578150036
+    - _eventNameHash: 3537665614
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData:
+      - rid: 895908010578150037
+      - rid: 895908010578150038
+      _branches:
+      - _branchName: Destroy
+        _branchNameHash: 4071922080
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups: []
+    _movementInput:
+      rid: -2
+  - _name: Destroy
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 0
+    _directionType: 0
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 0
+    _branches: []
+    _gimmickEvents:
+    - _eventNameHash: 340397673
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData:
+      - rid: 895908010578150039
+      _branches: []
+    _movementInput:
+      rid: -2
+  _gimmickEvents:
+  - _eventNameHash: 3413871708
+    _eventKeyHash: 0
+    _conditionalGroups: []
+    _gameEventData: []
+    _branches:
+    - _branchName: Destroy
+      _branchNameHash: 4071922080
+      _keepAnimationRate: 0
+      _blendTime: 0
+      _blendFrame: 0
+      _conditionGroups: []
+  _branches: []
+  _defaultStateIndex: 0
+  _customValues: []
+  _sourceXmlFile: {fileID: 4900000, guid: 9f638f51f85829a4da5aeae17956f78f, type: 3}
+  _lastXmlHash: 3226748611
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 895908010578150036
+      type: {class: ActorConditionInputBase, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 1
+    - rid: 895908010578150037
+      type: {class: GameEventData_EndShot, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+    - rid: 895908010578150038
+      type: {class: GameEventData_AttackTarget, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _skillName: Damage3Attack
+        _range: {x: 0.1, y: 0.1}
+        _offset: {x: 0, y: 0}
+        _positionType: 4
+    - rid: 895908010578150039
+      type: {class: GameEventData_ReleaseActor, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
+  m_Name: Horan_Atlas
+  m_EditorClassIdentifier: spine-unity::Spine.Unity.SpineAtlasAsset
+  textureLoadingMode: 0
+  onDemandTextureLoader: {fileID: 0}
+  atlasFile: {fileID: 4900000, guid: 5fc0f2b47a471ff4a9763368fd627ce5, type: 3}
+  materials:
+  - {fileID: 2100000, guid: 4c4f668d29089ba40932a2e82e811b76, type: 2}
+  - {fileID: 2100000, guid: b3a07ff082e342d4bb189fbe4df4fd43, type: 2}
+  - {fileID: 2100000, guid: e7313f77dd775bc478c5458aa8381dc6, type: 2}
+  - {fileID: 2100000, guid: c825032ef9e513a4a91288836ff5e3d8, type: 2}
+  - {fileID: 2100000, guid: 6625cd0bb2716154a897e7c8611fe506, type: 2}
+  - {fileID: 2100000, guid: fbb3b84f98260684bad8ce75318259a3, type: 2}
+  - {fileID: 2100000, guid: fc982219271389e4ab95c43a3b6f497c, type: 2}
+  - {fileID: 2100000, guid: 7e984170c1891e64ab524ac5f9b546df, type: 2}
+  - {fileID: 2100000, guid: 10d6f7c24abb37843889333ac3c2e02c, type: 2}
+  - {fileID: 2100000, guid: 00703da3a1015034ebbbcd9cc0eeebe1, type: 2}
+  - {fileID: 2100000, guid: 9bf1d9d7e608b7b429981d7cf86935cd, type: 2}
+  - {fileID: 2100000, guid: e18b3a1b3325ad44fb9352f7221b2b36, type: 2}
+  - {fileID: 2100000, guid: be5934f434f7a4f47a3588104447acf5, type: 2}
+  - {fileID: 2100000, guid: 5844aec1a672ed749a52c9229ec89506, type: 2}
+  - {fileID: 2100000, guid: dc7132e9638bbfe4699a9291feb1accc, type: 2}
+  - {fileID: 2100000, guid: 2119e0e89440d3e4685e8d2865a66835, type: 2}
+  - {fileID: 2100000, guid: 835cfe293b0c0ca4ea34f8f85786d110, type: 2}

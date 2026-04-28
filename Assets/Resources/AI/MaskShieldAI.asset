@@ -1,0 +1,271 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db86ef8589bdac04888410560072d5c3, type: 3}
+  m_Name: MaskShieldAI
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.AIData
+  _name: EnemyAI
+  _globalSignalData:
+  - _signalType: 3
+    _branches:
+    - _branchName: Dead
+      _branchNameHash: 3305619476
+      _keepAnimationRate: 0
+      _blendTime: 0
+      _blendFrame: 0
+      _conditionGroups:
+      - _orConditions:
+        - _conditionType: 65
+          _conditionInput:
+            rid: -2
+    _gameEvents: []
+  _aiStates:
+  - _name: Patrol
+    _updateInterval: 1
+    _aiLogic: {fileID: 11400000, guid: 1475d654d33e24c4a99bc8ea7adceff0, type: 2}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 3
+      _branches:
+      - _branchName: ChaseAttack
+        _branchNameHash: 2895789188
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 17
+            _conditionInput:
+              rid: -2
+        - _orConditions:
+          - _conditionType: 21
+            _conditionInput:
+              rid: 895908010578149766
+        - _orConditions:
+          - _conditionType: 20
+            _conditionInput:
+              rid: 895908010578149767
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: ChaseAttack
+    _updateInterval: 0.5
+    _aiLogic: {fileID: 11400000, guid: d36a2ecc3daca37478c7867b9983f9c9, type: 2}
+    _logicCustomValueOverrides:
+    - _name: AttackDistance
+      _nameHash: 4043316935
+      _value:
+        _mode: 0
+        _value: 5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    - _name: TerminateOnce
+      _nameHash: 4072432972
+      _value:
+        _mode: 0
+        _value: 1
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _aiSignalData:
+    - _signalType: 3
+      _branches:
+      - _branchName: Patrol
+        _branchNameHash: 2795335728
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+        - _orConditions:
+          - _conditionType: 17
+            _conditionInput:
+              rid: 895908010578149768
+      - _branchName: KeepDistance
+        _branchNameHash: 512460348
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+      - _branchName: Parried
+        _branchNameHash: 3872642569
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 58
+            _conditionInput:
+              rid: -2
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: KeepDistance
+    _updateInterval: 0.5
+    _aiLogic: {fileID: 11400000, guid: 6ebb7b46a58b6884a8577b1f2e606707, type: 2}
+    _logicCustomValueOverrides:
+    - _name: MinDistance
+      _nameHash: 3208555661
+      _value:
+        _mode: 0
+        _value: 3
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    - _name: MaxDistance
+      _nameHash: 2716585179
+      _value:
+        _mode: 0
+        _value: 5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    - _name: AttackDistance
+      _nameHash: 4043316935
+      _value:
+        _mode: 0
+        _value: 4
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _aiSignalData:
+    - _signalType: 3
+      _branches:
+      - _branchName: Patrol
+        _branchNameHash: 2795335728
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+      - _branchName: Parried
+        _branchNameHash: 3872642569
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 58
+            _conditionInput:
+              rid: -2
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: Hit
+    _updateInterval: 0.5
+    _aiLogic: {fileID: 11400000, guid: a4a909a63f46da24782b98be025e787c, type: 2}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 3
+      _branches:
+      - _branchName: KeepDistance
+        _branchNameHash: 512460348
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+        - _orConditions:
+          - _conditionType: 17
+            _conditionInput:
+              rid: -2
+      - _branchName: Patrol
+        _branchNameHash: 2795335728
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: Parried
+    _updateInterval: 1.5
+    _aiLogic: {fileID: 0}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 0
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149769
+    - _signalType: 2
+      _branches:
+      - _branchName: Patrol
+        _branchNameHash: 2795335728
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups: []
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: Dead
+    _updateInterval: 1
+    _aiLogic: {fileID: 0}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 0
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149770
+    _aiCustomSignalData: []
+  _defaultStateIndex: 0
+  _aiValues: []
+  _sourceXmlFile: {fileID: 4900000, guid: 32bdc9d171cc6fe4bae9b0bb226876e6, type: 3}
+  _lastXmlHash: 3132247298
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 895908010578149766
+      type: {class: ActorConditionCheckGroundInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _directionGetType: 0
+    - rid: 895908010578149767
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 4
+        _compareValue:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149768
+      type: {class: ActorConditionInputBase, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 1
+    - rid: 895908010578149769
+      type: {class: GameEventData_SetAction, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _actionNameHash: 435573780
+    - rid: 895908010578149770
+      type: {class: GameEventData_ReleaseActor, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0

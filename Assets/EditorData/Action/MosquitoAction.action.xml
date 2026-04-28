@@ -1,0 +1,75 @@
+<ActionData Name="PlayerAction" DefaultState="Idle">
+    <Idle MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Mode="GraphLemniscate" GraphScale="2" TargetSpeedRate="1.5" AccTime="0.7" IgnoreGravity="True"/>
+        <Animation Name="Idle">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </Idle>
+
+    <Move MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput AccEasingType="OutQuad" TargetSpeedRate="3" AccTime="0.2" IgnoreGravity="True"/>
+        <Animation Name="Move">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Move"/>
+    </Move>
+
+    <Turn MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1" IgnoreGravity="True"/>
+        <Animation Name="Idle">
+        </Animation>
+
+    </Turn>
+
+    <AttackReady MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="2" IgnoreGravity="True"/>
+        <Animation Name="AttackReady">
+        </Animation>
+
+    </AttackReady>
+
+    <Attack ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="12" AccTime="0" IgnoreGravity="True"/>
+        <Animation Name="Attack">
+            <GameEvent Type="Attack" StartFrame="0" EndFrame="999" SkillName="DefaultAttack" Range="(2,2)"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Attack"/>
+    </Attack>
+
+    <OnHit ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1" IgnoreGravity="True"/>
+        <Animation Name="Idle">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="OnHit"/>
+    </OnHit>
+
+    <AIMoveStop MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Mode="AIPath" TargetSpeedRate="0" AccTime="1" IgnoreGravity="True"/>
+        <Animation Name="Idle">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </AIMoveStop>
+
+    <AIIdle MovementType="FrameMove" DirectionType="Keep" FlipType="Keep">
+        <MovementInput Mode="AIPath" AccEasingType="OutQuad" TargetSpeedRate="2" AccTime="1" IgnoreGravity="True"/>
+        <Animation Name="Move">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="AIIdle"/>
+    </AIIdle>
+
+    <AIMove MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Mode="AIPath" AccEasingType="OutQuad" TargetSpeedRate="5" AccTime="1.5" IgnoreGravity="True"/>
+        <Animation Name="Move">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="AIMove"/>
+    </AIMove>
+
+</ActionData>
+
+ 

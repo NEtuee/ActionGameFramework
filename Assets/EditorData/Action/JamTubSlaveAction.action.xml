@@ -1,0 +1,54 @@
+<ActionData Name="Jam_Tub_SlaveAction" DefaultState="Idle">
+    <Idle MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </Idle>
+
+    <Move MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput AccEasingType="OutQuad" TargetSpeedRate="3" AccTime="0.2"/>
+        <Animation Name="Move">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Move"/>
+    </Move>
+
+    <Turn MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+        </Animation>
+
+    </Turn>
+
+    <AttackReady MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Attack_Headbutt_Ready">
+        </Animation>
+
+    </AttackReady>
+
+    <Attack MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0.5" AccTime="0.1"/>
+        <Animation Name="Attack_Headbutt">
+            <GameEvent Type="Attack" StartFrame="1" SkillName="Damage3Attack" Range="(1.5,1)" Offset="(0.5,0.3)"/>
+        </Animation>
+
+    </Attack>
+
+    <OnHit ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+            <GameEvent Type="Jump" StartFrame="0" JumpHeight="0.1"/>
+        </Animation>
+        <Branch Condition="ActionEnd" Execute="OnHit"/>
+    </OnHit>
+
+    <Dead MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Dead"/>
+        <Branch Condition="ActionEnd" Execute="Dead"/>
+    </Dead>
+
+</ActionData>

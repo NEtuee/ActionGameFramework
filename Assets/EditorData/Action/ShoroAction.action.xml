@@ -1,0 +1,41 @@
+<ActionData Name="ShoroAction" DefaultState="Idle">
+    <Idle MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Mode="SurfaceWalk" TargetSpeedRate="0" AccTime="0.1"/>
+        
+        <Animation Name="Idle">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </Idle>
+
+    <Move MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Mode="SurfaceWalk" TargetSpeedRate="1" AccTime="0.1"/>
+        
+        <Animation Name="Move">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Move"/>
+    </Move>
+
+    <AttackReady ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Mode="SurfaceWalk" TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="AttackReady">
+        </Animation>
+
+    </AttackReady>
+
+    <Attack MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Mode="SurfaceWalk" TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Attack">
+            <GameEvent Type="Attack" StartFrame="0" SkillName="Damage3Attack" Range="(1.7,1)" Offset="(0.7,0.3)"/>
+        </Animation>
+
+    </Attack>
+
+    <Dead MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Mode="SurfaceWalk" TargetSpeedRate="0" AccTime="0.1"/>
+        
+        <Animation Name="Dead">
+        </Animation>
+    </Dead>
+</ActionData>

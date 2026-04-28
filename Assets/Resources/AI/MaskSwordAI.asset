@@ -1,0 +1,543 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db86ef8589bdac04888410560072d5c3, type: 3}
+  m_Name: MaskSwordAI
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.AIData
+  _name: EnemyAI
+  _globalSignalData:
+  - _signalType: 3
+    _branches:
+    - _branchName: Dead
+      _branchNameHash: 3305619476
+      _keepAnimationRate: 0
+      _blendTime: 0
+      _blendFrame: 0
+      _conditionGroups:
+      - _orConditions:
+        - _conditionType: 65
+          _conditionInput:
+            rid: -2
+    _gameEvents: []
+  _aiStates:
+  - _name: Patrol
+    _updateInterval: 1
+    _aiLogic: {fileID: 11400000, guid: 1475d654d33e24c4a99bc8ea7adceff0, type: 2}
+    _logicCustomValueOverrides:
+    - _name: SearchRange
+      _nameHash: 2733738681
+      _value:
+        _mode: 0
+        _value: 10
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _aiSignalData:
+    - _signalType: 3
+      _branches:
+      - _branchName: PickWeapon
+        _branchNameHash: 1617635323
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 38
+            _conditionInput:
+              rid: 895908010578149771
+      - _branchName: ChaseAttack
+        _branchNameHash: 2895789188
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 17
+            _conditionInput:
+              rid: -2
+        - _orConditions:
+          - _conditionType: 21
+            _conditionInput:
+              rid: 895908010578149772
+        - _orConditions:
+          - _conditionType: 20
+            _conditionInput:
+              rid: 895908010578149773
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: ChaseAttack
+    _updateInterval: 0.5
+    _aiLogic: {fileID: 11400000, guid: d36a2ecc3daca37478c7867b9983f9c9, type: 2}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 3
+      _branches:
+      - _branchName: PickWeapon
+        _branchNameHash: 1617635323
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 38
+            _conditionInput:
+              rid: 895908010578149774
+      - _branchName: Patrol
+        _branchNameHash: 2795335728
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+      - _branchName: WeaponThrow
+        _branchNameHash: 2824210794
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 38
+            _conditionInput:
+              rid: 895908010578149775
+        - _orConditions:
+          - _conditionType: 18
+            _conditionInput:
+              rid: 895908010578149776
+        - _orConditions:
+          - _conditionType: 18
+            _conditionInput:
+              rid: 895908010578149777
+      - _branchName: Parried
+        _branchNameHash: 3872642569
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 58
+            _conditionInput:
+              rid: -2
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: WeaponThrow
+    _updateInterval: 0.5
+    _aiLogic: {fileID: 11400000, guid: 6ebb7b46a58b6884a8577b1f2e606707, type: 2}
+    _logicCustomValueOverrides:
+    - _name: MinDistance
+      _nameHash: 3208555661
+      _value:
+        _mode: 0
+        _value: 5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    - _name: MaxDistance
+      _nameHash: 2716585179
+      _value:
+        _mode: 0
+        _value: 10
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    - _name: AttackDistance
+      _nameHash: 4043316935
+      _value:
+        _mode: 0
+        _value: 7
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    - _name: AttackPercentage
+      _nameHash: 2071843898
+      _value:
+        _mode: 0
+        _value: 100
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _aiSignalData:
+    - _signalType: 3
+      _branches:
+      - _branchName: PickWeapon
+        _branchNameHash: 1617635323
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 38
+            _conditionInput:
+              rid: 895908010578149778
+      - _branchName: Patrol
+        _branchNameHash: 2795335728
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+      - _branchName: ChaseAttack
+        _branchNameHash: 2895789188
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 18
+            _conditionInput:
+              rid: 895908010578149779
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: Search
+    _updateInterval: 1
+    _aiLogic: {fileID: 11400000, guid: 1475d654d33e24c4a99bc8ea7adceff0, type: 2}
+    _logicCustomValueOverrides:
+    - _name: SearchRange
+      _nameHash: 2733738681
+      _value:
+        _mode: 0
+        _value: 30
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    - _name: SearchPivotX
+      _nameHash: 25625082
+      _value:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _aiSignalData:
+    - _signalType: 3
+      _branches:
+      - _branchName: ChaseAttack
+        _branchNameHash: 2895789188
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 17
+            _conditionInput:
+              rid: -2
+        - _orConditions:
+          - _conditionType: 21
+            _conditionInput:
+              rid: 895908010578149780
+        - _orConditions:
+          - _conditionType: 20
+            _conditionInput:
+              rid: 895908010578149781
+      _gameEvents: []
+    - _signalType: 2
+      _branches:
+      - _branchName: Patrol
+        _branchNameHash: 2795335728
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 17
+            _conditionInput:
+              rid: 895908010578149782
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: PickWeapon
+    _updateInterval: 0.5
+    _aiLogic: {fileID: 11400000, guid: e3b046cc6cc4c6c4482449313c95f99d, type: 2}
+    _logicCustomValueOverrides:
+    - _name: SearchRange
+      _nameHash: 2733738681
+      _value:
+        _mode: 0
+        _value: 50
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _aiSignalData:
+    - _signalType: 3
+      _branches:
+      - _branchName: Search
+        _branchNameHash: 3311122838
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+        - _orConditions:
+          - _conditionType: 38
+            _conditionInput:
+              rid: 895908010578149783
+      - _branchName: PickWeapon
+        _branchNameHash: 1617635323
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: Hit
+    _updateInterval: 0.5
+    _aiLogic: {fileID: 11400000, guid: a4a909a63f46da24782b98be025e787c, type: 2}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 3
+      _branches:
+      - _branchName: PickWeapon
+        _branchNameHash: 1617635323
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+        - _orConditions:
+          - _conditionType: 38
+            _conditionInput:
+              rid: 895908010578149784
+      - _branchName: ChaseAttack
+        _branchNameHash: 2895789188
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+        - _orConditions:
+          - _conditionType: 17
+            _conditionInput:
+              rid: -2
+      - _branchName: Patrol
+        _branchNameHash: 2795335728
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: Parried
+    _updateInterval: 1.5
+    _aiLogic: {fileID: 0}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 0
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149785
+    - _signalType: 2
+      _branches:
+      - _branchName: Patrol
+        _branchNameHash: 2795335728
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups: []
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: Dead
+    _updateInterval: 1
+    _aiLogic: {fileID: 0}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 0
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149786
+    _aiCustomSignalData: []
+  _defaultStateIndex: 0
+  _aiValues: []
+  _sourceXmlFile: {fileID: 4900000, guid: 129f8d65e2137ed4b8179e4ddaf69475, type: 3}
+  _lastXmlHash: 211748355
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 895908010578149771
+      type: {class: ActorConditionActionValueInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _valueNameHash: 860244438
+        _compareType: 0
+        _source: 0
+        _compareValue:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149772
+      type: {class: ActorConditionCheckGroundInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _directionGetType: 0
+    - rid: 895908010578149773
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 4
+        _compareValue:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149774
+      type: {class: ActorConditionActionValueInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _valueNameHash: 860244438
+        _compareType: 0
+        _source: 0
+        _compareValue:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149775
+      type: {class: ActorConditionActionValueInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _valueNameHash: 2575974040
+        _compareType: 0
+        _source: 0
+        _compareValue:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149776
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 2
+        _compareValue:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149777
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 5
+        _compareValue:
+          _mode: 0
+          _value: 10
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149778
+      type: {class: ActorConditionActionValueInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _valueNameHash: 860244438
+        _compareType: 0
+        _source: 0
+        _compareValue:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149779
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 3
+        _compareValue:
+          _mode: 0
+          _value: 4
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149780
+      type: {class: ActorConditionCheckGroundInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _directionGetType: 0
+    - rid: 895908010578149781
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 4
+        _compareValue:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149782
+      type: {class: ActorConditionInputBase, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 1
+    - rid: 895908010578149783
+      type: {class: ActorConditionActionValueInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _valueNameHash: 860244438
+        _compareType: 0
+        _source: 0
+        _compareValue:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149784
+      type: {class: ActorConditionActionValueInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _valueNameHash: 860244438
+        _compareType: 0
+        _source: 0
+        _compareValue:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149785
+      type: {class: GameEventData_SetAction, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _actionNameHash: 435573780
+    - rid: 895908010578149786
+      type: {class: GameEventData_ReleaseActor, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0

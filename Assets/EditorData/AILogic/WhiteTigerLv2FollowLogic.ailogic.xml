@@ -1,0 +1,29 @@
+<AILogicData Name="WhiteTigerLv2FollowLogic" DefaultState="Idle">
+    <Idle UpdateInterval="0.2" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+        </EnterState>
+        <Update>
+            <Branch Condition="SummonerDistance() > 6" Execute="RequestPath"/>
+        </Update>
+    </Idle>
+
+    <RequestPath UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="FindPath" TargetPositionType="Summoner" Offset="(-1.0,1.2)" UseTargetDirection="true"/>
+
+            <Branch Condition="PathValid" Execute="PathFollow"/>
+            <Branch Condition="!PathValid" Execute="Idle"/>
+        </EnterState>
+    </RequestPath>
+
+    <PathFollow LogicType="PathFollow" UpdateInterval="0.5" TargetSearchMode="Never">
+        <LogicInput MoveAction="AIMove" JumpStartAction="AIJumpStart" MaxJumpHeight="3"/>
+        
+        <Frame>
+            <Branch Condition="OnGround && AIGoalDistance(Summoner) > 5" Execute="RequestPath"/>
+            <!-- <Branch Condition="!PathValid && SummonerDistance() > 2.0" Execute="RequestPath"/> -->
+            <Branch Condition="!PathValid" Execute="Idle"/>
+        </Frame>
+    </PathFollow>
+</AILogicData>

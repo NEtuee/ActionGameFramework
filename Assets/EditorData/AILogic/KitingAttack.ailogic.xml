@@ -1,0 +1,103 @@
+<CustomValue>
+    <Value Name="MinDistance" Default="13"/>
+    <Value Name="MaxDistance" Default="17"/>
+    <Value Name="AttackDistance" Default="15"/>
+    <Value Name="AttackPercentage" Default="50"/>
+    <Value Name="MaxWaitCount" Default="2"/>
+    <Value Name="WaitCount" Default="0"/>
+</CustomValue> 
+
+<AILogicData Name="KitingAttackLogic" DefaultState="JudgeDistance">
+
+    <JudgeDistance UpdateInterval="0.5" TargetSearchRange="(40, 7)" Offset="(0,3.5)">
+        <Update>
+            <Branch Condition="!HasTarget" Execute="Terminate"/>
+            <Branch Condition="TargetDistanceHorizontal() <= MinDistance" Execute="KeepDistance"/>
+            <Branch Condition="TargetDistanceHorizontal() > MaxDistance" Execute="Chase"/>
+            <Branch Condition="GetValue(WaitCount) != 0 && Random() > AttackPercentage" Execute="Wait"/>
+            <Branch Execute="AttackReady"/>
+        </Update>
+    </JudgeDistance>
+
+    <Wait UpdateInterval="0.5" TargetSearchRange="(40, 7)" Offset="(0,3.5)">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+            <ValueAdd Name="WaitCount" Value="1"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="ActionEnd" Execute="JudgeDistance"/>
+        </Frame>
+    </Wait>
+
+    <KeepDistance UpdateInterval="0.5" TargetSearchRange="(40, 7)" Offset="(0,3.5)">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Move"/>
+        </EnterState>
+
+        <Frame>
+            <GameEvent Type="SetDirection" DirectionGetType="CounterTargetHorizontal"/>
+
+            <Branch Condition="!HasTarget" Execute="Terminate"/>
+
+            <Branch Condition="AILogicTime()>2" Execute="AttackReady"/>
+            <Branch Condition="!CheckGround(Forward) || WallDistance()<1" Execute="AttackReady"/>
+            
+            <Branch Condition="TargetDistanceHorizontal()>AttackDistance" Execute="Wait"/>
+        </Frame>
+    </KeepDistance>
+
+    <Chase UpdateInterval="0.5" TargetSearchRange="(40, 7)" Offset="(0,3.5)">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Move"/>
+        </EnterState>
+
+        <Frame>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+
+            <Branch Condition="!HasTarget" Execute="Terminate"/>
+            <Branch Condition="!CheckGround(Forward) || WallDistance()<1" Execute="AttackReady"/>
+
+            <Branch Condition="TargetDistanceHorizontal()<AttackDistance" Execute="Wait"/>
+        </Frame>
+    </Chase>
+
+    <AttackReady UpdateInterval="999" TargetSearchRange="(40, 7)" Offset="(0,3.5)">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+            <GameEvent Type="SetAction" ActionName="RangeAttackReady"/>
+            <ValueSet Name="WaitCount" Value="MaxWaitCount"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="!HasTarget" Execute="Terminate"/>
+            <Branch Condition="ActionEnd" Execute="Attack"/>
+        </Frame>
+    </AttackReady>
+
+    <Attack UpdateInterval="999" TargetSearchRange="(40, 7)" Offset="(0,3.5)">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="RangeAttack"/>
+        </EnterState>
+
+        <ExitState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+        </ExitState>
+
+        <Frame>
+            <Branch Condition="!HasTarget" Execute="Terminate"/>
+            <Branch Condition="ActionEnd" Execute="JudgeDistance"/>
+        </Frame>
+    </Attack>
+
+    <Terminate UpdateInterval="1" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+        </EnterState>
+        
+        <Update>
+            <GameEvent Type="TerminateLogic"/>
+        </Update>
+    </Terminate>
+
+</AILogicData> 

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eec987ae9f252da4e866b89a4caa705e, type: 3}
+  m_Name: EquipmentSlotProfileData
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.EquipmentSlotProfileData
+  _profiles:
+  - _key: PlayerEquip
+    _keyHash: 1534659283
+    _slotNames:
+    - MainWeapon
+    - SubWeapon
+    - Head
+    - Body
+    - Foot
+    _slotHashes: 8d668b99dc7e7fc2a0c107c502dc2b98e2d8f99a

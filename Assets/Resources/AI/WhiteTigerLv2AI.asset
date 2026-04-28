@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db86ef8589bdac04888410560072d5c3, type: 3}
+  m_Name: WhiteTigerLv2AI
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.AIData
+  _name: WhiteTigerLv2AI
+  _globalSignalData:
+  - _signalType: 3
+    _branches:
+    - _branchName: Dead
+      _branchNameHash: 3305619476
+      _keepAnimationRate: 0
+      _blendTime: 0
+      _blendFrame: 0
+      _conditionGroups:
+      - _orConditions:
+        - _conditionType: 65
+          _conditionInput:
+            rid: -2
+    _gameEvents: []
+  _aiStates:
+  - _name: Follow
+    _updateInterval: 0.2
+    _aiLogic: {fileID: 11400000, guid: 277e42fbae2231c4b8c0a359b4b96a9d, type: 2}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 3
+      _branches: []
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: Dead
+    _updateInterval: 1
+    _aiLogic: {fileID: 0}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 0
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149803
+    _aiCustomSignalData: []
+  _defaultStateIndex: 0
+  _aiValues: []
+  _sourceXmlFile: {fileID: 4900000, guid: 0b05a9819d18f64418c95e78a6bc7093, type: 3}
+  _lastXmlHash: 3526121857
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 895908010578149803
+      type: {class: GameEventData_ReleaseActor, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0

@@ -1,0 +1,52 @@
+<CustomValue>
+    <Value Name="SearchRange" Default="40"/>
+</CustomValue>
+
+<AILogicData Name="PickWeaponLogic" DefaultState="Search">
+    <Search UpdateInterval="1.0" TargetSearchRange="(SearchRange, 7)" TargetSearchPivot="(0.5, 1)" TargetSearchMode="Always" TargetAcquireMode="Reserve" TargetType="Gimmick" TargetTag="Weapon" TargetInteraction="ManualInteraction">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="SearchWeapon"/>
+        </EnterState>
+
+        <Update>
+            <Branch Condition="HasTarget" Execute="RequestPath"/>
+            <Branch Execute="Terminate"/>
+        </Update>
+    </Search>
+
+    <RequestPath UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="FindPath" TargetPositionType="Target"/>
+
+            <Branch Condition="PathValid" Execute="PathFollow"/>
+            <Branch Execute="Terminate"/>
+        </EnterState>
+    </RequestPath>
+
+    <PathFollow LogicType="PathFollow" UpdateInterval="0.5" TargetSearchMode="Never">
+        <LogicInput MoveAction="AIMove" JumpStartAction="AIJumpStart" MaxJumpHeight="3"/>
+        
+        <Frame>
+            <Branch Condition="OnGround && ArrivePath" Execute="PickupWeapon"/>
+            <Branch Condition="!PathValid" Execute="Terminate"/>
+        </Frame>
+    </PathFollow>
+
+    <PickupWeapon UpdateInterval="999" TargetSearchRange="(40, 5)" Offset="(0,2.5)">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="PickupWeapon"/>
+            <GameEvent Type="ExecuteReserveInteraction"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="ActionEnd" Execute="Terminate"/>
+        </Frame>
+    </PickupWeapon>
+
+    <Terminate UpdateInterval="1" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+            <GameEvent Type="TerminateLogic"/>
+        </EnterState>
+    </Terminate>
+</AILogicData>

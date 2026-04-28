@@ -1,0 +1,18 @@
+<GimmickData Name="TestGimmick" DefaultState="GimmickOff">
+    <GlobalEvent>
+        <Event Name="OnTriggerEnter">
+            <GameEvent Type="AttackTarget" SkillName="DefaultAttack" TargetType="Target"/>
+
+            <If TargetCondition="CheckControlType(Input)">
+                <GameEvent Type="TimeStop" TimeScale="0.1" Duration="0.7"/>
+                <GameEvent Type="Respawn" TargetType="Target"/>
+                <GameEvent Type="CameraZoomPunch" InDuration="0.01" OutDuration="0.2" Strength="0.01"/>
+            </If>
+        </Event>
+    </GlobalEvent>
+    
+    <GimmickOff>
+    </GimmickOff>
+</GimmickData>
+
+ 

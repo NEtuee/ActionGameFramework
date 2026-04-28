@@ -1,0 +1,24 @@
+<AILogicData Name="PathFollowLogic" DefaultState="Idle">
+    <Entry>
+        <EnterState>
+            <Branch Condition="PathValid" Execute="PathFollow"/>
+            <Branch Execute="Terminate"/>
+        </EnterState>
+    </Entry>
+
+    <Terminate UpdateInterval="1" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+            <GameEvent Type="TerminateLogic"/>
+        </EnterState>
+    </Terminate>
+
+    <PathFollow LogicType="PathFollow" UpdateInterval="0.1" TargetSearchMode="Never">
+        <LogicInput MoveAction="AIMove" MoveStopAction="AIMoveStop" JumpStartAction="AIJumpStart" MaxJumpHeight="3.5" AirDistance="3.5" Offset="(0.0, 1.0)"/>
+        
+        <Frame>
+            <Branch Condition="!PathValid" Execute="Terminate"/>
+        </Frame>
+    </PathFollow>
+
+</AILogicData> 

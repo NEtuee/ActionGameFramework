@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32cc32097d9e3ff4b99f76929db411fc, type: 3}
+  m_Name: AerialIdleLogic
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.AILogicData
+  _name: AerialIdleLogic
+  _globalSignalData: []
+  _logicStates:
+  - _name: Idle
+    _updateInterval: 0.2
+    _isInteraction: 0
+    _logicType: 0
+    _logicInput:
+      rid: -2
+    _targetSearchMode: 1
+    _targetAcquireMode: 0
+    _targetType: 2
+    _targetTagHash: 0
+    _targetInteractionKeyHash: 0
+    _targetSearchRange:
+      _x:
+        _mode: 0
+        _value: 10
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 10
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _targetSearchPivot:
+      _x:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 0.5
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _offset:
+      _x:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+      _y:
+        _mode: 0
+        _value: 0
+        _customValueNameHash: 0
+        _randomMin: 0
+        _randomMax: 0
+    _logicSignalData: []
+    _aiCustomSignalData: []
+  _defaultStateIndex: 0
+  _logicValues: []
+  _sourceXmlFile: {fileID: 4900000, guid: 8a1cb387a9e0b924b9c7035f3ead3f1e, type: 3}
+  _lastXmlHash: 1197990920
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }

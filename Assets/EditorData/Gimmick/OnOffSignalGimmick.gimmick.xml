@@ -1,0 +1,22 @@
+<GimmickData Name="OnOffSignalGimmick" DefaultState="Wait">
+    <GlobalEvent>
+        <Event Name="GimmickOn">
+            <GameEvent Type="SetActive" Active="True"/>
+        </Event>
+
+        <Event Name="GimmickOff">
+            <GameEvent Type="SetActive" Active="False"/>
+        </Event>
+    </GlobalEvent>
+    
+    <Wait>
+    </Wait>
+
+    <OffWait>
+        <Event Name="OnEnter">
+            <GameEvent Type="SetActive" Active="False"/>
+        </Event>
+    </OffWait>
+</GimmickData>
+
+ 

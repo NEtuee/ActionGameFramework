@@ -1,0 +1,5 @@
+<AILogicData Name="AerialIdleLogic" DefaultState="Idle">
+    <Idle UpdateInterval="0.2" TargetSearchRange="(10, 10)">
+    </Idle>
+</AILogicData>
+ 

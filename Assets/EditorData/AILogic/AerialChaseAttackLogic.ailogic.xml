@@ -1,0 +1,69 @@
+<CustomValue>
+    <Value Name="PathRange" Default="Random(-4,4)"/>
+</CustomValue>
+
+<AILogicData Name="AerialChaseAttackLogic" DefaultState="Idle">
+    <Chase LogicType="PathFollow" UpdateInterval="0.2" TargetSearchRange="(25, 25)">
+        <LogicInput MoveAction="AIMove" AirDistance="3.5"/>
+
+        <EnterState>
+            <GameEvent Type="FindPath" TargetPositionType="Target" Offset="(PathRange,5.0)"/>
+        </EnterState>
+
+        <Update>
+            <GameEvent Type="FindPath" TargetPositionType="Target" Offset="(PathRange,5.0)"/>
+        </Update>
+
+        <Frame>
+            <Branch Condition="ArrivePath" Execute="Idle"/>
+            <Branch Condition="AILogicTime() > 3 && TargetDistance() < 7" Execute="AttackReady"/>
+        </Frame>
+    </Chase>
+
+    <Idle UpdateInterval="0.5" LogicType="PathFollow" TargetSearchRange="(10, 10)">
+
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+        </EnterState>
+
+        <Update>
+            <Branch Condition="Random()>50" Execute="AttackReady"/>
+            <Branch Execute="Chase"/>
+        </Update>
+
+    </Idle>
+
+    <AttackReady UpdateInterval="0" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="Target"/>
+            <GameEvent Type="SetAction" ActionName="AttackReady"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="!HasTarget" Execute="Terminate"/>
+            <Branch Condition="ActionEnd" Execute="Attack"/>
+        </Frame>
+    </AttackReady>
+
+    <Attack UpdateInterval="0" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="Target"/>
+            <GameEvent Type="SetAction" ActionName="Attack"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="!HasTarget" Execute="Terminate"/>
+            <Branch Condition="ActionEnd || MoveCollided || OnAttackSuccess || OnAttackBlocked || OnAttackParried" Execute="Chase"/>
+        </Frame>
+    </Attack>
+
+    <Terminate UpdateInterval="1" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+            <GameEvent Type="TerminateLogic"/>
+        </EnterState>
+    </Terminate>
+
+
+
+</AILogicData>

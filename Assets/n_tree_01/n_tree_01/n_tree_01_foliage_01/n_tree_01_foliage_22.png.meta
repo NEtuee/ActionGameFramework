@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: 439291379f4f5744cb5872640a2c8bb2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1453259333901991079
+    second: n_tree_01_foliage_22_0
+  - first:
+      213: -5547562102692548087
+    second: n_tree_01_foliage_22_1
+  - first:
+      213: 6849551865662971991
+    second: n_tree_01_foliage_22_2
+  - first:
+      213: -4770179434018700326
+    second: n_tree_01_foliage_22_3
+  - first:
+      213: 837544318522582148
+    second: n_tree_01_foliage_22_4
+  - first:
+      213: -3027169359528241130
+    second: n_tree_01_foliage_22_5
+  - first:
+      213: 5624886997700779150
+    second: n_tree_01_foliage_22_6
+  - first:
+      213: 6755320563862611380
+    second: n_tree_01_foliage_22_7
+  - first:
+      213: 7754384262885054201
+    second: n_tree_01_foliage_22_8
+  - first:
+      213: 5628317169287127634
+    second: n_tree_01_foliage_22_9
+  - first:
+      213: -5565104414270571880
+    second: n_tree_01_foliage_22_10
+  - first:
+      213: -694205886191122184
+    second: n_tree_01_foliage_22_11
+  - first:
+      213: 6303288737378312943
+    second: n_tree_01_foliage_22_12
+  - first:
+      213: -282687662003001672
+    second: n_tree_01_foliage_22_13
+  - first:
+      213: -8993619203985342873
+    second: n_tree_01_foliage_22_14
+  - first:
+      213: -7792171281339700081
+    second: n_tree_01_foliage_22_15
+  - first:
+      213: 4361422035170630698
+    second: n_tree_01_foliage_22_16
+  - first:
+      213: 5465272270903753289
+    second: n_tree_01_foliage_22_17
+  - first:
+      213: 7469382773762551414
+    second: n_tree_01_foliage_22_18
+  - first:
+      213: -6715749036581470190
+    second: n_tree_01_foliage_22_19
+  - first:
+      213: 7503394642319397026
+    second: n_tree_01_foliage_22_20
+  - first:
+      213: -4115205238651809666
+    second: n_tree_01_foliage_22_21
+  - first:
+      213: -6117396652615987843
+    second: n_tree_01_foliage_22_22
+  - first:
+      213: -7131399646463169042
+    second: n_tree_01_foliage_22_23
+  - first:
+      213: 5399527093346059296
+    second: n_tree_01_foliage_22_24
+  - first:
+      213: -2636797241995564242
+    second: n_tree_01_foliage_22_25
+  - first:
+      213: 7975987648338755539
+    second: n_tree_01_foliage_22_26
+  - first:
+      213: -1846537267684710110
+    second: n_tree_01_foliage_22_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_0
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 187
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9534044e55cf4dbe0800000000000000
+      internalID: -1453259333901991079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_1
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 151
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902779be8a91303b0800000000000000
+      internalID: -5547562102692548087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_2
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 177
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750a47f912f7e0f50800000000000000
+      internalID: 6849551865662971991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_3
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 148
+        width: 56
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad30178041beccdb0800000000000000
+      internalID: -4770179434018700326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_4
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 166
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4846f25ce1e8f9b00800000000000000
+      internalID: 837544318522582148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 125
+        width: 79
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6185f5291855df5d0800000000000000
+      internalID: -3027169359528241130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_6
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 144
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c1ba72cec9f0e40800000000000000
+      internalID: 5624886997700779150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_7
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 123
+        width: 40
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b52ce8f248bfbd50800000000000000
+      internalID: 6755320563862611380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_8
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 100
+        width: 44
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f69421176b1d9b60800000000000000
+      internalID: 7754384262885054201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_9
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 135
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252679635accb1e40800000000000000
+      internalID: 5628317169287127634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_10
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 94
+        width: 46
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ab1793507c4c2b0800000000000000
+      internalID: -5565104414270571880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_11
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 85
+        width: 70
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8c790bc6fad56f0800000000000000
+      internalID: -694205886191122184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_12
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 123
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2a72cd5b7c97750800000000000000
+      internalID: 6303288737378312943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_13
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 129
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6ece3b111b31cf0800000000000000
+      internalID: -282687662003001672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_14
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 76
+        width: 66
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e7255fbfe303380800000000000000
+      internalID: -8993619203985342873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_15
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 116
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c2fba1185acd390800000000000000
+      internalID: -7792171281339700081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_16
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 96
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c18e1bb32e68c30800000000000000
+      internalID: 4361422035170630698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_17
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 67
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ab2049c2c88db40800000000000000
+      internalID: 5465272270903753289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_18
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 52
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ee989ee0498a760800000000000000
+      internalID: 7469382773762551414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_19
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 46
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210c3e135dddcc2a0800000000000000
+      internalID: -6715749036581470190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_20
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 70
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a054092ca9612860800000000000000
+      internalID: 7503394642319397026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_21
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 43
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70155483aad3e6c0800000000000000
+      internalID: -4115205238651809666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_22
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 44
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d09a2e724aa1ba0800000000000000
+      internalID: -6117396652615987843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_23
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 0
+        width: 57
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed67392ecd280d90800000000000000
+      internalID: -7131399646463169042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_24
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 32
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0244df19849feea40800000000000000
+      internalID: 5399527093346059296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_25
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 45
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2bef16f0e6386bd0800000000000000
+      internalID: -2636797241995564242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_26
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 32
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df7220f18660be60800000000000000
+      internalID: 7975987648338755539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: n_tree_01_foliage_22_27
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 2
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229e12f6328cf56e0800000000000000
+      internalID: -1846537267684710110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      n_tree_01_foliage_22_0: -1453259333901991079
+      n_tree_01_foliage_22_1: -5547562102692548087
+      n_tree_01_foliage_22_10: -5565104414270571880
+      n_tree_01_foliage_22_11: -694205886191122184
+      n_tree_01_foliage_22_12: 6303288737378312943
+      n_tree_01_foliage_22_13: -282687662003001672
+      n_tree_01_foliage_22_14: -8993619203985342873
+      n_tree_01_foliage_22_15: -7792171281339700081
+      n_tree_01_foliage_22_16: 4361422035170630698
+      n_tree_01_foliage_22_17: 5465272270903753289
+      n_tree_01_foliage_22_18: 7469382773762551414
+      n_tree_01_foliage_22_19: -6715749036581470190
+      n_tree_01_foliage_22_2: 6849551865662971991
+      n_tree_01_foliage_22_20: 7503394642319397026
+      n_tree_01_foliage_22_21: -4115205238651809666
+      n_tree_01_foliage_22_22: -6117396652615987843
+      n_tree_01_foliage_22_23: -7131399646463169042
+      n_tree_01_foliage_22_24: 5399527093346059296
+      n_tree_01_foliage_22_25: -2636797241995564242
+      n_tree_01_foliage_22_26: 7975987648338755539
+      n_tree_01_foliage_22_27: -1846537267684710110
+      n_tree_01_foliage_22_3: -4770179434018700326
+      n_tree_01_foliage_22_4: 837544318522582148
+      n_tree_01_foliage_22_5: -3027169359528241130
+      n_tree_01_foliage_22_6: 5624886997700779150
+      n_tree_01_foliage_22_7: 6755320563862611380
+      n_tree_01_foliage_22_8: 7754384262885054201
+      n_tree_01_foliage_22_9: 5628317169287127634
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

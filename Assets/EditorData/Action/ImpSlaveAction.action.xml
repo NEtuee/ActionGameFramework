@@ -1,0 +1,51 @@
+<ActionData Name="PlayerAction" DefaultState="Idle">
+    <Idle MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </Idle>
+
+    <Move MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput AccEasingType="OutQuad" TargetSpeedRate="3" AccTime="0.2"/>
+        <Animation Name="Move">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Move"/>
+    </Move>
+
+    <Turn MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+        </Animation>
+
+    </Turn>
+
+    <AttackReady MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="AttackReady">
+        </Animation>
+
+    </AttackReady>
+
+    <Attack MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Attack">
+            <GameEvent Type="Attack" StartFrame="0" SkillName="DefaultAttack" Range="(2.5,1)" Offset="(0.5,0.5)"/>
+        </Animation>
+
+    </Attack>
+
+    <OnHit ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+            <GameEvent Type="Jump" StartFrame="0" JumpHeight="0.2"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="OnHit"/>
+    </OnHit>
+
+</ActionData>
+
+ 

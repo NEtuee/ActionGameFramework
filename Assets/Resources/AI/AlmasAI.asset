@@ -1,0 +1,179 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db86ef8589bdac04888410560072d5c3, type: 3}
+  m_Name: AlmasAI
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.AIData
+  _name: EnemyAI
+  _globalSignalData:
+  - _signalType: 3
+    _branches:
+    - _branchName: Dead
+      _branchNameHash: 3305619476
+      _keepAnimationRate: 0
+      _blendTime: 0
+      _blendFrame: 0
+      _conditionGroups:
+      - _orConditions:
+        - _conditionType: 65
+          _conditionInput:
+            rid: -2
+      - _orConditions:
+        - _conditionType: 40
+          _conditionInput:
+            rid: 895908010578149730
+    _gameEvents: []
+  _aiStates:
+  - _name: Patrol
+    _updateInterval: 1
+    _aiLogic: {fileID: 11400000, guid: 1475d654d33e24c4a99bc8ea7adceff0, type: 2}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 3
+      _branches:
+      - _branchName: Kiting
+        _branchNameHash: 1245897822
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 17
+            _conditionInput:
+              rid: -2
+        - _orConditions:
+          - _conditionType: 21
+            _conditionInput:
+              rid: 895908010578149731
+        - _orConditions:
+          - _conditionType: 20
+            _conditionInput:
+              rid: 895908010578149732
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: Kiting
+    _updateInterval: 0.5
+    _aiLogic: {fileID: 11400000, guid: 650edb8b414d3a84a81e1105c037258a, type: 2}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 3
+      _branches:
+      - _branchName: Patrol
+        _branchNameHash: 2795335728
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+      _gameEvents: []
+    - _signalType: 2
+      _branches:
+      - _branchName: Attack
+        _branchNameHash: 2510988666
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups: []
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: Attack
+    _updateInterval: 0.5
+    _aiLogic: {fileID: 11400000, guid: 396587e9ca2349943afbf772d1dcf3bc, type: 2}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 3
+      _branches:
+      - _branchName: Patrol
+        _branchNameHash: 2795335728
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+        - _orConditions:
+          - _conditionType: 17
+            _conditionInput:
+              rid: 895908010578149733
+      - _branchName: Kiting
+        _branchNameHash: 1245897822
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups:
+        - _orConditions:
+          - _conditionType: 23
+            _conditionInput:
+              rid: -2
+      _gameEvents: []
+    _aiCustomSignalData: []
+  - _name: Dead
+    _updateInterval: 1
+    _aiLogic: {fileID: 0}
+    _logicCustomValueOverrides: []
+    _aiSignalData:
+    - _signalType: 0
+      _branches: []
+      _gameEvents:
+      - rid: 895908010578149734
+      - rid: 895908010578149735
+    _aiCustomSignalData: []
+  _defaultStateIndex: 0
+  _aiValues: []
+  _sourceXmlFile: {fileID: 4900000, guid: 16ce8b472ae838a4086a59b08d5ee82b, type: 3}
+  _lastXmlHash: 337788123
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 895908010578149730
+      type: {class: ActorConditionStateNameInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 1
+        _stateNameHash: 3305619476
+    - rid: 895908010578149731
+      type: {class: ActorConditionCheckGroundInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _directionGetType: 0
+    - rid: 895908010578149732
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 4
+        _compareValue:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149733
+      type: {class: ActorConditionInputBase, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 1
+    - rid: 895908010578149734
+      type: {class: GameEventData_SetDirection, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _directionGetType: 2
+    - rid: 895908010578149735
+      type: {class: GameEventData_SetAction, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _actionNameHash: 3305619476

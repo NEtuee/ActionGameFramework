@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: 046d9eedb926ee5419bf8797cac582eb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7135350775330384914
+    second: Raon_dumy_0
+  - first:
+      213: 3014420617379116514
+    second: Raon_dumy_1
+  - first:
+      213: 7245612059297527696
+    second: Raon_dumy_2
+  - first:
+      213: 8352592476323430339
+    second: Raon_dumy_3
+  - first:
+      213: -5290922059915632718
+    second: Raon_dumy_4
+  - first:
+      213: -3204243262472880770
+    second: Raon_dumy_5
+  - first:
+      213: -6591721969473598504
+    second: Raon_dumy_6
+  - first:
+      213: -2677277956159828335
+    second: Raon_dumy_7
+  - first:
+      213: -7576917608772317829
+    second: Raon_dumy_8
+  - first:
+      213: 3855544270435566869
+    second: Raon_dumy_9
+  - first:
+      213: 3115872918399725470
+    second: Raon_dumy_10
+  - first:
+      213: -7607334735495278590
+    second: Raon_dumy_11
+  - first:
+      213: -1075746319511254354
+    second: Raon_dumy_12
+  - first:
+      213: 900545790367070072
+    second: Raon_dumy_13
+  - first:
+      213: 9111160235201810421
+    second: Raon_dumy_14
+  - first:
+      213: -8407774211281300126
+    second: Raon_dumy_15
+  - first:
+      213: -955830783300469062
+    second: Raon_dumy_16
+  - first:
+      213: -8328695276592573693
+    second: Raon_dumy_17
+  - first:
+      213: -8214750039872618195
+    second: Raon_dumy_18
+  - first:
+      213: -4249339570942467452
+    second: Raon_dumy_19
+  - first:
+      213: 5188738237443789563
+    second: Raon_dumy_20
+  - first:
+      213: 798427711577526776
+    second: Raon_dumy_21
+  - first:
+      213: -1681583161408062950
+    second: Raon_dumy_22
+  - first:
+      213: -4194126102967913076
+    second: Raon_dumy_23
+  - first:
+      213: 5083170599799783392
+    second: Raon_dumy_24
+  - first:
+      213: 2056093198880306885
+    second: Raon_dumy_25
+  - first:
+      213: -7668922366099765418
+    second: Raon_dumy_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.7209887, y: 0.03136127}
+  spritePixelsToUnits: 1800
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Raon_dumy_0
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 2588
+        width: 32
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3df9846442afc90800000000000000
+      internalID: -7135350775330384914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_1
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 22
+        width: 2468
+        height: 4101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5fe76949f55d920800000000000000
+      internalID: 3014420617379116514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_2
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 2570
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09737be67c59d8460800000000000000
+      internalID: 7245612059297527696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_3
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 2574
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cfbbd07a9e5ae370800000000000000
+      internalID: 8352592476323430339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_4
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 2520
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf53744b6ed296b0800000000000000
+      internalID: -5290922059915632718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_5
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 2550
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d7d56cabd3883d0800000000000000
+      internalID: -3204243262472880770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_6
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 2467
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db436f0bcf7584a0800000000000000
+      internalID: -6591721969473598504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_7
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 2409
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e0c1a32e568dad0800000000000000
+      internalID: -2677277956159828335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_8
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 2437
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d49bc349169d690800000000000000
+      internalID: -7576917608772317829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_9
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 2437
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515ca1f1615a18530800000000000000
+      internalID: 3855544270435566869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_10
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 2390
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9fa97229edcd3b20800000000000000
+      internalID: 3115872918399725470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_11
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 2399
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200505b0d515d6690800000000000000
+      internalID: -7607334735495278590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_12
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 2355
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa09150c6e2211f0800000000000000
+      internalID: -1075746319511254354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_13
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 2314
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8777dc200a16f7c00800000000000000
+      internalID: 900545790367070072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_14
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 2328
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff4edef5f7517e70800000000000000
+      internalID: 9111160235201810421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_15
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2286
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26553e0b6e5915b80800000000000000
+      internalID: -8407774211281300126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_16
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 2194
+        width: 29
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abefdff77f43cb2f0800000000000000
+      internalID: -955830783300469062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_17
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 2176
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303d934f5c78a6c80800000000000000
+      internalID: -8328695276592573693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_18
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 2176
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2144c2cc585ffd80800000000000000
+      internalID: -8214750039872618195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_19
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 2153
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482a6f79c205705c0800000000000000
+      internalID: -4249339570942467452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_20
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 2132
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2d2539fe9120840800000000000000
+      internalID: 5188738237443789563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_21
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 2077
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1186ff5c5941b00800000000000000
+      internalID: 798427711577526776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_22
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 2067
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a7efb2601d9a8e0800000000000000
+      internalID: -1681583161408062950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_23
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 1899
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c857761e7887bc5c0800000000000000
+      internalID: -4194126102967913076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_24
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1875
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef76cd8abc0b8640800000000000000
+      internalID: 5083170599799783392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_25
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1608
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c67b58eed5b88c10800000000000000
+      internalID: 2056093198880306885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raon_dumy_26
+      rect:
+        serializedVersion: 2
+        x: 1783
+        y: 19
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657439e5db3829590800000000000000
+      internalID: -7668922366099765418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Raon_dumy_0: -7135350775330384914
+      Raon_dumy_1: 3014420617379116514
+      Raon_dumy_10: 3115872918399725470
+      Raon_dumy_11: -7607334735495278590
+      Raon_dumy_12: -1075746319511254354
+      Raon_dumy_13: 900545790367070072
+      Raon_dumy_14: 9111160235201810421
+      Raon_dumy_15: -8407774211281300126
+      Raon_dumy_16: -955830783300469062
+      Raon_dumy_17: -8328695276592573693
+      Raon_dumy_18: -8214750039872618195
+      Raon_dumy_19: -4249339570942467452
+      Raon_dumy_2: 7245612059297527696
+      Raon_dumy_20: 5188738237443789563
+      Raon_dumy_21: 798427711577526776
+      Raon_dumy_22: -1681583161408062950
+      Raon_dumy_23: -4194126102967913076
+      Raon_dumy_24: 5083170599799783392
+      Raon_dumy_25: 2056093198880306885
+      Raon_dumy_26: -7668922366099765418
+      Raon_dumy_3: 8352592476323430339
+      Raon_dumy_4: -5290922059915632718
+      Raon_dumy_5: -3204243262472880770
+      Raon_dumy_6: -6591721969473598504
+      Raon_dumy_7: -2677277956159828335
+      Raon_dumy_8: -7576917608772317829
+      Raon_dumy_9: 3855544270435566869
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

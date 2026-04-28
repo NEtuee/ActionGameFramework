@@ -1,0 +1,38 @@
+<AIData Name="EnemyAI" DefaultState="Patrol">
+    <GlobalEvent>
+        <Frame>
+            <Branch Condition="IsDead && !AIState(Dead)" Execute="Dead"/>
+        </Frame>
+    </GlobalEvent>
+
+    <Patrol UpdateInterval="1.0" AILogic="PatrolLogic">
+        <Frame>
+            <Branch Condition="HasTarget && CheckGround(Forward) && WallDistance()>=1" Execute="Kiting"/>
+        </Frame>
+    </Patrol>
+
+    <Kiting UpdateInterval="0.5" AILogic="KitingLogic">
+        <Frame>
+            <Branch Condition="LogicTerminated" Execute="Patrol"/>
+        </Frame>
+
+        <Update>
+            <Branch Execute="Attack"/>
+        </Update>
+    </Kiting>
+
+    <Attack UpdateInterval="0.5" AILogic="AlmasLogic">
+        <Frame>
+            <Branch Condition="LogicTerminated && !HasTarget" Execute="Patrol"/>
+            <Branch Condition="LogicTerminated" Execute="Kiting"/>
+        </Frame>
+    </Attack>
+
+    <Dead UpdateInterval="1.0">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+            <GameEvent Type="SetAction" ActionName="Dead"/>
+        </EnterState>
+    </Dead>
+
+</AIData> 

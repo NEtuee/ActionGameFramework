@@ -1,0 +1,67 @@
+<CustomValue>
+    <Value Name="MinDistance" Default="7"/>
+    <Value Name="MaxDistance" Default="9"/>
+    <Value Name="WaitDistance" Default="8"/>
+</CustomValue> 
+
+<AILogicData Name="KitingLogic" DefaultState="JudgeDistance">
+
+    <JudgeDistance TargetSearchRange="(40, 7)" Offset="(0,3.5)">
+        <Frame>
+            <Branch Condition="!HasTarget" Execute="Terminate"/>
+            <Branch Condition="TargetDistanceHorizontal() <= MinDistance" Execute="KeepDistance"/>
+            <Branch Condition="TargetDistanceHorizontal() > MaxDistance" Execute="Chase"/>
+            <Branch Execute="Wait"/>
+        </Frame>
+    </JudgeDistance>
+
+    <Wait TargetSearchRange="(40, 7)" Offset="(0,3.5)">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="ActionEnd" Execute="JudgeDistance"/>
+        </Frame>
+    </Wait>
+
+    <KeepDistance UpdateInterval="0.5" TargetSearchRange="(40, 7)" Offset="(0,3.5)">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Move"/>
+        </EnterState>
+
+        <Frame>
+            <GameEvent Type="SetDirection" DirectionGetType="CounterTargetHorizontal"/>
+
+            <Branch Condition="!HasTarget" Execute="Terminate"/>
+
+            <Branch Condition="!CheckGround(Forward) || WallDistance()<1" Execute="Wait"/>
+            <Branch Condition="TargetDistanceHorizontal()>WaitDistance" Execute="Wait"/>
+        </Frame>
+    </KeepDistance>
+
+    <Chase UpdateInterval="0.5" TargetSearchRange="(40, 7)" Offset="(0,3.5)">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Move"/>
+        </EnterState>
+
+        <Frame>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+
+            <Branch Condition="!HasTarget" Execute="Terminate"/>
+            <Branch Condition="!CheckGround(Forward) || WallDistance()<1" Execute="Wait"/>
+            <Branch Condition="TargetDistanceHorizontal()<WaitDistance" Execute="Wait"/>
+        </Frame>
+    </Chase>
+
+    <Terminate UpdateInterval="1" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+        </EnterState>
+        
+        <Update>
+            <GameEvent Type="TerminateLogic"/>
+        </Update>
+    </Terminate>
+
+</AILogicData> 

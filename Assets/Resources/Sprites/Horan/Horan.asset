@@ -1,0 +1,249 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e86ca835440c524c95143fbf9f57115, type: 3}
+  m_Name: Horan
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.SpriteSheetPack
+  _spriteSheetAnimations:
+  - _name: Idle
+    _sprites:
+    - {fileID: 4723107735738678597, guid: ccae8fe59f1e0e9418905c72a50d0764, type: 3}
+    - {fileID: -8157529274441160004, guid: 94121fb4e1e72cc4389557c5be337370, type: 3}
+    _durations:
+    - 0.3
+    - 0.3
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+    _playCount: 1
+    _flip: 1
+  - _name: Move
+    _sprites:
+    - {fileID: 1302333569983755274, guid: 23f47b933f9acce4d8d89e8001a277a8, type: 3}
+    - {fileID: -517742111836816807, guid: d2fee70367d49e74fa1e207860a5b61d, type: 3}
+    _durations:
+    - 0.2
+    - 0.2
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+    _playCount: 1
+    _flip: 1
+  - _name: Jump
+    _sprites:
+    - {fileID: -944574414953854440, guid: 44d8bdb49e8f7b64a949bfe1bd6ae319, type: 3}
+    _durations:
+    - 1
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+    _playCount: 1
+    _flip: 1
+  - _name: Attack
+    _sprites:
+    - {fileID: -1876575632989397844, guid: c90dfd2a9c278aa49a478d4263fed057, type: 3}
+    - {fileID: 7441861488978599509, guid: 595abcde7369a06499aa2f2a91e6a135, type: 3}
+    _durations:
+    - 0.08
+    - 0.08
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+    _playCount: 1
+    _flip: 1
+  - _name: Turn
+    _sprites:
+    - {fileID: 4304733555953664120, guid: 766b3b89e77517e43a9b0bdd50c020c2, type: 3}
+    - {fileID: 4304733555953664120, guid: 766b3b89e77517e43a9b0bdd50c020c2, type: 3}
+    _durations:
+    - 0.032
+    - 0.032
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+    _playCount: 1
+    _flip: 1
+  - _name: Stop
+    _sprites:
+    - {fileID: 4304733555953664120, guid: 766b3b89e77517e43a9b0bdd50c020c2, type: 3}
+    _durations:
+    - 0.2
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+    _playCount: 1
+    _flip: 1
+  - _name: TopAttack
+    _sprites:
+    - {fileID: 4767249934628791980, guid: 40dce8da2e4166041a164618e8e7f5b0, type: 3}
+    - {fileID: 3385861611600487058, guid: 793a3ca0eb130f04dbd6e36d5967f588, type: 3}
+    _durations:
+    - 0.08
+    - 0.08
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+    _playCount: 1
+    _flip: 1
+  - _name: JumpAttackSuccess
+    _sprites:
+    - {fileID: -6493142572451377963, guid: 0844e1b592ac1824990c31cc176a96ea, type: 3}
+    _durations:
+    - 0.2
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+    _playCount: 1
+    _flip: 1
+  - _name: JumpAttackReady
+    _sprites:
+    - {fileID: 4152311210031972271, guid: 8237a36fb2ab13c4689256197fd4ae69, type: 3}
+    _durations:
+    - 0.2
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+    _playCount: 1
+    _flip: 1
+  - _name: JumpTopAttack
+    _sprites:
+    - {fileID: 2057308187472755451, guid: 23742fc44d85c5540a68509b05c3434c, type: 3}
+    - {fileID: 9047126953640945476, guid: 3b7fc928cd79d9241ac54b23be8059c1, type: 3}
+    _durations:
+    - 0.2
+    - 0.2
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+    _playCount: 1
+    _flip: 1
+  - _name: WallJump
+    _sprites:
+    - {fileID: 21300000, guid: 04b280844e95e184d87d29ebb0ec73c9, type: 3}
+    _durations:
+    - 0.2
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+    _playCount: 1
+    _flip: 1
+  - _name: WallStick
+    _sprites:
+    - {fileID: 21300000, guid: d7b7737329c575546a72bf733ce3b318, type: 3}
+    _durations:
+    - 0.2
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 0.5}
+        _rotation: 0
+    _playCount: 1
+    _flip: 0
+  - _name: WallUp
+    _sprites:
+    - {fileID: 21300000, guid: bc272f999ac837d4ebcbefa7ddb3a718, type: 3}
+    _durations:
+    - 0.2
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: -0.5, y: 0.6}
+        _rotation: 0
+    _playCount: 1
+    _flip: 1
+  - _name: GuardIdle
+    _sprites:
+    - {fileID: 21300000, guid: 75bed23de8cc6604f80291da3a372e35, type: 3}
+    _durations:
+    - 0.2
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+    _playCount: 1
+    _flip: 0
+  - _name: GuardCrouch
+    _sprites:
+    - {fileID: 21300000, guid: 7e54a9007f8bd8c4b8f2084ab1cc150a, type: 3}
+    _durations:
+    - 0.2
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+    _playCount: 1
+    _flip: 0
+  - _name: GuardUp
+    _sprites:
+    - {fileID: 21300000, guid: 3a6d96c02a78909468157ba28a69fdea, type: 3}
+    _durations:
+    - 0.2
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+    _playCount: 1
+    _flip: 0
+  - _name: GuardMove
+    _sprites:
+    - {fileID: 21300000, guid: 5b6589c9417d09249a2450c01e4576f4, type: 3}
+    - {fileID: 21300000, guid: d0ceef236b0e38f41bb924c3468eec89, type: 3}
+    - {fileID: 21300000, guid: f7911a8d2f970af4d9647c8d1b3bcbd6, type: 3}
+    _durations:
+    - 0.2
+    - 0.2
+    - 0.2
+    _sockets:
+    - _name: LightSocket
+      _sockets:
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+      - _position: {x: 0, y: 1}
+        _rotation: 0
+    _playCount: 1
+    _flip: 0

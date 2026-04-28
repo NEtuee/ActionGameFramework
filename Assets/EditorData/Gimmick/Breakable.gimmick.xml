@@ -1,0 +1,23 @@
+<CustomValue>
+    <Value Name="HitPoint" Default="3"/>
+</CustomValue>
+
+<GimmickData Name="Breakable" DefaultState="GimmickOff">
+    <GimmickOff>
+        <Event Name="OnHit">
+            <ValueAdd Name="HitPoint" Value="-1"/>
+            <GameEvent Type="CameraShake" ImpulseName="DefaultSlash" DirectionGetType="Target"/>
+
+            <Branch Condition="GetValue(HitPoint)<=0" Execute="Destroy"/>
+        </Event>
+    </GimmickOff>
+
+    <Destroy>
+        <Event Name="OnEnter">
+            <GameEvent Type="CreateEffect" EffectKey="FallingImpact" Offset="(0,0,0)"/>
+            <GameEvent Type="SetActive" Active="False"/>
+        </Event>
+    </Destroy>
+</GimmickData>
+
+ 

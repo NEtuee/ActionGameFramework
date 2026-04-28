@@ -1,0 +1,26 @@
+<AIData Name="EnemyAI" DefaultState="Empty">
+    <GlobalEvent>
+        <Frame>
+            <Branch Condition="IsDead" Execute="Dead"/>
+        </Frame>
+    </GlobalEvent>
+
+    <Empty UpdateInterval="1.0">
+        <Frame>
+            <Branch Condition="OnHit" Execute="Hit"/>
+        </Frame>
+    </Empty>
+
+    <Hit UpdateInterval="0.5" AILogic="HitLogic">
+        <Frame>
+            <Branch Condition="LogicTerminated" Execute="Empty"/>
+        </Frame>
+    </Hit>
+
+    <Dead UpdateInterval="1.0">
+        <EnterState>
+            <GameEvent Type="ReleaseActor"/>
+        </EnterState>
+    </Dead>
+
+</AIData> 

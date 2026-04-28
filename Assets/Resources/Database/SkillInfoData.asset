@@ -1,0 +1,835 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5cc1b779a3a100468351c0a7170ac42, type: 3}
+  m_Name: SkillInfoData
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.SkillInfoData
+  _skills:
+  - _name: DefaultAttack
+    _isEquipSkill: 0
+    _skillIcon: {fileID: -6380418290528597644, guid: 9bbb9253ecc53ca4ea48017227ee559b, type: 3}
+    _cooltimeSeconds: 0
+    _skillProcessorType: 0
+    _buffKeyHashes: 
+    _buffKeys: []
+    _skillEvents:
+    - _registryID: 1599025445
+      _gameEventDatas:
+      - rid: 895908010578150055
+    - _registryID: 1678417194
+      _gameEventDatas:
+      - rid: 895908010578150056
+      - rid: 895908010578150057
+      - rid: 895908010578150058
+      - rid: 895908010578150059
+      - rid: 895908010578150060
+      - rid: 895908010578150061
+    - _registryID: 2176270585
+      _gameEventDatas:
+      - rid: 895908010578150062
+      - rid: 895908010578150063
+      - rid: 895908010578150064
+  - _name: DefaultAttack1
+    _isEquipSkill: 0
+    _skillIcon: {fileID: 0}
+    _cooltimeSeconds: 0
+    _skillProcessorType: 0
+    _buffKeyHashes: 
+    _buffKeys: []
+    _skillEvents:
+    - _registryID: 1599025445
+      _gameEventDatas:
+      - rid: 895908010578150065
+    - _registryID: 1678417194
+      _gameEventDatas:
+      - rid: 895908010578150066
+      - rid: 895908010578150067
+      - rid: 895908010578150068
+      - rid: 895908010578150069
+      - rid: 895908010578150070
+      - rid: 895908010578150071
+    - _registryID: 2176270585
+      _gameEventDatas:
+      - rid: 895908010578150072
+      - rid: 895908010578150073
+      - rid: 895908010578150074
+  - _name: DefaultAttack2
+    _isEquipSkill: 0
+    _skillIcon: {fileID: 0}
+    _cooltimeSeconds: 0
+    _skillProcessorType: 0
+    _buffKeyHashes: 
+    _buffKeys: []
+    _skillEvents:
+    - _registryID: 1599025445
+      _gameEventDatas:
+      - rid: 895908010578150075
+    - _registryID: 1678417194
+      _gameEventDatas:
+      - rid: 895908010578150076
+      - rid: 895908010578150077
+      - rid: 895908010578150078
+      - rid: 895908010578150079
+      - rid: 895908010578150080
+      - rid: 895908010578150081
+    - _registryID: 2176270585
+      _gameEventDatas:
+      - rid: 895908010578150082
+      - rid: 895908010578150083
+      - rid: 895908010578150084
+  - _name: DecreaseSanity1
+    _isEquipSkill: 0
+    _skillIcon: {fileID: -6380418290528597644, guid: 9bbb9253ecc53ca4ea48017227ee559b, type: 3}
+    _cooltimeSeconds: 0
+    _skillProcessorType: 0
+    _buffKeyHashes: b761a227e39cf3c4
+    _buffKeys:
+    - DecreaseSanityt1
+    - InversInput
+    _skillEvents: []
+  - _name: PlayerHit
+    _isEquipSkill: 0
+    _skillIcon: {fileID: 0}
+    _cooltimeSeconds: 0
+    _skillProcessorType: 0
+    _buffKeyHashes: 
+    _buffKeys: []
+    _skillEvents:
+    - _registryID: 2007344106
+      _gameEventDatas:
+      - rid: 895908010578150085
+      - rid: 895908010578150086
+      - rid: 895908010578150087
+  - _name: CreateArrowOnAttack
+    _isEquipSkill: 1
+    _skillIcon: {fileID: -6380418290528597644, guid: 9bbb9253ecc53ca4ea48017227ee559b, type: 3}
+    _cooltimeSeconds: 1
+    _skillProcessorType: 0
+    _buffKeyHashes: 
+    _buffKeys: []
+    _skillEvents:
+    - _registryID: 1599025445
+      _gameEventDatas:
+      - rid: 895908010578150088
+    - _registryID: 3557285661
+      _gameEventDatas:
+      - rid: 895908010578150089
+  - _name: Damage3Attack
+    _isEquipSkill: 1
+    _skillIcon: {fileID: -6380418290528597644, guid: 9bbb9253ecc53ca4ea48017227ee559b, type: 3}
+    _cooltimeSeconds: 0
+    _skillProcessorType: 0
+    _buffKeyHashes: 
+    _buffKeys: []
+    _skillEvents:
+    - _registryID: 1599025445
+      _gameEventDatas:
+      - rid: 895908010578150090
+    - _registryID: 1678417194
+      _gameEventDatas:
+      - rid: 895908010578150091
+      - rid: 895908010578150092
+      - rid: 895908010578150093
+      - rid: 895908010578150094
+      - rid: 895908010578150095
+    - _registryID: 2176270585
+      _gameEventDatas:
+      - rid: 895908010578150096
+      - rid: 895908010578150097
+      - rid: 895908010578150098
+  - _name: PushAttack
+    _isEquipSkill: 0
+    _skillIcon: {fileID: -6380418290528597644, guid: 9bbb9253ecc53ca4ea48017227ee559b, type: 3}
+    _cooltimeSeconds: 0
+    _skillProcessorType: 0
+    _buffKeyHashes: 
+    _buffKeys: []
+    _skillEvents:
+    - _registryID: 1678417194
+      _gameEventDatas:
+      - rid: 895908010578150099
+      - rid: 895908010578150100
+      - rid: 895908010578150101
+      - rid: 895908010578150102
+      - rid: 895908010578150103
+      - rid: 895908010578150104
+      - rid: 895908010578150105
+    - _registryID: 2176270585
+      _gameEventDatas:
+      - rid: 895908010578150106
+      - rid: 895908010578150107
+      - rid: 895908010578150108
+      - rid: 895908010578150109
+  _sourceXmlFile: {fileID: 4900000, guid: 016bb60a05aa4d84d82755d04f2b079c, type: 3}
+  _lastXmlHash: 94746608
+  references:
+    version: 2
+    RefIds:
+    - rid: 895908010578150055
+      type: {class: GameEventData_PlayAudio, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _resourcePath: Audio/swing1
+    - rid: 895908010578150056
+      type: {class: GameEventData_ApplyBuff, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _buffNameHash: 630823083
+    - rid: 895908010578150057
+      type: {class: GameEventData_FlashWhite, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _duration:
+          _mode: 0
+          _value: 0.3
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578150058
+      type: {class: GameEventData_CameraShake, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _impulseName: DefaultSlash
+        _directionGetType: 0
+    - rid: 895908010578150059
+      type: {class: GameEventData_KnockBack, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _directionGetType: 0
+        _force:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578150060
+      type: {class: GameEventData_PlayAudio, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _resourcePath: Audio/hit
+    - rid: 895908010578150061
+      type: {class: GameEventData_CreateEffect, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _effectKeyHash: 783258622
+        _positionType: 6
+        _offset: {x: 0, y: 0}
+        _rotation:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _flip: 0
+    - rid: 895908010578150062
+      type: {class: GameEventData_KnockBack, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _directionGetType: 0
+        _force:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578150063
+      type: {class: GameEventData_CameraShake, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _impulseName: DefaultSlash
+        _directionGetType: 0
+    - rid: 895908010578150064
+      type: {class: GameEventData_PlayAudio, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _resourcePath: Audio/block
+    - rid: 895908010578150065
+      type: {class: GameEventData_PlayAudio, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _resourcePath: Audio/swing1
+    - rid: 895908010578150066
+      type: {class: GameEventData_ApplyBuff, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _buffNameHash: 630823083
+    - rid: 895908010578150067
+      type: {class: GameEventData_FlashWhite, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _duration:
+          _mode: 0
+          _value: 0.3
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578150068
+      type: {class: GameEventData_CameraShake, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _impulseName: DefaultSlash
+        _directionGetType: 0
+    - rid: 895908010578150069
+      type: {class: GameEventData_KnockBack, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _directionGetType: 0
+        _force:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578150070
+      type: {class: GameEventData_PlayAudio, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _resourcePath: Audio/hit
+    - rid: 895908010578150071
+      type: {class: GameEventData_CreateEffect, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _effectKeyHash: 379974095
+        _positionType: 6
+        _offset: {x: 0, y: 0}
+        _rotation:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _flip: 0
+    - rid: 895908010578150072
+      type: {class: GameEventData_KnockBack, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _directionGetType: 0
+        _force:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578150073
+      type: {class: GameEventData_CameraShake, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _impulseName: DefaultSlash
+        _directionGetType: 0
+    - rid: 895908010578150074
+      type: {class: GameEventData_PlayAudio, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _resourcePath: Audio/block
+    - rid: 895908010578150075
+      type: {class: GameEventData_PlayAudio, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _resourcePath: Audio/swing1
+    - rid: 895908010578150076
+      type: {class: GameEventData_ApplyBuff, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _buffNameHash: 630823083
+    - rid: 895908010578150077
+      type: {class: GameEventData_FlashWhite, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _duration:
+          _mode: 0
+          _value: 0.3
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578150078
+      type: {class: GameEventData_CameraShake, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _impulseName: DefaultSlash
+        _directionGetType: 0
+    - rid: 895908010578150079
+      type: {class: GameEventData_KnockBack, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _directionGetType: 0
+        _force:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578150080
+      type: {class: GameEventData_PlayAudio, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _resourcePath: Audio/hit
+    - rid: 895908010578150081
+      type: {class: GameEventData_CreateEffect, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _effectKeyHash: 1946058036
+        _positionType: 6
+        _offset: {x: 0, y: 0}
+        _rotation:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _flip: 0
+    - rid: 895908010578150082
+      type: {class: GameEventData_KnockBack, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _directionGetType: 0
+        _force:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578150083
+      type: {class: GameEventData_CameraShake, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _impulseName: DefaultSlash
+        _directionGetType: 0
+    - rid: 895908010578150084
+      type: {class: GameEventData_PlayAudio, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _resourcePath: Audio/block
+    - rid: 895908010578150085
+      type: {class: GameEventData_ApplyBuff, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _buffNameHash: 596245889
+    - rid: 895908010578150086
+      type: {class: GameEventData_TimeStop, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _timeScale:
+          _mode: 0
+          _value: 0.05
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _duration:
+          _mode: 0
+          _value: 0.4
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _resumeDuration:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578150087
+      type: {class: GameEventData_CameraZoomPunch, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _strength:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _inDuration:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _outDuration:
+          _mode: 0
+          _value: 0.12
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _inEasing: 2
+        _outEasing: 2
+        _useUnscaledTime: 0
+    - rid: 895908010578150088
+      type: {class: GameEventData_StartShot, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _shotTargetType: 1
+        _gimmickKeyHash: 410288601
+        _offset: {x: 0, y: 1}
+        _endOffset: {x: 0, y: 0}
+        _shotType: 1
+        _speed:
+          _mode: 0
+          _value: 30
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 15
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _height:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _positionType: 1
+        _useHighArc: 0
+        _maxBoundCount: 0
+    - rid: 895908010578150089
+      type: {class: GameEventData_StartShot, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _shotTargetType: 1
+        _gimmickKeyHash: 410288601
+        _offset: {x: 0, y: 1}
+        _endOffset: {x: 0, y: 0}
+        _shotType: 1
+        _speed:
+          _mode: 0
+          _value: 30
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 15
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _height:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _positionType: 1
+        _useHighArc: 0
+        _maxBoundCount: 0
+    - rid: 895908010578150090
+      type: {class: GameEventData_PlayAudio, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _resourcePath: Audio/swing2
+    - rid: 895908010578150091
+      type: {class: GameEventData_ApplyBuff, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _buffNameHash: 4080110072
+    - rid: 895908010578150092
+      type: {class: GameEventData_FlashWhite, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _duration:
+          _mode: 0
+          _value: 0.3
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578150093
+      type: {class: GameEventData_CameraShake, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _impulseName: DefaultSlash
+        _directionGetType: 0
+    - rid: 895908010578150094
+      type: {class: GameEventData_CameraZoomPunch, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _strength:
+          _mode: 0
+          _value: 0.02
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _inDuration:
+          _mode: 0
+          _value: 0.05
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _outDuration:
+          _mode: 0
+          _value: 0.12
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _inEasing: 2
+        _outEasing: 2
+        _useUnscaledTime: 1
+    - rid: 895908010578150095
+      type: {class: GameEventData_PlayAudio, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _resourcePath: Audio/hit
+    - rid: 895908010578150096
+      type: {class: GameEventData_KnockBack, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _directionGetType: 0
+        _force:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578150097
+      type: {class: GameEventData_CameraShake, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _impulseName: DefaultSlash
+        _directionGetType: 0
+    - rid: 895908010578150098
+      type: {class: GameEventData_PlayAudio, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _resourcePath: Audio/block
+    - rid: 895908010578150099
+      type: {class: GameEventData_ApplyBuff, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _buffNameHash: 4080110072
+    - rid: 895908010578150100
+      type: {class: GameEventData_FlashWhite, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _duration:
+          _mode: 0
+          _value: 0.3
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578150101
+      type: {class: GameEventData_CameraShake, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _impulseName: DefaultSlash
+        _directionGetType: 0
+    - rid: 895908010578150102
+      type: {class: GameEventData_CameraZoomPunch, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _strength:
+          _mode: 0
+          _value: 0.02
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _inDuration:
+          _mode: 0
+          _value: 0.05
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _outDuration:
+          _mode: 0
+          _value: 0.12
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _inEasing: 2
+        _outEasing: 2
+        _useUnscaledTime: 1
+    - rid: 895908010578150103
+      type: {class: GameEventData_StartShot, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _shotTargetType: 2
+        _gimmickKeyHash: 0
+        _offset: {x: 0, y: 0}
+        _endOffset: {x: 0, y: 0}
+        _shotType: 1
+        _speed:
+          _mode: 0
+          _value: 20
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 45
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _height:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _positionType: 0
+        _useHighArc: 0
+        _maxBoundCount: 0
+    - rid: 895908010578150104
+      type: {class: GameEventData_PlayAudio, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _resourcePath: Audio/hit
+    - rid: 895908010578150105
+      type: {class: GameEventData_PlayAudio, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _resourcePath: Audio/block
+    - rid: 895908010578150106
+      type: {class: GameEventData_KnockBack, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _directionGetType: 0
+        _force:
+          _mode: 0
+          _value: 15
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578150107
+      type: {class: GameEventData_CameraShake, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _impulseName: DefaultSlash
+        _directionGetType: 0
+    - rid: 895908010578150108
+      type: {class: GameEventData_CameraZoomPunch, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _strength:
+          _mode: 0
+          _value: 0.01
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _inDuration:
+          _mode: 0
+          _value: 0.05
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _outDuration:
+          _mode: 0
+          _value: 0.12
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _inEasing: 2
+        _outEasing: 2
+        _useUnscaledTime: 1
+    - rid: 895908010578150109
+      type: {class: GameEventData_PlayAudio, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _resourcePath: Audio/block

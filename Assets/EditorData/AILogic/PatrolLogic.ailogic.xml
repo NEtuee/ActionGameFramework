@@ -1,0 +1,48 @@
+<CustomValue>
+    <Value Name="SearchRange" Default="5"/>
+    <Value Name="SearchPivotX" Default="1"/>
+</CustomValue>
+
+<AILogicData Name="PatrolLogic" DefaultState="Idle">
+    <Idle UpdateInterval="0.5" TargetSearchRange="(SearchRange, 5)" Offset="(-0.5,0)" TargetSearchPivot="(SearchPivotX, 1)" TargetSearchMode="Always">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+        </EnterState>
+
+        <Update>
+            <Branch Condition="Random()>=50" Execute="Move"/>
+        </Update>
+
+        <Frame>
+            <Branch Condition="!CheckGround(Forward) || WallDistance()<1" Execute="Turn"/>
+        </Frame>
+    </Idle>
+
+    <Turn UpdateInterval="0" TargetSearchRange="(SearchRange, 5)" Offset="(-0.5,0)" TargetSearchPivot="(SearchPivotX, 1)" TargetSearchMode="Always">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Turn"/>
+        </EnterState>
+
+        <ExitState>
+            <GameEvent Type="ReverseDirection"/>
+        </ExitState>
+
+        <Frame>
+            <Branch Condition="ActionEnd" Execute="Move"/>
+        </Frame>
+    </Turn>
+
+    <Move UpdateInterval="1" TargetSearchRange="(SearchRange, 5)" Offset="(-0.5,0)" TargetSearchPivot="(SearchPivotX, 1)" TargetSearchMode="Always">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Move"/>
+        </EnterState>
+
+        <Update>
+            <Branch Condition="Random()<10" Execute="Idle"/>
+        </Update>
+
+        <Frame>
+            <Branch Condition="!CheckGround(Forward) || WallDistance()<1" Execute="Turn"/>
+        </Frame>
+    </Move>
+</AILogicData> 

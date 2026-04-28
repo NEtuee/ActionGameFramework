@@ -1,0 +1,130 @@
+<SkillInfo>
+    <Skill Name="DefaultAttack">
+        <Event Name="OnAttack">
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/swing1"/>
+        </Event>
+
+        <Event Name="OnAttackSuccess">
+            <GameEvent Type="ApplyBuff" TargetType="Target" BuffKey="Damage"/>
+            <GameEvent Type="FlashWhite" TargetType="Target"/>
+            <GameEvent Type="CameraShake" TargetType="Target" ImpulseName="DefaultSlash" DirectionGetType="Forward"/>
+            <GameEvent Type="KnockBack" TargetType="Target" DirectionGetType="Forward" Force="5"/>
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/hit"/>
+            <GameEvent Type="CreateEffect" TargetType="Target" EffectKey="AttackHit1" PositionType="SelfCenter"/>
+        </Event>
+
+        <Event Name="OnAttackBlocked">
+            <GameEvent Type="KnockBack" TargetType="Target" DirectionGetType="Forward" Force="5"/>
+            <GameEvent Type="CameraShake" TargetType="Target" ImpulseName="DefaultSlash" DirectionGetType="Forward"/>
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/block"/>
+        </Event>
+    </Skill>
+
+    <Skill Name="DefaultAttack1">
+        <Event Name="OnAttack">
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/swing1"/>
+        </Event>
+
+        <Event Name="OnAttackSuccess">
+            <GameEvent Type="ApplyBuff" TargetType="Target" BuffKey="Damage"/>
+            <GameEvent Type="FlashWhite" TargetType="Target"/>
+            <GameEvent Type="CameraShake" TargetType="Target" ImpulseName="DefaultSlash" DirectionGetType="Forward"/>
+            <GameEvent Type="KnockBack" TargetType="Target" DirectionGetType="Forward" Force="5"/>
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/hit"/>
+            <GameEvent Type="CreateEffect" TargetType="Target" EffectKey="AttackHit2" PositionType="SelfCenter"/>
+        </Event>
+
+        <Event Name="OnAttackBlocked">
+            <GameEvent Type="KnockBack" TargetType="Target" DirectionGetType="Forward" Force="5"/>
+            <GameEvent Type="CameraShake" TargetType="Target" ImpulseName="DefaultSlash" DirectionGetType="Forward"/>
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/block"/>
+        </Event>
+    </Skill>
+
+    <Skill Name="DefaultAttack2">
+        <Event Name="OnAttack">
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/swing1"/>
+        </Event>
+
+        <Event Name="OnAttackSuccess">
+            <GameEvent Type="ApplyBuff" TargetType="Target" BuffKey="Damage"/>
+            <GameEvent Type="FlashWhite" TargetType="Target"/>
+            <GameEvent Type="CameraShake" TargetType="Target" ImpulseName="DefaultSlash" DirectionGetType="Forward"/>
+            <GameEvent Type="KnockBack" TargetType="Target" DirectionGetType="Forward" Force="5"/>
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/hit"/>
+            <GameEvent Type="CreateEffect" TargetType="Target" EffectKey="AttackHit3" PositionType="SelfCenter"/>
+        </Event>
+
+        <Event Name="OnAttackBlocked">
+            <GameEvent Type="KnockBack" TargetType="Target" DirectionGetType="Forward" Force="5"/>
+            <GameEvent Type="CameraShake" TargetType="Target" ImpulseName="DefaultSlash" DirectionGetType="Forward"/>
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/block"/>
+        </Event>
+    </Skill>
+    
+    <Skill Name="DecreaseSanity1">
+        <BuffList>
+            <DecreaseSanityt1/>
+            <InversInput/>
+        </BuffList>
+    </Skill>
+
+    <Skill Name="PlayerHit">
+        <Event Name="OnDamage">
+            <GameEvent Type="ApplyBuff" BuffKey="Invincible2"/>
+            <GameEvent Type="TimeStop" TimeScale="0.05" Duration="0.4"/>
+            <GameEvent Type="CameraZoomPunch" Strength="0.1" InDuration="0" OutDuration="0.12" OutEasing="OutQuad" UseUnscaledTime="false"/>
+        </Event>
+    </Skill>
+
+    <Skill Name="CreateArrowOnAttack" EquipSkill="True" Cooltime="1">
+        <Event Name="OnAttack">
+            <GameEvent Type="StartShot" StartFrame="0" ShotTargetType="SpawnGimmick" GimmickKey="Arrow" Offset="(0,1.0)" ShotType="AngleSpeed" Angle="15" Speed="30"/>
+        </Event>
+
+        <Event Name="OnActive">
+            <GameEvent Type="StartShot" StartFrame="0" ShotTargetType="SpawnGimmick" GimmickKey="Arrow" Offset="(0,1.0)" ShotType="AngleSpeed" Angle="15" Speed="30"/>
+        </Event>
+    </Skill>
+
+    <Skill Name="Damage3Attack" EquipSkill="True">
+        <Event Name="OnAttack">
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/swing2"/>
+        </Event>
+
+        <Event Name="OnAttackSuccess">
+            <GameEvent Type="ApplyBuff" TargetType="Target" BuffKey="Damage3"/>
+            <GameEvent Type="FlashWhite" TargetType="Target"/>
+            <GameEvent Type="CameraShake" TargetType="Target" ImpulseName="DefaultSlash" DirectionGetType="Forward"/>
+            <GameEvent Type="CameraZoomPunch" TargetType="Target" Strength="0.02" InDuration="0.05" OutDuration="0.12" InEasing="OutQuad" OutEasing="OutQuad" UseUnscaledTime="true"/>
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/hit"/>
+        </Event>
+
+        <Event Name="OnAttackBlocked">
+            <GameEvent Type="KnockBack" TargetType="Target" DirectionGetType="Forward" Force="5"/>
+            <GameEvent Type="CameraShake" TargetType="Target" ImpulseName="DefaultSlash" DirectionGetType="Forward"/>
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/block"/>
+        </Event>
+    </Skill>
+
+    <Skill Name="PushAttack">
+        <Event Name="OnAttackSuccess">
+            <GameEvent Type="ApplyBuff" TargetType="Target" BuffKey="Damage3"/>
+            <GameEvent Type="FlashWhite" TargetType="Target"/>
+            <GameEvent Type="CameraShake" TargetType="Target" ImpulseName="DefaultSlash" DirectionGetType="Forward"/>
+            <GameEvent Type="CameraZoomPunch" TargetType="Target" Strength="0.02" InDuration="0.05" OutDuration="0.12" InEasing="OutQuad" OutEasing="OutQuad" UseUnscaledTime="true"/>
+            <!-- <GameEvent Type="KnockBack" TargetType="Target" DirectionGetType="Forward" Force="35"/> -->
+            <!-- <GameEvent Type="Jump" TargetType="Target" JumpHeight="1.5"/> -->
+            <GameEvent Type="StartShot" ShotTargetType="Target" ShotKey="PushShot" ShotType="AngleSpeed" Angle="45" Speed="20" PositionType="Self"/>
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/hit"/>
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/block"/>
+        </Event>
+
+        <Event Name="OnAttackBlocked">
+            <GameEvent Type="KnockBack" TargetType="Target" DirectionGetType="Forward" Force="15"/>
+            <GameEvent Type="CameraShake" TargetType="Target" ImpulseName="DefaultSlash" DirectionGetType="Forward"/>
+            <GameEvent Type="CameraZoomPunch" TargetType="Target" Strength="0.01" InDuration="0.05" OutDuration="0.12" InEasing="OutQuad" OutEasing="OutQuad" UseUnscaledTime="true"/>
+            <GameEvent Type="PlayAudio" TargetType="Target" ResourcePath="Audio/block"/>
+        </Event>
+    </Skill>
+</SkillInfo>

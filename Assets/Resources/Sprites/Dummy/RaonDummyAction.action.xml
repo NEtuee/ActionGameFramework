@@ -1,0 +1,9 @@
+<ActionData Name="RaonDummyAction" DefaultState="Idle" >
+    <Idle MovementType="FrameMove" IgnoreCharacterCollision="True">
+        <MovementInput TargetSpeedRate="0" AccTime="0"/>
+        <Animation Name="Idle">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </Idle>
+</ActionData>

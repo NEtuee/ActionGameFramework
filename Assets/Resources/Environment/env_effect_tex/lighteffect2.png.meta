@@ -1,0 +1,1235 @@
+fileFormatVersion: 2
+guid: 41afeb50ed0995c4f96772a76dd2ee40
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3050060632034072006
+    second: lighteffect2_0
+  - first:
+      213: -997576851173546583
+    second: lighteffect2_1
+  - first:
+      213: -461443087502498787
+    second: lighteffect2_2
+  - first:
+      213: 5691875608730742976
+    second: lighteffect2_3
+  - first:
+      213: 6481276042085521584
+    second: lighteffect2_4
+  - first:
+      213: -3077764769377827213
+    second: lighteffect2_5
+  - first:
+      213: -5603893672817306371
+    second: lighteffect2_6
+  - first:
+      213: -1166403667324684568
+    second: lighteffect2_7
+  - first:
+      213: -3319135091418435615
+    second: lighteffect2_8
+  - first:
+      213: 1297743975324400330
+    second: lighteffect2_9
+  - first:
+      213: 1320013361908852887
+    second: lighteffect2_10
+  - first:
+      213: -1924813296373367189
+    second: lighteffect2_11
+  - first:
+      213: 3059403104782839965
+    second: lighteffect2_12
+  - first:
+      213: 8170526523263251331
+    second: lighteffect2_13
+  - first:
+      213: -3078742038225044466
+    second: lighteffect2_14
+  - first:
+      213: -406057122096346201
+    second: lighteffect2_15
+  - first:
+      213: -8929034272889011093
+    second: lighteffect2_16
+  - first:
+      213: 3390949165841252110
+    second: lighteffect2_17
+  - first:
+      213: 8969396620215262486
+    second: lighteffect2_18
+  - first:
+      213: -7207909435960594200
+    second: lighteffect2_19
+  - first:
+      213: 6381244993134320026
+    second: lighteffect2_20
+  - first:
+      213: -5247553181081387440
+    second: lighteffect2_21
+  - first:
+      213: -2520657027855788168
+    second: lighteffect2_22
+  - first:
+      213: -2777066634873774848
+    second: lighteffect2_23
+  - first:
+      213: 4763664570121942383
+    second: lighteffect2_24
+  - first:
+      213: 8593724046246277492
+    second: lighteffect2_25
+  - first:
+      213: 3394953055158721191
+    second: lighteffect2_26
+  - first:
+      213: -5875127129216204468
+    second: lighteffect2_27
+  - first:
+      213: 6476704507612380858
+    second: lighteffect2_28
+  - first:
+      213: 4686543310458023584
+    second: lighteffect2_29
+  - first:
+      213: -5677711829603433070
+    second: lighteffect2_30
+  - first:
+      213: 3211707884393512358
+    second: lighteffect2_31
+  - first:
+      213: 3722253484676654878
+    second: lighteffect2_32
+  - first:
+      213: 6011380251949215883
+    second: lighteffect2_33
+  - first:
+      213: -616599695200434812
+    second: lighteffect2_34
+  - first:
+      213: 8959269966616785747
+    second: lighteffect2_35
+  - first:
+      213: -8479988961089906903
+    second: lighteffect2_36
+  - first:
+      213: 4430499045845610536
+    second: lighteffect2_37
+  - first:
+      213: 1270842255871483175
+    second: lighteffect2_38
+  - first:
+      213: -834901393805533401
+    second: lighteffect2_39
+  - first:
+      213: -5751871207544487541
+    second: lighteffect2_40
+  - first:
+      213: 6949156981557843912
+    second: lighteffect2_41
+  - first:
+      213: 1905889829249710155
+    second: lighteffect2_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5112234, y: 0.30639714}
+  spritePixelsToUnits: 357.14
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lighteffect2_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 173
+        width: 1985
+        height: 1703
+      alignment: 9
+      pivot: {x: 0.5125445, y: 0.30541795}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c55bc32cfdf35a20800000000000000
+      internalID: 3050060632034072006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_1
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 1844
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5e5a5a325e722f0800000000000000
+      internalID: -997576851173546583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_2
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 1845
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14aa5de4ff9899f0800000000000000
+      internalID: -461443087502498787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_3
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 1849
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c03b1495ba9dfe40800000000000000
+      internalID: 5691875608730742976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_4
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1841
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8d1c3983e12f950800000000000000
+      internalID: 6481276042085521584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_5
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 1843
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376c50bbf359945d0800000000000000
+      internalID: -3077764769377827213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_6
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1846
+        width: 8
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df45aa03568fa32b0800000000000000
+      internalID: -5603893672817306371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_7
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 1103
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e636606b0a10dfe0800000000000000
+      internalID: -1166403667324684568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_8
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 1103
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef687a483010f1d0800000000000000
+      internalID: -3319135091418435615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_9
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 1082
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca3d921543820210800000000000000
+      internalID: 1297743975324400330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_10
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1012
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798a85fa821a15210800000000000000
+      internalID: 1320013361908852887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_11
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 1016
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e77ba4180b945e0800000000000000
+      internalID: -1924813296373367189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_12
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 995
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90fe451aee257a20800000000000000
+      internalID: 3059403104782839965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_13
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 988
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3837307659a836170800000000000000
+      internalID: 8170526523263251331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_14
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 993
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0cb8889d6c1645d0800000000000000
+      internalID: -3078742038225044466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_15
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 985
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab0ee6e2356d5af0800000000000000
+      internalID: -406057122096346201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_16
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 975
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64892903a2b51480800000000000000
+      internalID: -8929034272889011093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_17
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 983
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fff51ec421f0f20800000000000000
+      internalID: 3390949165841252110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_18
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 949
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d158544b2b97c70800000000000000
+      internalID: 8969396620215262486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_19
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 965
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0f160ae8c58fb90800000000000000
+      internalID: -7207909435960594200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_20
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 950
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99d280138cbe8850800000000000000
+      internalID: 6381244993134320026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_21
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 952
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e3cad3f22fc27b0800000000000000
+      internalID: -5247553181081387440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_22
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 942
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8775016c9c3d40dd0800000000000000
+      internalID: -2520657027855788168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_23
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 935
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d52ceeb90e579d0800000000000000
+      internalID: -2777066634873774848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_24
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 920
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f657b3300bfeb1240800000000000000
+      internalID: 4763664570121942383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_25
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 901
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471fd321d7a034770800000000000000
+      internalID: 8593724046246277492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_26
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 923
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aadcd101db4d1f20800000000000000
+      internalID: 3394953055158721191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_27
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 915
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41cec4f00b577ea0800000000000000
+      internalID: -5875127129216204468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_28
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 908
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe38634f60e1e950800000000000000
+      internalID: 6476704507612380858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_29
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 907
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae655c7f42f90140800000000000000
+      internalID: 4686543310458023584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_30
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 900
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295447b3c27b431b0800000000000000
+      internalID: -5677711829603433070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_31
+      rect:
+        serializedVersion: 2
+        x: 1972
+        y: 899
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6adb893fd47429c20800000000000000
+      internalID: 3211707884393512358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_32
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 905
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17ac1ea2d918a330800000000000000
+      internalID: 3722253484676654878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_33
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 889
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b803b3f4d76bc6350800000000000000
+      internalID: 6011380251949215883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_34
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 893
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485c6f618d56177f0800000000000000
+      internalID: -616599695200434812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_35
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 877
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353f40ff098b55c70800000000000000
+      internalID: 8959269966616785747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_36
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 859
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927900308f6015a80800000000000000
+      internalID: -8479988961089906903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_37
+      rect:
+        serializedVersion: 2
+        x: 1970
+        y: 858
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820b55d886b4c7d30800000000000000
+      internalID: 4430499045845610536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_38
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 850
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d96ca6c40f2a110800000000000000
+      internalID: 1270842255871483175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_39
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 845
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f1eb71b95d964f0800000000000000
+      internalID: -834901393805533401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_40
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 799
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8183888c9f3d20b0800000000000000
+      internalID: -5751871207544487541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_41
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 202
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c75e2ed47d507060800000000000000
+      internalID: 6949156981557843912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lighteffect2_42
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 200
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48757da3b4137a10800000000000000
+      internalID: 1905889829249710155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dc32247f8572ce94d951241596831a03
+    internalID: -2057269495
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lighteffect2_0: 3050060632034072006
+      lighteffect2_1: -997576851173546583
+      lighteffect2_10: 1320013361908852887
+      lighteffect2_11: -1924813296373367189
+      lighteffect2_12: 3059403104782839965
+      lighteffect2_13: 8170526523263251331
+      lighteffect2_14: -3078742038225044466
+      lighteffect2_15: -406057122096346201
+      lighteffect2_16: -8929034272889011093
+      lighteffect2_17: 3390949165841252110
+      lighteffect2_18: 8969396620215262486
+      lighteffect2_19: -7207909435960594200
+      lighteffect2_2: -461443087502498787
+      lighteffect2_20: 6381244993134320026
+      lighteffect2_21: -5247553181081387440
+      lighteffect2_22: -2520657027855788168
+      lighteffect2_23: -2777066634873774848
+      lighteffect2_24: 4763664570121942383
+      lighteffect2_25: 8593724046246277492
+      lighteffect2_26: 3394953055158721191
+      lighteffect2_27: -5875127129216204468
+      lighteffect2_28: 6476704507612380858
+      lighteffect2_29: 4686543310458023584
+      lighteffect2_3: 5691875608730742976
+      lighteffect2_30: -5677711829603433070
+      lighteffect2_31: 3211707884393512358
+      lighteffect2_32: 3722253484676654878
+      lighteffect2_33: 6011380251949215883
+      lighteffect2_34: -616599695200434812
+      lighteffect2_35: 8959269966616785747
+      lighteffect2_36: -8479988961089906903
+      lighteffect2_37: 4430499045845610536
+      lighteffect2_38: 1270842255871483175
+      lighteffect2_39: -834901393805533401
+      lighteffect2_4: 6481276042085521584
+      lighteffect2_40: -5751871207544487541
+      lighteffect2_41: 6949156981557843912
+      lighteffect2_42: 1905889829249710155
+      lighteffect2_5: -3077764769377827213
+      lighteffect2_6: -5603893672817306371
+      lighteffect2_7: -1166403667324684568
+      lighteffect2_8: -3319135091418435615
+      lighteffect2_9: 1297743975324400330
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

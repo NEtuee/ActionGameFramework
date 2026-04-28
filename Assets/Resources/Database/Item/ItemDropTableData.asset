@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30c9101fbb6c7e64f8e4d85e7a58eea0, type: 3}
+  m_Name: ItemDropTableData
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.ItemDropTableData
+  _dropTables:
+  - _key: TestDropTable
+    _keyHash: 1358440033
+    _groups:
+    - _name: 
+      _mode: 0
+      _groupChance:
+        _value: 10000000
+      _pickCount: 5
+      _allowDuplicatePicks: 0
+      _entries:
+      - _itemKey: TestItem
+        _itemKeyHash: 4160060143
+        _chance:
+          _value: 10000000
+        _weight:
+          _value: 0
+        _minCount: 1
+        _maxCount: 1
+      - _itemKey: TestItem1
+        _itemKeyHash: 2040086688
+        _chance:
+          _value: 10000000
+        _weight:
+          _value: 0
+        _minCount: 1
+        _maxCount: 1
+      - _itemKey: TestItem2
+        _itemKeyHash: 2040086685
+        _chance:
+          _value: 10000000
+        _weight:
+          _value: 0
+        _minCount: 1
+        _maxCount: 1
+      - _itemKey: TestItem3
+        _itemKeyHash: 2040086686
+        _chance:
+          _value: 10000000
+        _weight:
+          _value: 0
+        _minCount: 1
+        _maxCount: 1
+      - _itemKey: TestItem4
+        _itemKeyHash: 2040086683
+        _chance:
+          _value: 10000000
+        _weight:
+          _value: 0
+        _minCount: 1
+        _maxCount: 1

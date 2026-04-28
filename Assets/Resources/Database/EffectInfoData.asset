@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 477cc3733e9204b40b4d72fbd2ea7ced, type: 3}
+  m_Name: EffectInfoData
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.EffectInfoData
+  _effectInfos:
+  - _key: FallingDust
+    _keyHash: 4288511477
+    _effectType: 0
+    _prefab: {fileID: 4544357123021242145, guid: a9f9f482672f07e4a95b8b0b66397f47, type: 3}
+    _prewarmCount: 3
+    _spriteSheetPack: {fileID: 0}
+    _animationName: 
+    _duration: 0
+    _sortingOrder: 10
+  - _key: FallingImpact
+    _keyHash: 2379579205
+    _effectType: 0
+    _prefab: {fileID: 7419480617812019122, guid: 6ca303e36b680c14ebdc2844105b3da7, type: 3}
+    _prewarmCount: 3
+    _spriteSheetPack: {fileID: 0}
+    _animationName: 
+    _duration: 0
+    _sortingOrder: 10
+  - _key: Attack1
+    _keyHash: 1665217513
+    _effectType: 1
+    _prefab: {fileID: 7419480617812019122, guid: 6ca303e36b680c14ebdc2844105b3da7, type: 3}
+    _prewarmCount: 3
+    _spriteSheetPack: {fileID: 11400000, guid: 003e75b41cf113d43a032e7005369d7f, type: 2}
+    _animationName: attack1
+    _duration: 0
+    _sortingOrder: 10
+  - _key: Attack2
+    _keyHash: 1665217512
+    _effectType: 1
+    _prefab: {fileID: 7419480617812019122, guid: 6ca303e36b680c14ebdc2844105b3da7, type: 3}
+    _prewarmCount: 3
+    _spriteSheetPack: {fileID: 11400000, guid: 003e75b41cf113d43a032e7005369d7f, type: 2}
+    _animationName: attack2
+    _duration: 0
+    _sortingOrder: 10
+  - _key: Attack3
+    _keyHash: 1665217511
+    _effectType: 1
+    _prefab: {fileID: 7419480617812019122, guid: 6ca303e36b680c14ebdc2844105b3da7, type: 3}
+    _prewarmCount: 3
+    _spriteSheetPack: {fileID: 11400000, guid: 003e75b41cf113d43a032e7005369d7f, type: 2}
+    _animationName: attack3
+    _duration: 0
+    _sortingOrder: 10
+  - _key: AttackHit1
+    _keyHash: 783258622
+    _effectType: 1
+    _prefab: {fileID: 7419480617812019122, guid: 6ca303e36b680c14ebdc2844105b3da7, type: 3}
+    _prewarmCount: 3
+    _spriteSheetPack: {fileID: 11400000, guid: 003e75b41cf113d43a032e7005369d7f, type: 2}
+    _animationName: attackhit1
+    _duration: 0
+    _sortingOrder: 10
+  - _key: AttackHit2
+    _keyHash: 379974095
+    _effectType: 1
+    _prefab: {fileID: 7419480617812019122, guid: 6ca303e36b680c14ebdc2844105b3da7, type: 3}
+    _prewarmCount: 3
+    _spriteSheetPack: {fileID: 11400000, guid: 003e75b41cf113d43a032e7005369d7f, type: 2}
+    _animationName: attackhit2
+    _duration: 0
+    _sortingOrder: 10
+  - _key: AttackHit3
+    _keyHash: 1946058036
+    _effectType: 1
+    _prefab: {fileID: 7419480617812019122, guid: 6ca303e36b680c14ebdc2844105b3da7, type: 3}
+    _prewarmCount: 3
+    _spriteSheetPack: {fileID: 11400000, guid: 003e75b41cf113d43a032e7005369d7f, type: 2}
+    _animationName: attackhit3
+    _duration: 0
+    _sortingOrder: 10

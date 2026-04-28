@@ -1,0 +1,25 @@
+<AILogicData Name="HitLogic" DefaultState="Hit">
+    <Hit UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="OnHit"/>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+        </EnterState>
+
+        <ExitState>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+        </ExitState>
+
+        <Frame>
+            <Branch Condition="OnHit" Execute="Hit"/>
+            <Branch Condition="ActionEnd" Execute="Terminate"/>
+        </Frame>
+    </Hit>
+
+    <Terminate UpdateInterval="1" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+            <GameEvent Type="TerminateLogic"/>
+        </EnterState>
+    </Terminate>
+
+</AILogicData> 

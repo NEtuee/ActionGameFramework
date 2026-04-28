@@ -1,0 +1,2760 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b50ef9467dea07c428f28187b08343e4, type: 3}
+  m_Name: AlmasAction
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.ActionData
+  _name: MaskSword
+  _spriteSheetPack: {fileID: 11400000, guid: 8a4841ec470fa2e4f893f800f826553e, type: 2}
+  _actionStates:
+  - _name: Idle
+    _nameHash: 435573780
+    _animationNames:
+    - Idle
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 3
+    _branchIndices: 00000000
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149456
+  - _name: Move
+    _nameHash: 583642729
+    _animationNames:
+    - Move
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 01000000
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149457
+  - _name: Turn
+    _nameHash: 4045190233
+    _animationNames:
+    - Idle
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149458
+  - _name: Dodge
+    _nameHash: 3152471137
+    _animationNames:
+    - Dodge
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0.5
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 4
+    _branchIndices: 
+    _gameEvents:
+    - _gameEventData:
+        rid: 895908010578149459
+      _eventTriggerFrame: 0
+      _eventEndFrame: 0
+      _useTriggerTime: 1
+    _movementInput:
+      rid: 895908010578149460
+  - _name: DodgeAttackReady
+    _nameHash: 168512404
+    _animationNames:
+    - Dodge
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 1
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 1
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 02000000
+    _gameEvents:
+    - _gameEventData:
+        rid: 895908010578149461
+      _eventTriggerFrame: 0
+      _eventEndFrame: 0
+      _useTriggerTime: 1
+    _movementInput:
+      rid: 895908010578149462
+  - _name: DodgeAttackJump
+    _nameHash: 2288697543
+    _animationNames:
+    - JumpReady
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0.3
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 1
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 03000000
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149463
+  - _name: DodgeAttack
+    _nameHash: 3871948133
+    _animationNames:
+    - DodgeAttack
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0.5
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 1
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 040000000500000003000000
+    _gameEvents:
+    - _gameEventData:
+        rid: 895908010578149464
+      _eventTriggerFrame: 0
+      _eventEndFrame: 999
+      _useTriggerTime: 1
+    _movementInput:
+      rid: 895908010578149465
+  - _name: AttackReady
+    _nameHash: 3452218747
+    _animationNames:
+    - AttackReady
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0.5
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 1
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 06000000
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149466
+  - _name: Attack
+    _nameHash: 2510988666
+    _animationNames:
+    - Attack
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 1
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 
+    _gameEvents:
+    - _gameEventData:
+        rid: 895908010578149467
+      _eventTriggerFrame: 0
+      _eventEndFrame: 0
+      _useTriggerTime: 0
+    _movementInput:
+      rid: 895908010578149468
+  - _name: JumpReady
+    _nameHash: 1665199853
+    _animationNames:
+    - JumpReady
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0.5
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149469
+  - _name: JumpAttackReady
+    _nameHash: 129508377
+    _animationNames:
+    - JumpReady
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0.3
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 1
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 07000000
+    _gameEvents:
+    - _gameEventData:
+        rid: 895908010578149470
+      _eventTriggerFrame: 0.3
+      _eventEndFrame: 0
+      _useTriggerTime: 1
+    _movementInput:
+      rid: 895908010578149471
+  - _name: JumpAttackAir
+    _nameHash: 2660909818
+    _animationNames:
+    - JumpAttackReady
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0.5
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 1
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 0800000007000000
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149472
+  - _name: JumpAttack
+    _nameHash: 1227723818
+    _animationNames:
+    - JumpAttack
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0.5
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 
+    _gameEvents:
+    - _gameEventData:
+        rid: 895908010578149473
+      _eventTriggerFrame: 0
+      _eventEndFrame: 0
+      _useTriggerTime: 0
+    _movementInput:
+      rid: 895908010578149474
+  - _name: JumpAttackHeavyReady
+    _nameHash: 754743528
+    _animationNames:
+    - JumpReady
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0.3
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 1
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 09000000
+    _gameEvents:
+    - _gameEventData:
+        rid: 895908010578149475
+      _eventTriggerFrame: 0.3
+      _eventEndFrame: 0
+      _useTriggerTime: 1
+    _movementInput:
+      rid: 895908010578149476
+  - _name: JumpAttackHeavyAir
+    _nameHash: 2014779651
+    _animationNames:
+    - JumpAttackHeavyReady
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0.5
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 1
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 0a00000009000000
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149477
+  - _name: JumpAttackHeavy
+    _nameHash: 2004788197
+    _animationNames:
+    - JumpAttackHeavy
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0.5
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 1
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 0b000000
+    _gameEvents:
+    - _gameEventData:
+        rid: 895908010578149478
+      _eventTriggerFrame: 0
+      _eventEndFrame: 0
+      _useTriggerTime: 0
+    _movementInput:
+      rid: 895908010578149479
+  - _name: RangeAttackReady
+    _nameHash: 1436307582
+    _animationNames:
+    - RangeAttackReady
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 1.2
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 1
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 0c000000
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149480
+  - _name: RangeAttack
+    _nameHash: 2914147243
+    _animationNames:
+    - RangeAttack
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 1
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 
+    _gameEvents:
+    - _gameEventData:
+        rid: 895908010578149481
+      _eventTriggerFrame: 0
+      _eventEndFrame: 0
+      _useTriggerTime: 0
+    _movementInput:
+      rid: 895908010578149482
+  - _name: OnHit
+    _nameHash: 235379424
+    _animationNames:
+    - Idle
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0.5
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 0d000000
+    _gameEvents:
+    - _gameEventData:
+        rid: 895908010578149483
+      _eventTriggerFrame: 0
+      _eventEndFrame: 0
+      _useTriggerTime: 0
+    _movementInput:
+      rid: 895908010578149484
+  - _name: Dead
+    _nameHash: 3305619476
+    _animationNames:
+    - Dead
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 0e000000
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149485
+  - _name: Dead_ing
+    _nameHash: 1706222051
+    _animationNames:
+    - Dead_Ing
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 0e000000
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149486
+  - _name: AIMove
+    _nameHash: 2919250589
+    _animationNames:
+    - Move
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 0
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 0
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 0
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 0f000000
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149487
+  - _name: AIJumpStart
+    _nameHash: 1962235952
+    _animationNames:
+    - Move
+    _animations:
+    - _frameTags: []
+      _animationSpeeds: []
+      _moveSpeeds: []
+    _actionTime: 1
+    _animationSpeed: 1
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _isActionSelection: 0
+    _actionFlow: 0
+    _ignoreCollision: 1
+    _ignoreCharacterCollision: 0
+    _ignoreCeil: 1
+    _freezePosition: 0
+    _cooltime: 0
+    _movementType: 1
+    _directionType: 5
+    _flipType: 2
+    _branchIndices: 10000000
+    _gameEvents: []
+    _movementInput:
+      rid: 895908010578149488
+  _defaultStateIndex: 0
+  _branches:
+  - _branchName: Idle
+    _branchNameHash: 435573780
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: 2547822639844950610
+  - _branchName: Move
+    _branchNameHash: 583642729
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: -2
+  - _branchName: DodgeAttackJump
+    _branchNameHash: 2288697543
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 11
+        _conditionInput:
+          rid: -2
+  - _branchName: DodgeAttack
+    _branchNameHash: 3871948133
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: -2
+  - _branchName: Dodge
+    _branchNameHash: 3152471137
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 24
+        _conditionInput:
+          rid: -2
+      - _conditionType: 57
+        _conditionInput:
+          rid: -2
+  - _branchName: Idle
+    _branchNameHash: 435573780
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 15
+        _conditionInput:
+          rid: 895908010578149489
+  - _branchName: Attack
+    _branchNameHash: 2510988666
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: -2
+  - _branchName: JumpAttackAir
+    _branchNameHash: 2660909818
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: -2
+  - _branchName: JumpAttack
+    _branchNameHash: 1227723818
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 11
+        _conditionInput:
+          rid: -2
+  - _branchName: JumpAttackHeavyAir
+    _branchNameHash: 2014779651
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: -2
+  - _branchName: JumpAttackHeavy
+    _branchNameHash: 2004788197
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 11
+        _conditionInput:
+          rid: -2
+  - _branchName: Dodge
+    _branchNameHash: 3152471137
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: -2
+  - _branchName: RangeAttack
+    _branchNameHash: 2914147243
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: -2
+  - _branchName: OnHit
+    _branchNameHash: 235379424
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: -2
+  - _branchName: Dead_ing
+    _branchNameHash: 1706222051
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: -2
+  - _branchName: AIMove
+    _branchNameHash: 2919250589
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: -2
+  - _branchName: AIJumpStart
+    _branchNameHash: 1962235952
+    _keepAnimationRate: 0
+    _blendTime: 0
+    _blendFrame: 0
+    _conditionGroups:
+    - _orConditions:
+      - _conditionType: 1
+        _conditionInput:
+          rid: -2
+  _actionValues: []
+  _actionEventRegistries: []
+  _sourceXmlFile: {fileID: 4900000, guid: 47ad387b431b2ae4a9a3ec96ee27c759, type: 3}
+  _lastXmlHash: 2055986054
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 895908010578149456
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149457
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 2
+        _targetSpeedRate:
+          _mode: 0
+          _value: 7
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.2
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149458
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149459
+      type: {class: GameEventData_StartShot, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _shotTargetType: 0
+        _gimmickKeyHash: 0
+        _offset: {x: 0, y: 0}
+        _endOffset: {x: 0, y: 0}
+        _shotType: 1
+        _speed:
+          _mode: 0
+          _value: 15
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 140
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _height:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _positionType: 1
+        _useHighArc: 0
+        _maxBoundCount: 0
+    - rid: 895908010578149460
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149461
+      type: {class: GameEventData_StartShot, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _shotTargetType: 0
+        _gimmickKeyHash: 0
+        _offset: {x: 0, y: 0}
+        _endOffset: {x: 0, y: 0}
+        _shotType: 1
+        _speed:
+          _mode: 0
+          _value: 12
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 140
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _height:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _positionType: 1
+        _useHighArc: 0
+        _maxBoundCount: 0
+    - rid: 895908010578149462
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149463
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149464
+      type: {class: GameEventData_Attack, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _skillName: Damage3Attack
+        _range:
+          _x:
+            _mode: 0
+            _value: 1
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+          _y:
+            _mode: 0
+            _value: 1
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+        _offset:
+          _x:
+            _mode: 0
+            _value: 1
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+          _y:
+            _mode: 0
+            _value: 0.5
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+        _hitTerrain: 0
+        _applyBounce: 0
+    - rid: 895908010578149465
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 9
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: 6
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149466
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149467
+      type: {class: GameEventData_Attack, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _skillName: Damage3Attack
+        _range:
+          _x:
+            _mode: 0
+            _value: 1
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+          _y:
+            _mode: 0
+            _value: 1
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+        _offset:
+          _x:
+            _mode: 0
+            _value: 1
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+          _y:
+            _mode: 0
+            _value: 0.5
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+        _hitTerrain: 0
+        _applyBounce: 0
+    - rid: 895908010578149468
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149469
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149470
+      type: {class: GameEventData_StartShot, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _shotTargetType: 0
+        _gimmickKeyHash: 0
+        _offset: {x: 0, y: 0}
+        _endOffset: {x: 0.5, y: 0}
+        _shotType: 3
+        _speed:
+          _mode: 0
+          _value: 17
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 45
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _height:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _positionType: 2
+        _useHighArc: 0
+        _maxBoundCount: 0
+    - rid: 895908010578149471
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149472
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149473
+      type: {class: GameEventData_Attack, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _skillName: Damage3Attack
+        _range:
+          _x:
+            _mode: 0
+            _value: 1
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+          _y:
+            _mode: 0
+            _value: 1
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+        _offset:
+          _x:
+            _mode: 0
+            _value: 1
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+          _y:
+            _mode: 0
+            _value: 0.5
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+        _hitTerrain: 0
+        _applyBounce: 0
+    - rid: 895908010578149474
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149475
+      type: {class: GameEventData_StartShot, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _shotTargetType: 0
+        _gimmickKeyHash: 0
+        _offset: {x: 0, y: 0}
+        _endOffset: {x: 0.5, y: 0}
+        _shotType: 3
+        _speed:
+          _mode: 0
+          _value: 20
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 45
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _height:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _positionType: 2
+        _useHighArc: 1
+        _maxBoundCount: 0
+    - rid: 895908010578149476
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149477
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149478
+      type: {class: GameEventData_Attack, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _skillName: Damage3Attack
+        _range:
+          _x:
+            _mode: 0
+            _value: 2
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+          _y:
+            _mode: 0
+            _value: 1
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+        _offset:
+          _x:
+            _mode: 0
+            _value: 0
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+          _y:
+            _mode: 0
+            _value: 0.5
+            _customValueNameHash: 0
+            _randomMin: 0
+            _randomMax: 0
+        _hitTerrain: 0
+        _applyBounce: 0
+    - rid: 895908010578149479
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149480
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149481
+      type: {class: GameEventData_StartShot, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _shotTargetType: 1
+        _gimmickKeyHash: 1348528876
+        _offset: {x: 0.2, y: 1}
+        _endOffset: {x: 0, y: 0}
+        _shotType: 3
+        _speed:
+          _mode: 0
+          _value: 25
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _angle:
+          _mode: 0
+          _value: 45
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _height:
+          _mode: 0
+          _value: 5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _positionType: 1
+        _useHighArc: 0
+        _maxBoundCount: 0
+    - rid: 895908010578149482
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149483
+      type: {class: GameEventData_Jump, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _jumpHeight:
+          _mode: 0
+          _value: 0.2
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149484
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149485
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149486
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 0
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149487
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 2
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 7
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0.2
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149488
+      type: {class: FrameMovementInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _moveInputType: 0
+        _mode: 2
+        _accEasingType: 0
+        _targetSpeedRate:
+          _mode: 0
+          _value: 18
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accTime:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _accSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _friction:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _startSpeed:
+          _mode: 0
+          _value: -1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ySpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yStartSpeed:
+          _mode: 0
+          _value: 3.4028235e+38
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _yAccSpeed:
+          _mode: 0
+          _value: 0
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _ignoreGravity: 0
+        _graphCenterOffset: {x: 0, y: 0}
+        _graphScale:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+        _graphLookAheadDistance:
+          _mode: 0
+          _value: 0.5
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 895908010578149489
+      type: {class: ActorConditionFloatCompareInput, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 2
+        _compareValue:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0
+    - rid: 2547822639844950610
+      type: {class: ActorConditionFloatCompareInput, ns: ProjectLT, asm: Assembly-CSharp}
+      data:
+        _isNot: 0
+        _compareType: 2
+        _compareValue:
+          _mode: 0
+          _value: 1
+          _customValueNameHash: 0
+          _randomMin: 0
+          _randomMax: 0

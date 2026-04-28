@@ -1,0 +1,146 @@
+<CustomValue>
+    <Value Name="RangeAttackDistance" Default="11"/>
+    <Value Name="ApproachAttackDistance" Default="8"/>
+    <Value Name="MiddleAttackDistance" Default="3.5"/>
+    <Value Name="MeleeAttackDistance" Default="2"/>
+</CustomValue>
+
+<AILogicData Name="AlmasLogic" DefaultState="Judge">
+    <Judge UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+        </EnterState>
+
+        <Update>
+            <Branch Condition="!HasTarget" Execute="Terminate"/>
+            <Branch Condition="TargetDistanceHorizontal() <= MeleeAttackDistance" Execute="MeleeAttackJudge"/>
+
+            <Branch Condition="Random()>50" Execute="Judge"/>
+
+            <Branch Condition="TargetDistanceHorizontal() <= MiddleAttackDistance" Execute="MiddleAttackJudge"/>
+            <Branch Condition="TargetDistanceHorizontal() <= ApproachAttackDistance" Execute="ApproachAttackJudge"/>
+            <Branch Condition="TargetDistanceHorizontal() <= RangeAttackDistance" Execute="RangeAttackJudge"/>
+            <Branch Execute="Terminate"/>
+        </Update>
+    </Judge>
+
+    <RangeAttackJudge UpdateInterval="0.5" TargetSearchMode="Never">
+        <Frame>
+            <Branch Condition="Random()>70" Execute="ApproachAttackRun"/>
+            <Branch Execute="RangeAttack"/>
+        </Frame>
+    </RangeAttackJudge>
+
+    <RangeAttack UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+            <GameEvent Type="SetAction" ActionName="RangeAttackReady"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="ActionEnd" Execute="Judge"/>
+        </Frame>
+    </RangeAttack>
+
+    <ApproachAttackRun UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+            <GameEvent Type="SetAction" ActionName="DodgeAttack"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="ActionEnd" Execute="Judge"/>
+        </Frame>
+    </ApproachAttackRun>
+
+    <ApproachAttackJudge UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+            <GameEvent Type="SetAction" ActionName="JumpReady"/>
+            
+            <Branch Condition="Random()>30" Execute="ApproachAttack1"/>
+            <Branch Execute="ApproachAttack2"/>
+        </EnterState>
+    </ApproachAttackJudge>
+
+    <ApproachAttack1 UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+            <GameEvent Type="CacheTargetPosition"/>
+            <GameEvent Type="SetAction" ActionName="JumpAttackReady"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="ActionEnd" Execute="Judge"/>
+        </Frame>
+    </ApproachAttack1>
+
+    <ApproachAttack2 UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+            <GameEvent Type="CacheTargetPosition"/>
+            <GameEvent Type="SetAction" ActionName="JumpAttackHeavyReady"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="ActionEnd" Execute="Judge"/>
+        </Frame>
+    </ApproachAttack2>
+
+    <MiddleAttackJudge UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+            <Branch Execute="Attack2"/>
+        </EnterState>
+    </MiddleAttackJudge>
+
+    <MeleeAttackJudge UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+
+            <Branch Condition="Random()>50" Execute="Dodge"/>
+            <Branch Execute="Attack1"/>
+        </EnterState>
+    </MeleeAttackJudge>
+
+    <Dodge UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+            <GameEvent Type="SetAction" ActionName="Dodge"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="ActionEnd" Execute="Judge"/>
+        </Frame>
+    </Dodge>
+
+    <Attack1 UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+            <GameEvent Type="SetAction" ActionName="AttackReady"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="ActionEnd" Execute="Judge"/>
+        </Frame>
+    </Attack1>
+
+    <Attack2 UpdateInterval="0.5" TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+            <GameEvent Type="SetAction" ActionName="DodgeAttackReady"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="ActionEnd" Execute="Judge"/>
+        </Frame>
+    </Attack2>
+
+    
+    <Terminate TargetSearchMode="Never">
+        <EnterState>
+            <GameEvent Type="TerminateLogic"/>
+        </EnterState>
+    </Terminate>
+
+</AILogicData>

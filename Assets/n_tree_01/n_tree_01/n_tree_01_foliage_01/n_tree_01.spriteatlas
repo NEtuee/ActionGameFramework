@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: n_tree_01
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 2
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 21300000, guid: 1faeb6f727fc1f04eaac692c7717d983, type: 3}
+    - {fileID: 21300000, guid: 35a20f1e4fb3c6848aea7f75e20c1730, type: 3}
+    - {fileID: 21300000, guid: 47968d71346abfa43a79df71bdf9afe5, type: 3}
+    - {fileID: 21300000, guid: 9d4d577d0ecb3984b86bb21a9c8a36e1, type: 3}
+    - {fileID: 21300000, guid: 29df16d88f44fde4695d577f88141051, type: 3}
+    - {fileID: 21300000, guid: 81dbdaff78a592742852caf1c4b5b032, type: 3}
+    - {fileID: 21300000, guid: 385caa38a11f4ea44b9c4efeef0e603a, type: 3}
+    - {fileID: 21300000, guid: 39dc48368f5e4d74c891cb3c555d00d9, type: 3}
+    - {fileID: 21300000, guid: 482a67b59fcc7e949938e5aa01d06a85, type: 3}
+    - {fileID: 21300000, guid: 86cfa59ba3abbef4e985a218498685d5, type: 3}
+    - {fileID: 21300000, guid: 204fb08578cef0449b9e25486ecd0d69, type: 3}
+    - {fileID: 21300000, guid: 42053a51dd546d941be0742d97357641, type: 3}
+    - {fileID: 21300000, guid: 3901c62c20fce8d4aab66ac546ae8781, type: 3}
+    - {fileID: 21300000, guid: bdcb9043d5ddb43478429c76209e4f6f, type: 3}
+    - {fileID: 21300000, guid: 3875e67e232560b42bfcd3a30ba84fe0, type: 3}
+    - {fileID: 21300000, guid: fa3353caecbae6148a03aae3fa9dcd6b, type: 3}
+    - {fileID: 21300000, guid: 29feb4120f3fd1742886c6c3a45012ce, type: 3}
+    - {fileID: 21300000, guid: e1ce048b191a4af4b89e63af30767a6d, type: 3}
+    - {fileID: 21300000, guid: b52a00311625b6446824851d81ba64fe, type: 3}
+    - {fileID: 21300000, guid: 3bbefedb5dd0d62478545650958d1cb9, type: 3}
+    - {fileID: 21300000, guid: 00d03b1aba9e5bd4eb6d88b68f4a3a2c, type: 3}
+    - {fileID: 21300000, guid: 439291379f4f5744cb5872640a2c8bb2, type: 3}
+    - {fileID: 21300000, guid: 10fb8215b2d0c1247bc29db7f9b09441, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - b52a00311625b6446824851d81ba64fe: 21300000
+    - 42053a51dd546d941be0742d97357641: 21300000
+    - 47968d71346abfa43a79df71bdf9afe5: 21300000
+    - 29feb4120f3fd1742886c6c3a45012ce: 21300000
+    - bdcb9043d5ddb43478429c76209e4f6f: 21300000
+    - 10fb8215b2d0c1247bc29db7f9b09441: 21300000
+    - 204fb08578cef0449b9e25486ecd0d69: 21300000
+    - 482a67b59fcc7e949938e5aa01d06a85: 21300000
+    - 39dc48368f5e4d74c891cb3c555d00d9: 21300000
+    - 439291379f4f5744cb5872640a2c8bb2: 21300000
+    - 1faeb6f727fc1f04eaac692c7717d983: 21300000
+    - 385caa38a11f4ea44b9c4efeef0e603a: 21300000
+    - 29df16d88f44fde4695d577f88141051: 21300000
+    - 00d03b1aba9e5bd4eb6d88b68f4a3a2c: 21300000
+    - fa3353caecbae6148a03aae3fa9dcd6b: 21300000
+    - e1ce048b191a4af4b89e63af30767a6d: 21300000
+    - 86cfa59ba3abbef4e985a218498685d5: 21300000
+    - 3bbefedb5dd0d62478545650958d1cb9: 21300000
+    - 3901c62c20fce8d4aab66ac546ae8781: 21300000
+    - 9d4d577d0ecb3984b86bb21a9c8a36e1: 21300000
+    - 35a20f1e4fb3c6848aea7f75e20c1730: 21300000
+    - 3875e67e232560b42bfcd3a30ba84fe0: 21300000
+    - 81dbdaff78a592742852caf1c4b5b032: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: b52a00311625b6446824851d81ba64fe, type: 3}
+  - {fileID: 21300000, guid: 42053a51dd546d941be0742d97357641, type: 3}
+  - {fileID: 21300000, guid: 47968d71346abfa43a79df71bdf9afe5, type: 3}
+  - {fileID: 21300000, guid: 29feb4120f3fd1742886c6c3a45012ce, type: 3}
+  - {fileID: 21300000, guid: bdcb9043d5ddb43478429c76209e4f6f, type: 3}
+  - {fileID: 21300000, guid: 10fb8215b2d0c1247bc29db7f9b09441, type: 3}
+  - {fileID: 21300000, guid: 204fb08578cef0449b9e25486ecd0d69, type: 3}
+  - {fileID: 21300000, guid: 482a67b59fcc7e949938e5aa01d06a85, type: 3}
+  - {fileID: 21300000, guid: 39dc48368f5e4d74c891cb3c555d00d9, type: 3}
+  - {fileID: 21300000, guid: 439291379f4f5744cb5872640a2c8bb2, type: 3}
+  - {fileID: 21300000, guid: 1faeb6f727fc1f04eaac692c7717d983, type: 3}
+  - {fileID: 21300000, guid: 385caa38a11f4ea44b9c4efeef0e603a, type: 3}
+  - {fileID: 21300000, guid: 29df16d88f44fde4695d577f88141051, type: 3}
+  - {fileID: 21300000, guid: 00d03b1aba9e5bd4eb6d88b68f4a3a2c, type: 3}
+  - {fileID: 21300000, guid: fa3353caecbae6148a03aae3fa9dcd6b, type: 3}
+  - {fileID: 21300000, guid: e1ce048b191a4af4b89e63af30767a6d, type: 3}
+  - {fileID: 21300000, guid: 86cfa59ba3abbef4e985a218498685d5, type: 3}
+  - {fileID: 21300000, guid: 3bbefedb5dd0d62478545650958d1cb9, type: 3}
+  - {fileID: 21300000, guid: 3901c62c20fce8d4aab66ac546ae8781, type: 3}
+  - {fileID: 21300000, guid: 9d4d577d0ecb3984b86bb21a9c8a36e1, type: 3}
+  - {fileID: 21300000, guid: 35a20f1e4fb3c6848aea7f75e20c1730, type: 3}
+  - {fileID: 21300000, guid: 3875e67e232560b42bfcd3a30ba84fe0, type: 3}
+  - {fileID: 21300000, guid: 81dbdaff78a592742852caf1c4b5b032, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - n_tree_01_foliage_19
+  - n_tree_01_foliage_12
+  - n_tree_01_foliage_03
+  - n_tree_01_foliage_17
+  - n_tree_01_foliage_14
+  - n_tree_01_foliage_23
+  - n_tree_01_foliage_11
+  - n_tree_01_foliage_09
+  - n_tree_01_foliage_08
+  - n_tree_01_foliage_22
+  - n_tree_01_foliage_01
+  - n_tree_01_foliage_07
+  - n_tree_01_foliage_05
+  - n_tree_01_foliage_21
+  - n_tree_01_foliage_16
+  - n_tree_01_foliage_18
+  - n_tree_01_foliage_10
+  - n_tree_01_foliage_20
+  - n_tree_01_foliage_13
+  - n_tree_01_foliage_04
+  - n_tree_01_foliage_02
+  - n_tree_01_foliage_15
+  - n_tree_01_foliage_06
+  m_RenderDataMap: {}
+  m_Tag: n_tree_01
+  m_IsVariant: 0

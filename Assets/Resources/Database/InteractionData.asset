@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c965001e88c8d174cab7899c48d52a31, type: 3}
+  m_Name: InteractionData
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.InteractionData
+  _interactionInfos:
+  - _nameString: DefaultInteraction
+    _matchingType: 0
+    _interactionType: 0
+    _conditions: 
+    _eventKeyString: Interaction
+    _buttonString: Interaction
+    _interactionRange: 3
+    _nameHash: 379955893
+    _eventKeyHash: 4132564786
+  - _nameString: ManualInteraction
+    _matchingType: 0
+    _interactionType: 1
+    _conditions: 
+    _eventKeyString: Interaction
+    _buttonString: 
+    _interactionRange: 3
+    _nameHash: 415741256
+    _eventKeyHash: 4132564786
+  - _nameString: GrabObject
+    _matchingType: 0
+    _interactionType: 0
+    _conditions: 
+    _eventKeyString: GrabInteraction
+    _buttonString: Interaction
+    _interactionRange: 3
+    _nameHash: 3159111459
+    _eventKeyHash: 2727952604
+  - _nameString: PickUpItem
+    _matchingType: 0
+    _interactionType: 0
+    _conditions: 01000000
+    _eventKeyString: PickUpItem
+    _buttonString: PickUp
+    _interactionRange: 3
+    _nameHash: 993733653
+    _eventKeyHash: 993733653
+  - _nameString: TalkInteraction
+    _matchingType: 0
+    _interactionType: 0
+    _conditions: 
+    _eventKeyString: Talk
+    _buttonString: Interaction
+    _interactionRange: 2
+    _nameHash: 2864162284
+    _eventKeyHash: 1947955720

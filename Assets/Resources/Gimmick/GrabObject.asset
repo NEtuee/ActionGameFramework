@@ -1,0 +1,243 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa3a8c88c48c78d4d82541817ba8e4cd, type: 3}
+  m_Name: GrabObject
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.GimmickData
+  _name: Item
+  _tags: 23374cbc
+  _states:
+  - _name: GimmickOn
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 0
+    _directionType: 9
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 0
+    _branches: []
+    _gimmickEvents:
+    - _eventNameHash: 340397673
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData:
+      - rid: 895908010578150008
+      - rid: 895908010578150009
+      _branches: []
+    - _eventNameHash: 734617889
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData:
+      - rid: 895908010578150010
+      _branches: []
+    - _eventNameHash: 3537665614
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData: []
+      _branches:
+      - _branchName: Item
+        _branchNameHash: 2337943445
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups: []
+    _movementInput:
+      rid: -2
+  - _name: Item
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 0
+    _directionType: 0
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 0
+    _branches: []
+    _gimmickEvents:
+    - _eventNameHash: 340397673
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData:
+      - rid: 895908010578150011
+      - rid: 895908010578150012
+      _branches: []
+    - _eventNameHash: 4291119049
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData: []
+      _branches:
+      - _branchName: GimmickOn
+        _branchNameHash: 2328930084
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups: []
+    _movementInput:
+      rid: -2
+  - _name: Grab
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 0
+    _directionType: 0
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 1
+    _branches: []
+    _gimmickEvents:
+    - _eventNameHash: 3413871708
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData: []
+      _branches:
+      - _branchName: Item
+        _branchNameHash: 2337943445
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups: []
+    - _eventNameHash: 340397673
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData:
+      - rid: 895908010578150013
+      - rid: 895908010578150014
+      _branches: []
+    - _eventNameHash: 4291119049
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData: []
+      _branches:
+      - _branchName: GimmickOn
+        _branchNameHash: 2328930084
+        _keepAnimationRate: 0
+        _blendTime: 0
+        _blendFrame: 0
+        _conditionGroups: []
+    _movementInput:
+      rid: -2
+  - _name: Destroy
+    _timer: 0
+    _directionOffsetAngle: 0
+    _directionUpdateOnce: 0
+    _flipTypeUpdateOnce: 0
+    _movementType: 0
+    _directionType: 0
+    _flipType: 1
+    _rotationType: 0
+    _ignoreCollision: 0
+    _branches: []
+    _gimmickEvents:
+    - _eventNameHash: 340397673
+      _eventKeyHash: 0
+      _conditionalGroups: []
+      _gameEventData:
+      - rid: 895908010578150015
+      _branches: []
+    _movementInput:
+      rid: -2
+  _gimmickEvents:
+  - _eventNameHash: 3165109386
+    _eventKeyHash: 0
+    _conditionalGroups: []
+    _gameEventData: []
+    _branches:
+    - _branchName: Grab
+      _branchNameHash: 2895945036
+      _keepAnimationRate: 0
+      _blendTime: 0
+      _blendFrame: 0
+      _conditionGroups: []
+  - _eventNameHash: 993733653
+    _eventKeyHash: 0
+    _conditionalGroups: []
+    _gameEventData:
+    - rid: 895908010578150016
+    _branches:
+    - _branchName: Destroy
+      _branchNameHash: 4071922080
+      _keepAnimationRate: 0
+      _blendTime: 0
+      _blendFrame: 0
+      _conditionGroups: []
+  _branches: []
+  _defaultStateIndex: 1
+  _customValues: []
+  _sourceXmlFile: {fileID: 4900000, guid: e60cdcc710ffa454f879f1831209106e, type: 3}
+  _lastXmlHash: 3047395121
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 895908010578150008
+      type: {class: GameEventData_ChangeBodyMotionType, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _bodyType: 1
+    - rid: 895908010578150009
+      type: {class: GameEventData_SetActiveTrigger, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _triggerKeyHash: 0
+        _active: 1
+    - rid: 895908010578150010
+      type: {class: GameEventData_AttackTarget, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _skillName: Damage3Attack
+        _range: {x: 0.1, y: 0.1}
+        _offset: {x: 0, y: 0}
+        _positionType: 4
+    - rid: 895908010578150011
+      type: {class: GameEventData_ChangeBodyMotionType, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _bodyType: 0
+    - rid: 895908010578150012
+      type: {class: GameEventData_SetActiveTrigger, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _triggerKeyHash: 0
+        _active: 0
+    - rid: 895908010578150013
+      type: {class: GameEventData_ChangeBodyMotionType, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _bodyType: 1
+    - rid: 895908010578150014
+      type: {class: GameEventData_SetActiveTrigger, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+        _triggerKeyHash: 0
+        _active: 0
+    - rid: 895908010578150015
+      type: {class: GameEventData_ReleaseActor, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 0
+        _eventPriorityBacking: 0
+    - rid: 895908010578150016
+      type: {class: GameEventData_AddExecutorItemToInventory, ns: GameFramework, asm: Assembly-CSharp}
+      data:
+        _targetTypeBacking: 1
+        _eventPriorityBacking: 0
+        _count: 1

@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement style="flex-grow: 1;">
+        <ui:VisualElement focusable="true" style="flex-grow: 1; flex-direction: row;">
+            <ui:Toggle label="Toggle" style="width: 180px;" />
+            <ui:Label text="Label" style="height: 21px;" />
+        </ui:VisualElement>
+        <ui:ScrollView style="height: 419px;" />
+    </ui:VisualElement>
+</ui:UXML>

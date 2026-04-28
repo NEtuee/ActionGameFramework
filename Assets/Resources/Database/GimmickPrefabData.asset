@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b354fa42909e5fc42aa7619284051eda, type: 3}
+  m_Name: GimmickPrefabData
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.GimmickPrefabData
+  _entries:
+  - _prefab: {fileID: 8401581936133444856, guid: cbfa69700c5037b4bbc1404f457e7d07, type: 3}
+  - _prefab: {fileID: 655743694300662031, guid: f95354a1519ee754795a2c71e5b26043, type: 3}
+  - _prefab: {fileID: 3209054125851020909, guid: 6b0068495d133f4419a7ca4d86285cf0, type: 3}
+  - _prefab: {fileID: 8409959593928800615, guid: f9f63fcc1e9aa2a4eb0dd6e32c5b8f8b, type: 3}
+  - _prefab: {fileID: 5567447068839371403, guid: e402ae8cb5f229d46a9ba3b30859be8c, type: 3}

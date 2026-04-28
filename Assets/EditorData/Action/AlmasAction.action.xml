@@ -1,0 +1,194 @@
+<CustomValue> 
+</CustomValue>
+
+<ActionData Name="MaskSword" DefaultState="Idle">
+    <Idle MovementType="FrameMove" DirectionType="Keep" FlipType="Target">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </Idle>
+
+    <Move MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput AccEasingType="OutQuad" TargetSpeedRate="7" AccTime="0.2"/>
+        <Animation Name="Move">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Move"/>
+    </Move>
+
+    <Turn MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+        </Animation>
+    </Turn>
+
+    <Dodge ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Keep">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Dodge">
+            <GameEvent Type="StartShot" StartTime="0" ShotTargetType="Self" ShotType="AngleSpeed" Angle="140" Speed="15"/>
+        </Animation>
+    </Dodge>
+
+    <DodgeAttackReady ActionTime="1" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" ActionFlow="True">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Dodge">
+            <GameEvent Type="StartShot" StartTime="0" ShotTargetType="Self" ShotType="AngleSpeed" Angle="140" Speed="12"/>
+        </Animation>
+
+        <Branch Condition="OnGround" Execute="DodgeAttackJump"/>
+    </DodgeAttackReady>
+
+    <DodgeAttackJump ActionTime="0.3" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" ActionFlow="True">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="JumpReady">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="DodgeAttack"/>
+    </DodgeAttackJump>
+
+    <DodgeAttack ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" ActionFlow="True">
+        <MovementInput TargetSpeedRate="9" StartSpeed="6" AccTime="0.1"/>
+        <Animation Name="DodgeAttack">
+            <GameEvent Type="Attack" StartTime="0" EndTime="999" SkillName="Damage3Attack" Range="(1,1)" Offset="(1.0,0.5)"/>
+        </Animation>
+
+        <Branch Condition="OnAttackSuccess || OnAttackBlocked" Execute="Dodge"/>
+        <Branch Condition="ActionTime()>1.0" Execute="Idle"/>
+        <Branch Condition="ActionEnd" Execute="DodgeAttack"/>
+    </DodgeAttack>
+
+    <AttackReady ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" ActionFlow="True">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="AttackReady">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Attack"/>
+    </AttackReady>
+
+    <Attack ActionTime="1" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Attack">
+            <GameEvent Type="Attack" StartFrame="0" SkillName="Damage3Attack" Range="(1,1)" Offset="(1.0,0.5)"/>
+        </Animation>
+    </Attack>
+
+    <JumpReady ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="JumpReady">
+        </Animation>
+    </JumpReady>
+
+    <JumpAttackReady ActionTime="0.3" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" ActionFlow="True">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="JumpReady">
+            <GameEvent Type="StartShot" StartTime="0.3" ShotTargetType="Self" ShotType="TargetSpeed" PositionType="CachedTarget" EndOffset="(0.5,0.0)" Speed="17"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="JumpAttackAir"/>
+    </JumpAttackReady>
+
+    <JumpAttackAir ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" ActionFlow="True">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="JumpAttackReady">
+        </Animation>
+
+        <Branch Condition="OnGround" Execute="JumpAttack"/>
+        <Branch Condition="ActionEnd" Execute="JumpAttackAir"/>
+    </JumpAttackAir>
+
+    <JumpAttack ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="JumpAttack">
+            <GameEvent Type="Attack" StartFrame="0" SkillName="Damage3Attack" Range="(1,1)" Offset="(1.0,0.5)"/>
+        </Animation>
+    </JumpAttack>
+
+    <JumpAttackHeavyReady ActionTime="0.3" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" ActionFlow="True">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="JumpReady">
+            <GameEvent Type="StartShot" StartTime="0.3" ShotTargetType="Self" ShotType="TargetSpeed" PositionType="CachedTarget" EndOffset="(0.5,0.0)" Speed="20" UseHighArc="True"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="JumpAttackHeavyAir"/>
+    </JumpAttackHeavyReady>
+
+    <JumpAttackHeavyAir ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" ActionFlow="True">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="JumpAttackHeavyReady">
+        </Animation>
+
+        <Branch Condition="OnGround" Execute="JumpAttackHeavy"/>
+        <Branch Condition="ActionEnd" Execute="JumpAttackHeavyAir"/>
+    </JumpAttackHeavyAir>
+
+    <JumpAttackHeavy ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" ActionFlow="True">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="JumpAttackHeavy">
+            <GameEvent Type="Attack" StartFrame="0" SkillName="Damage3Attack" Range="(2,1)" Offset="(0.0,0.5)"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Dodge"/>
+    </JumpAttackHeavy>
+
+    <RangeAttackReady ActionTime="1.2" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" ActionFlow="True">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="RangeAttackReady">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="RangeAttack"/>
+    </RangeAttackReady>
+
+    <RangeAttack ActionTime="1" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="RangeAttack">
+            <GameEvent Type="StartShot" StartFrame="0" ShotTargetType="SpawnGimmick" GimmickKey="Snowball" Offset="(0.2,1.0)" ShotType="TargetSpeed" Speed="25" PositionType="Target"/>
+        </Animation>
+    </RangeAttack>
+
+    <OnHit ActionTime="0.5" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+            <GameEvent Type="Jump" StartFrame="0" JumpHeight="0.2"/>
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="OnHit"/>
+    </OnHit>
+
+    <Dead MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Dead">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Dead_ing"/>
+    </Dead>
+
+    <Dead_ing MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Dead_Ing">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Dead_ing"/>
+    </Dead_ing>
+
+    <AIMove MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Mode="AIPath" TargetSpeedRate="7" AccTime="0.2"/>
+        <Animation Name="Move">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="AIMove"/>
+    </AIMove>
+
+    <AIJumpStart ActionTime="1.0" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" IgnoreCeil="True" IgnoreCollision="True">
+        <MovementInput Mode="AIPath" TargetSpeedRate="18"/>
+
+        <Animation Name="Move">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="AIJumpStart"/>
+    </AIJumpStart>
+
+</ActionData>
+
+ 

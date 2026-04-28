@@ -1,0 +1,40 @@
+<AIData Name="PlayerAI" DefaultState="Empty">
+    <GlobalEvent>
+        <Frame>
+            <Branch Condition="IsDead" Execute="Dead"/>
+            <Branch Condition="OnHit" Execute="Hit"/>
+            
+        </Frame>
+    </GlobalEvent>
+    
+    <Empty UpdateInterval="1.0">
+        <CustomSignal Name="GrabInteraction">
+            <Branch Execute="GrabObjectLogic"/>
+        </CustomSignal>
+
+        <CustomSignal Name="Talk">
+            <GameEvent Type="SetDirection" DirectionGetType="TargetHorizontal"/>
+            <GameEvent Type="SetAction" ActionName="TalkBackStep"/>
+        </CustomSignal>
+    </Empty>
+
+    <GrabObjectLogic UpdateInterval="0.5" AILogic="GrabObjectLogic">
+        <Frame>
+            <Branch Condition="LogicTerminated" Execute="Empty"/>
+        </Frame>
+    </GrabObjectLogic>
+
+    <Hit UpdateInterval="1.0">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Hit"/>
+            <Branch Execute="Empty"/>
+        </EnterState>
+    </Hit>
+
+    <Dead UpdateInterval="1.0">
+        <EnterState>
+            <GameEvent Type="ReleaseActor"/>
+        </EnterState>
+    </Dead>
+
+</AIData> 

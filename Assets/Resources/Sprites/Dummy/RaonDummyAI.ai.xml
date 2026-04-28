@@ -1,0 +1,7 @@
+<AIData Name="RaonDummyAI" DefaultState="Idle">
+    <Idle UpdateInterval="0.5">
+        <CustomSignal Name="Talk">
+            <GameEvent Type="StartNarrative" ResourcePath="Narrative/NarrativeAsset"/>
+        </CustomSignal>
+    </Idle>
+</AIData>

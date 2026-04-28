@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a92282b7007f6b49bc00773c97b5723, type: 3}
+  m_Name: ItemInfoData
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.ItemInfoData
+  _itemInfos:
+  - _key: TestItem
+    _keyHash: 4160060143
+    _displayName: "\uD14C\uC2A4\uD2B81"
+    _sprite: {fileID: -1216685531865399506, guid: baf86867c1bbb4942924b9103b0b5fcf, type: 3}
+    _skillName: CreateArrowOnAttack
+    _flags: 8
+    _tags: 1
+    _maxStackCount: 1
+    _equipGimmickLocalOffset: {x: 0, y: 0, z: 0}
+    _equipGimmickOwnerSocketName: 
+    _equipGimmickTargetSocketName: 
+    _categoryKeys: []
+    _pickupGimmickKey: Item
+    _equipGimmickKey: 
+    _equipSlotNames: []
+    _categoryHashes: 
+    _pickupGimmickKeyHash: 2337943445
+    _equipGimmickKeyHash: 0
+    _equipSlotHashes: 
+  - _key: TestItem1
+    _keyHash: 2040086688
+    _displayName: "\uD14C\uC2A4\uD2B82"
+    _sprite: {fileID: -8461657688918327333, guid: 2ccf6f9240c7b1349bc398d61e880d95, type: 3}
+    _skillName: 
+    _flags: 8
+    _tags: 1
+    _maxStackCount: 1
+    _equipGimmickLocalOffset: {x: 0, y: 0, z: 0}
+    _equipGimmickOwnerSocketName: 
+    _equipGimmickTargetSocketName: 
+    _categoryKeys: []
+    _pickupGimmickKey: Item
+    _equipGimmickKey: 
+    _equipSlotNames: []
+    _categoryHashes: 
+    _pickupGimmickKeyHash: 2337943445
+    _equipGimmickKeyHash: 0
+    _equipSlotHashes: 
+  - _key: TestItem2
+    _keyHash: 2040086685
+    _displayName: "\uD14C\uC2A4\uD2B82"
+    _sprite: {fileID: -6100910282457256345, guid: 60e842ab002b44946ace09149468a871, type: 3}
+    _skillName: 
+    _flags: 8
+    _tags: 1
+    _maxStackCount: 1
+    _equipGimmickLocalOffset: {x: 0, y: 0, z: 0}
+    _equipGimmickOwnerSocketName: 
+    _equipGimmickTargetSocketName: 
+    _categoryKeys: []
+    _pickupGimmickKey: Item
+    _equipGimmickKey: 
+    _equipSlotNames: []
+    _categoryHashes: 
+    _pickupGimmickKeyHash: 2337943445
+    _equipGimmickKeyHash: 0
+    _equipSlotHashes: 
+  - _key: TestItem3
+    _keyHash: 2040086686
+    _displayName: "\uD14C\uC2A4\uD2B83"
+    _sprite: {fileID: -6485532260917729330, guid: c0cb39564efffee44bb41f9f827e92fc, type: 3}
+    _skillName: 
+    _flags: 8
+    _tags: 1
+    _maxStackCount: 1
+    _equipGimmickLocalOffset: {x: 0, y: 0, z: 0}
+    _equipGimmickOwnerSocketName: 
+    _equipGimmickTargetSocketName: 
+    _categoryKeys: []
+    _pickupGimmickKey: Item
+    _equipGimmickKey: 
+    _equipSlotNames: []
+    _categoryHashes: 
+    _pickupGimmickKeyHash: 2337943445
+    _equipGimmickKeyHash: 0
+    _equipSlotHashes: 
+  - _key: TestItem4
+    _keyHash: 2040086683
+    _displayName: "\uD14C\uC2A4\uD2B84"
+    _sprite: {fileID: -7084244484479243580, guid: 4f189fa8ca65db941bdd540e04c94166, type: 3}
+    _skillName: 
+    _flags: 8
+    _tags: 1
+    _maxStackCount: 1
+    _equipGimmickLocalOffset: {x: 0, y: 0, z: 0}
+    _equipGimmickOwnerSocketName: 
+    _equipGimmickTargetSocketName: 
+    _categoryKeys: []
+    _pickupGimmickKey: Item
+    _equipGimmickKey: 
+    _equipSlotNames: []
+    _categoryHashes: 
+    _pickupGimmickKeyHash: 2337943445
+    _equipGimmickKeyHash: 0
+    _equipSlotHashes: 
+  - _key: EquipTest
+    _keyHash: 87390454
+    _displayName: "\uD14C\uC2A4\uD2B8\uCE7C"
+    _sprite: {fileID: -4283808200664081964, guid: 8177ddf594ab65049812b063a26ead80, type: 3}
+    _skillName: 
+    _flags: 0
+    _tags: 1
+    _maxStackCount: 1
+    _equipGimmickLocalOffset: {x: 0, y: 0, z: 0}
+    _equipGimmickOwnerSocketName: 
+    _equipGimmickTargetSocketName: 
+    _categoryKeys: []
+    _pickupGimmickKey: Item
+    _equipGimmickKey: 
+    _equipSlotNames:
+    - MainWeapon
+    _categoryHashes: 
+    _pickupGimmickKeyHash: 2337943445
+    _equipGimmickKeyHash: 0
+    _equipSlotHashes: 8d668b99
+  - _key: Lantern
+    _keyHash: 1573476374
+    _displayName: "\uB80C\uD134"
+    _sprite: {fileID: 21300000, guid: 3d3dd8cf773f9214ab163b2ee467b06e, type: 3}
+    _skillName: 
+    _flags: 0
+    _tags: 1
+    _maxStackCount: 1
+    _equipGimmickLocalOffset: {x: 0, y: 0, z: 0}
+    _equipGimmickOwnerSocketName: 
+    _equipGimmickTargetSocketName: LightSocket
+    _categoryKeys: []
+    _pickupGimmickKey: Item
+    _equipGimmickKey: Lantern
+    _equipSlotNames:
+    - SubWeapon
+    _categoryHashes: 
+    _pickupGimmickKeyHash: 2337943445
+    _equipGimmickKeyHash: 1573476374
+    _equipSlotHashes: dc7e7fc2

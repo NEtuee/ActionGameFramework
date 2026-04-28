@@ -1,0 +1,49 @@
+<AIData Name="MosquitoAI" DefaultState="Idle">
+    <GlobalEvent>
+        <Frame>
+            <Branch Condition="IsDead && !AIState(Dead)" Execute="Dead"/>
+        </Frame>
+    </GlobalEvent>
+    
+    <Idle UpdateInterval="0.5" AILogic="AerialIdleLogic">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+            <GameEvent Type="SetWaypoint"/>
+        </EnterState>
+
+        <Frame>
+            <Branch Condition="HasTarget" Execute="ChaseAttack"/>
+        </Frame>
+    </Idle>
+
+    <ChaseAttack UpdateInterval="0.2" AILogic="AerialChaseAttackLogic">
+        <Frame>
+            <Branch Condition="!HasTarget" Execute="ReturnWaypointWait"/>
+            <Branch Condition="LogicTerminated" Execute="ReturnWaypointWait"/>
+        </Frame>
+    </ChaseAttack>
+
+    <ReturnWaypointWait UpdateInterval="0.2" AILogic="AerialIdleLogic">
+        <EnterState>
+            <GameEvent Type="SetAction" ActionName="Idle"/>
+        </EnterState>
+        
+        <Frame>
+            <Branch Condition="AITime() > 2.0" Execute="ReturnWaypoint"/>
+            <Branch Condition="HasTarget" Execute="ChaseAttack"/>
+        </Frame>
+    </ReturnWaypointWait>
+
+    <ReturnWaypoint UpdateInterval="0.2" AILogic="GotoWaypointLogic">
+        <Frame>
+            <Branch Condition="LogicTerminated" Execute="Idle"/>
+            <Branch Condition="HasTarget" Execute="ChaseAttack"/>
+        </Frame>
+    </ReturnWaypoint>
+
+    <Dead UpdateInterval="1.0">
+        <EnterState>
+            <GameEvent Type="ReleaseActor"/>
+        </EnterState>
+    </Dead>
+</AIData>

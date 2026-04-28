@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: n_tree_01
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 2
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 21300000, guid: 37cd74e8466749c42b86643cbb503899, type: 3}
+    - {fileID: 21300000, guid: 3c6cdad2e648a8746b59e73ed9980021, type: 3}
+    - {fileID: 21300000, guid: eee20d2c46dc67e4c80d0efe34ec158c, type: 3}
+    - {fileID: 21300000, guid: ff6424e7bb2e0e44a8147a7e8b47db9b, type: 3}
+    - {fileID: 21300000, guid: be524f5bbb020584aa16ff60a3310fa5, type: 3}
+    - {fileID: 21300000, guid: eca1888d79e1eb2499ac4da6ec558a10, type: 3}
+    - {fileID: 21300000, guid: d642d32a0dd5c7e4996977ecbedbcc3a, type: 3}
+    - {fileID: 21300000, guid: 2edc9830a443c104f885aee007c80cfb, type: 3}
+    - {fileID: 21300000, guid: 6275391262d6ff64a9f7f0be8aa30699, type: 3}
+    - {fileID: 21300000, guid: 62d1c7cc9ffbad64199b7a75af5e0816, type: 3}
+    - {fileID: 21300000, guid: f339ec479ffc88d44b1b51cc35a24379, type: 3}
+    - {fileID: 21300000, guid: 0b9c0497566d5b34fade32397a2e717b, type: 3}
+    - {fileID: 21300000, guid: 5ff2aed726ce68c4eb5b184fc43c38c8, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 2edc9830a443c104f885aee007c80cfb: 21300000
+    - 6275391262d6ff64a9f7f0be8aa30699: 21300000
+    - 3c6cdad2e648a8746b59e73ed9980021: 21300000
+    - f339ec479ffc88d44b1b51cc35a24379: 21300000
+    - 0b9c0497566d5b34fade32397a2e717b: 21300000
+    - 5ff2aed726ce68c4eb5b184fc43c38c8: 21300000
+    - ff6424e7bb2e0e44a8147a7e8b47db9b: 21300000
+    - 37cd74e8466749c42b86643cbb503899: 21300000
+    - d642d32a0dd5c7e4996977ecbedbcc3a: 21300000
+    - be524f5bbb020584aa16ff60a3310fa5: 21300000
+    - eee20d2c46dc67e4c80d0efe34ec158c: 21300000
+    - 62d1c7cc9ffbad64199b7a75af5e0816: 21300000
+    - eca1888d79e1eb2499ac4da6ec558a10: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 2edc9830a443c104f885aee007c80cfb, type: 3}
+  - {fileID: 21300000, guid: 6275391262d6ff64a9f7f0be8aa30699, type: 3}
+  - {fileID: 21300000, guid: 3c6cdad2e648a8746b59e73ed9980021, type: 3}
+  - {fileID: 21300000, guid: f339ec479ffc88d44b1b51cc35a24379, type: 3}
+  - {fileID: 21300000, guid: 0b9c0497566d5b34fade32397a2e717b, type: 3}
+  - {fileID: 21300000, guid: 5ff2aed726ce68c4eb5b184fc43c38c8, type: 3}
+  - {fileID: 21300000, guid: ff6424e7bb2e0e44a8147a7e8b47db9b, type: 3}
+  - {fileID: 21300000, guid: 37cd74e8466749c42b86643cbb503899, type: 3}
+  - {fileID: 21300000, guid: d642d32a0dd5c7e4996977ecbedbcc3a, type: 3}
+  - {fileID: 21300000, guid: be524f5bbb020584aa16ff60a3310fa5, type: 3}
+  - {fileID: 21300000, guid: eee20d2c46dc67e4c80d0efe34ec158c, type: 3}
+  - {fileID: 21300000, guid: 62d1c7cc9ffbad64199b7a75af5e0816, type: 3}
+  - {fileID: 21300000, guid: eca1888d79e1eb2499ac4da6ec558a10, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - n_tree_01_tatteredsheet_08
+  - n_tree_01_tatteredsheet_09
+  - n_tree_01_tatteredsheet_02
+  - n_tree_01_tatteredsheet_11
+  - n_tree_01_tatteredsheet_12
+  - n_tree_01_tatteredsheet_13
+  - n_tree_01_tatteredsheet_04
+  - n_tree_01_tatteredsheet_01
+  - n_tree_01_tatteredsheet_07
+  - n_tree_01_tatteredsheet_05
+  - n_tree_01_tatteredsheet_03
+  - n_tree_01_tatteredsheet_10
+  - n_tree_01_tatteredsheet_06
+  m_RenderDataMap: {}
+  m_Tag: n_tree_01
+  m_IsVariant: 0

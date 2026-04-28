@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e86ca835440c524c95143fbf9f57115, type: 3}
+  m_Name: WhiteTiger_Lv2
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.SpriteSheetPack
+  _spriteSheetAnimations:
+  - _name: Idle
+    _sprites:
+    - {fileID: 21300000, guid: 2056ffdf98d00c348a941f84b3a0d460, type: 3}
+    _durations:
+    - 1
+    _sockets: []
+    _playCount: 0
+    _flip: 1
+  - _name: Move
+    _sprites:
+    - {fileID: 21300000, guid: 2056ffdf98d00c348a941f84b3a0d460, type: 3}
+    - {fileID: 21300000, guid: fb2480693680bc647a528c3f9196e0f7, type: 3}
+    - {fileID: 21300000, guid: dcbbc1f76ec751f4d974c9c045bccbdf, type: 3}
+    _durations:
+    - 0.3
+    - 0.3
+    - 0.3
+    _sockets: []
+    _playCount: 0
+    _flip: 1
+  - _name: Jump
+    _sprites:
+    - {fileID: 21300000, guid: 8f43bf3a82be126438c954a45d920768, type: 3}
+    _durations:
+    - 1
+    _sockets: []
+    _playCount: 0
+    _flip: 1

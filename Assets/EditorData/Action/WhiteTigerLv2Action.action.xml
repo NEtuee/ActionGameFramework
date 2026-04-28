@@ -1,0 +1,33 @@
+<ActionData Name="WhiteTigerLv2Action" DefaultState="Idle">
+    <Idle MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput TargetSpeedRate="0" AccTime="0"/>
+        <Animation Name="Idle">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="Idle"/>
+    </Idle>
+
+    <AIMove MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" IgnoreCeil="True">
+        <MovementInput Mode="AIPath" TargetSpeedRate="8"/>
+        <Animation Name="Move">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="AIMove"/>
+    </AIMove>
+
+    <AIMoveStop ActionTime="0.2" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction">
+        <MovementInput Mode="AIPath" TargetSpeedRate="0" AccTime="0.1"/>
+        <Animation Name="Idle">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="AIMoveStop"/>
+    </AIMoveStop>
+
+    <AIJumpStart ActionTime="0.6" MovementType="FrameMove" DirectionType="Keep" FlipType="Direction" IgnoreCeil="True" IgnoreCollision="True">
+        <MovementInput Mode="AIPath" TargetSpeedRate="10"/>
+        <Animation Name="Jump">
+        </Animation>
+
+        <Branch Condition="ActionEnd" Execute="AIJumpStart"/>
+    </AIJumpStart>
+</ActionData>

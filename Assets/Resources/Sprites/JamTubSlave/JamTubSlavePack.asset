@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e86ca835440c524c95143fbf9f57115, type: 3}
+  m_Name: JamTubSlavePack
+  m_EditorClassIdentifier: Assembly-CSharp::ProjectLT.SpriteSheetPack
+  _spriteSheetAnimations:
+  - _name: Idle
+    _sprites:
+    - {fileID: 6335830600684453278, guid: f14be8f4fc7cdb748a0e60e1b9aaad63, type: 3}
+    - {fileID: 1617710124839645929, guid: e78074a3d6ca56643b2bbfb4cf86ce3b, type: 3}
+    _durations:
+    - 0.3
+    - 0.3
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: Move
+    _sprites:
+    - {fileID: -4629756493846283073, guid: 7c91794514d382547a4ced43475671e3, type: 3}
+    - {fileID: 3560810095858965903, guid: af956f22bf355ac4683e282ce53499dd, type: 3}
+    - {fileID: 1793589973259683288, guid: ca5d1f5b4c7076640a69770fa6ebbb70, type: 3}
+    _durations:
+    - 0.33
+    - 0.33
+    - 0.33
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: Attack_Staff
+    _sprites:
+    - {fileID: -2431676893476250938, guid: 36f9fc4b17c8c524d8cd654e80d8ed28, type: 3}
+    - {fileID: 6084821386094224008, guid: 04d30d757bb747545bce362455cd98cb, type: 3}
+    - {fileID: -8016660470275825524, guid: c969d59fc42de0e41b7ed9424c69a053, type: 3}
+    _durations:
+    - 0.33
+    - 0.33
+    - 0.33
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: Attack_Headbutt_Ready
+    _sprites:
+    - {fileID: -6621582067585691152, guid: 431608c2e5f15e54e8bcce64f168e672, type: 3}
+    _durations:
+    - 0.1
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: Attack_Headbutt
+    _sprites:
+    - {fileID: -6621582067585691152, guid: 431608c2e5f15e54e8bcce64f168e672, type: 3}
+    - {fileID: 1281773283914279951, guid: 2b731c3f7b0c4124d93e3ce3275b3598, type: 3}
+    - {fileID: -4267245259363031636, guid: fcbbda02e7f7e7545bda927817b443db, type: 3}
+    _durations:
+    - 0.33
+    - 0.33
+    - 0.33
+    _sockets: []
+    _playCount: 1
+    _flip: 0
+  - _name: Dead
+    _sprites:
+    - {fileID: 7229080302745501111, guid: d56a32032bb762e49bb0fd43e2050453, type: 3}
+    _durations:
+    - 1
+    _sockets: []
+    _playCount: 1
+    _flip: 0
